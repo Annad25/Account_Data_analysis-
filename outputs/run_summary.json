@@ -1,0 +1,17 @@
+{
+  "records": 4894,
+  "vendors": 337,
+  "account_ids": 97,
+  "account_names": 103,
+  "duplicate_oid_groups": 801,
+  "records_in_duplicate_oid_groups": 2514,
+  "classes_leq_5": 37,
+  "singleton_classes": 16,
+  "negative_amounts": 19,
+  "zero_amounts": 0,
+  "amount_min": -15195.0,
+  "amount_median": 845.2,
+  "amount_max": 161838000.0,
+  "canonical_row_accuracy": 0.8760245901639344,
+  "raw_row_accuracy": 0.8575819672131147
+}

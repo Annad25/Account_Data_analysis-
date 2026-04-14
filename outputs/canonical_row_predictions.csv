@@ -1,0 +1,989 @@
+prediction,confidence,vendor_prior_applied,needs_review,truth,is_correct,vendorId,oid,itemName,itemTotalAmount
+223001 Salaries Payable,0.975884112401396,True,False,223001 Salaries Payable,True,wzh4FrzeNYM5ErLIoZac,68e32f7f9d6e24ccefdf2411,1025_1497 Tax Directives,8221.5
+617207 Support Fee,0.9474419465608597,True,False,617207 Support Fee,True,ZDX0nccFh3TCRv7FNPFP,67847ac38f25742c53056444,1224_CRS SG Payroll processing,2872.0035008
+511102 External Commission,0.9772023565083718,True,False,511102 External Commission,True,8y610HSLzsdRhbC7Nqo8,66a9d0a15f7aee498bc94bcc,"0524 Transaction Charge - DBS IPP May 2024(SGD 218,610.00 x 0.2%)",437.22
+611202 Online Subscription/Tool,0.6692108431020319,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6628bc80f1886cc8aac9a9a8,SonarCloud Vernier CHE		,4195.74
+611202 Online Subscription/Tool,0.6943359534617027,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6747d9f30fff305633bba1e0,Atera	,628.75
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,67b55af4ae5874cd42b7d85f,0225 - CircleCI,112.2
+223001 Salaries Payable,0.9903429975335495,True,False,223001 Salaries Payable,True,wzh4FrzeNYM5ErLIoZac,6788b06e1be04b3f7bf9d74c,0125 Tax Directives,4569.23
+619203 Supplies/Expenses,0.9633591836113073,True,False,619203 Supplies/Expenses,True,L0ylCmwzBrhx2FHqnIXe,66eaa3b062fdeb51b7ac5304,0924 Monthly rental Delonghi Prima Donna coffee machine,80.0
+617203 Tax Fee,0.9438533985340961,True,False,617203 Tax Fee,True,AlTkkZdRabOAY6wf03o6,674d8fd0c7572af2385397ac,0224 - Tax - Consultation and Filling - CRS SG,666.67
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,682db509d7f0a42a61a7cbc0,0525 - CircleCI,112.2
+611202 Online Subscription/Tool,0.5317856036579395,False,True,611202 Online Subscription/Tool,True,CIR35oQFG6m4RA3c0yI7,665545e905871cc2a52793a7,03/24 Sift - ID,955.3900000000001
+617103 Subcontractors/Outsource,0.9492081325776379,True,False,617103 Subcontractors/Outsource,True,bj8bw5VDzQmFCfVp0Uvn,667b9bdfc5477f533cf89efc,0524 Telesales - Goods,515.0
+619203 Supplies/Expenses,0.7196455186105242,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,6912a5345a53f4211748410c,0425 Pantry Supplies,621.48
+617205 Consultancy Expense,0.5639764577408545,False,True,617205 Consultancy Expense,True,wKcFJSP7PPyv6ERIY7yi,679701787c3e60e681ec21f6,0125 Notarization and Apostille of bank statement to confirm address and registry of company for demat account opening in India,524.4
+611202 Online Subscription/Tool,0.5831796059270669,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6628bc80f1886cc8aac9a9a8,FOREPLAY.CO +18889693199 CAN		,49.0
+619518 Courier and postage,0.9318639062614705,True,False,619209 Others,False,PV8DxsBvaoIB8fSSX6e6,687f0a0cc26f5e8d88ab6cff,0725 Door to Door Shipment from Singapore to Jakarta Indonesia including Customs Clearance Door to Door shipping rate from Singapore to Jakarta Additional charges shall apply if more labour is required due to accessiblities issue at delivery address Import Tax Rate rate at SGD$840,840.0
+134001 Prepaid Operating Expense,0.7176308914703405,False,False,611202 Online Subscription/Tool,False,uJjiPZ9Zhj8nPwpASydV,69840318ff33e42db83de263,0226 - WhatsApp Monthly Fee Contract,38.0
+611202 Online Subscription/Tool,0.9372206799140653,True,False,611202 Online Subscription/Tool,True,mCZC5opZSxa1FmCCYVEB,66555b8305871cc2a527ca0e,0524 Github Subscription,4600.0
+134001 Prepaid Operating Expense,0.37962867315723614,True,True,611202 Online Subscription/Tool,False,yygMkpxyJAN7bnNDPt85,6981b2d683888e7f458afe8c,0126 Prepay monthly subscription charges ,7524.0
+132098 IC Clearing account,0.7018392465508178,False,False,132098 IC Clearing account,True,fzS9iUgai9GGi5jhtSaQ,6911865c5a53f421173db798,1125 Secoda Group,446.81
+612007 Events/Community meetup,0.8898977864811611,False,False,612007 Events/Community meetup,True,cuCOP0hZdTdUxr3OPPWn,690318417e9aea15b3c593c2,"0925 Event Props & Collaterals - Trophy, Plushie etc (with buffer)",68.04
+611202 Online Subscription/Tool,0.8658832058012598,True,False,611202 Online Subscription/Tool,True,JmaXbMHiFNB0E3fxzoc6,67d7a93dba73b23ec2b2b400,0325 Payment for Zoom for SG Accounts,227.00099999999998
+511301 Display COGS,0.8551793404635355,False,False,511301 Display COGS,True,A17M26ij1P8uGEnRFtP0,670783bd6a5d0d7f6b106664,0924 SG GAM,2954.59
+132098 IC Clearing account,0.6170793857668038,False,True,132098 IC Clearing account,True,CIR35oQFG6m4RA3c0yI7,665545e905871cc2a52793a7,03/24 Sift - TW,878.24
+611202 Online Subscription/Tool,0.711962470136112,False,False,611202 Online Subscription/Tool,True,PUFLGwAsGqXRsERkjGXm,686b803493246e864741db67,0625 Vonage SMS SG,2937.9
+611202 Online Subscription/Tool,0.6290864869715533,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,672330ba8b9c7c1879fdc0bf,Plytix,1104.006
+614123 Employee On Record,0.9331130145734268,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,681d792f8b96cc96183b6108,0525 Monthly cost for May 2025,22261.0
+612005 Giveaway,0.24235789468724517,False,True,619203 Supplies/Expenses,False,cuCOP0hZdTdUxr3OPPWn,68624b464ffdf099ba51bb51,0525 shipping fee for the dustbags,143.87
+132098 IC Clearing account,0.8182277305880724,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,6614b2765f59400e0702b84a,0324 - Looker PH SPI,198.128
+511102 External Commission,0.9818667967197371,True,False,511102 External Commission,True,8y610HSLzsdRhbC7Nqo8,66a9d1c85f7aee498bc94bde,0624 Quickpay Charge for June 2024,7.949999999999999
+611202 Online Subscription/Tool,0.3307793224021033,False,True,132098 IC Clearing account,False,lL1pcuEf3q6ufBVg2R75,667a5f41062a7c61a168188f,TNG EWallet Ecom ,88.59
+617303 Recruiter Fees,0.8425732043053867,False,False,617303 Recruiter Fees,True,VGpMltxLedu3HLJ4VwZ9,68832edbe23b5ed5222d6cd7,0725 Dependent Pass for Akash Singh,105.0
+617202 Legal Expenses,0.2696091146770141,False,True,617201 Audit Fee,False,Sq2RUR9A0Hw4aaJdSDsX,693c2f8894b5ec3a425f3535,1225 - EDB Audit Engagement for Risc Project,9000.0
+611202 Online Subscription/Tool,0.8812468356034837,True,False,611202 Online Subscription/Tool,True,8BiUT5aroEeGZ8jfM9R9,68dcafcb4c258f21516d5e56,1025  Couchdrop subscription ,450.0
+619201 Equipment Expense,0.7155266666734977,False,False,611202 Online Subscription/Tool,False,32bQCCwFABDakmmWHw7q,675fc32f02661116909159f7,"1224 FortiGate-60F 1 Year Unified Threat Protection (UTP) (IPS, Advanced Malware Protection, Application Control, URL, DNS & Video Filtering, Antispam Service, and FortiCare Premium)",523.0
+617207 Support Fee,0.9336922626499025,True,False,617207 Support Fee,True,ZDX0nccFh3TCRv7FNPFP,66617ceb1984103f9ab286cb,0324_CRS SG Invoice,3104.0
+132098 IC Clearing account,0.7718484731588924,True,False,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,6850fb4f9d8962dea4e98677,0625 Luxury  Linkedin Payment,602.73
+619201 Equipment Expense,0.8499304136001109,True,False,619201 Equipment Expense,True,QrGdvUINHBQ2s6HmFv4k,69118b31dcd6f6267d1fcea3,1025 RA3S-ES0-BAS Room Alert 3S Monitor,2511.6
+134001 Prepaid Operating Expense,0.7903109339092739,False,False,611202 Online Subscription/Tool,False,KcLS8RMd3UrRlSKbImS5,66389bec79be3d61295d3ff8,0524 Sendbird 2024,26578.0
+131020 Unbilled receivables,0.9854578440490895,True,False,131020 Unbilled receivables,True,rHiVmbMM1iy2j3lpZ0Tn,67bd7d6e569b520fc25216ee,0125 TheRefurb - Castlery 100% Revenue,7371.469999999999
+612002 Paid Search,0.8460737339453476,False,False,612002 Paid Search,True,A17M26ij1P8uGEnRFtP0,67c52bc8049fd852129e0732,0225 SG Mobiles S2C Campaign - Search ads2C Campaign - Google Search ads,315.3156
+612001 Paid Social,0.7555528752296377,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,68e38bd5956b8eb3a6179e5f,0925 Meta Campaign,1291.86
+132098 IC Clearing account,0.4756276887253995,False,True,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,668e112ddd0e18263736d401,0624LookerMY,319.16
+619203 Supplies/Expenses,0.9587063564137873,True,False,619203 Supplies/Expenses,True,L0ylCmwzBrhx2FHqnIXe,663a1027e3537af9ac34bc23,0424 Monthly rental Delonghi Prima Donna coffee machine,150.0
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,68805a2b21575f6f3edd108d,0725 - CircleCI,112.2
+617205 Consultancy Expense,0.9268183313314751,True,False,617205 Consultancy Expense,True,n5hUOft3OT0E6sv3oXxj,68a929bf7e76981dd902e41f,0825 - SEO Optimization Implementation,5000.0
+619209 Others,0.6607282549880235,False,True,619209 Others,True,IauJAnmgWoWo9JbHN7Vs,696635c948b457722b9e13dc,FY2025 - Estimated Audit Fees,458.34
+619207 Utilities,0.9860261430594263,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,69200e58bc53c58fcd408c7e,1125 Electricity Services for SG Office,887.66
+611202 Online Subscription/Tool,0.891284938855205,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,664f29642d6099875a9945c9,Appfigures subscription,9.0
+617203 Tax Fee,0.9723723076642194,True,False,617203 Tax Fee,True,AlTkkZdRabOAY6wf03o6,674d8fd0c7572af2385397ac,0124 - Tax - Additional Tax Fees - CRS SG,1466.66
+612005 Giveaway,0.9114953887034011,True,False,612005 Giveaway,True,x1MnMwHDB9ddbZNevd1a,697070d4c1e9794ae6900676,W37 Dealer Success,60.0
+132098 IC Clearing account,0.6423316509729686,True,True,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,69018d79ad0e7a0ba679f748,0925-1125 (Quarterly Payment for LinkedIn from Sep to Nov 2025) Carousell,602.73
+231101 Customer Prepayment,0.9481552081825073,True,False,231101 Customer Prepayment,True,8y2BQtMF74TubxeuYeAQ,68256631c14b21fbfde9d36d,0525 RefundEssenceMediacom Singapore - MY Campaigns,5395.68
+619203 Supplies/Expenses,0.9841712558638179,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,67c010f896bbdd2c47db03ac,0225 F&B purchase for office pantry (weekly basis),621.19
+619201 Equipment Expense,0.7061402425299076,True,False,619201 Equipment Expense,True,QrGdvUINHBQ2s6HmFv4k,69118b31dcd6f6267d1fcea3,1025 RMA-DTH-SEN Room Alert Digital Temperature & Humidity Sensor 25' (7.62 m),1014.3
+134001 Prepaid Operating Expense,0.5974891579390014,False,True,134001 Prepaid Operating Expense,True,3sdmfdFTZzghX2xDD6YR,6900a5f4693433dbdefd045e,0825-0726 Sustainability Workstream,27500.0
+134001 Prepaid Operating Expense,0.6365707824438847,False,True,611202 Online Subscription/Tool,False,CycdNXjWn8NVasRonRCh,6901a5462647650570fb17e7,0925 - Implementation of Netcash System Cost 30% Upon BRDSign Off,5160.6
+619502 Bank Charges,0.9622154493095089,False,False,619502 Bank Charges,True,MEw1RFnjOTYVxwSjEM9K,67f4c67947ca35bef557b1f1,0325 Payment Usage,50.0
+619101 Travelling,0.8743225412078122,False,False,619101 Travelling,True,IxrEBzzoMn7WbJqchcHd,6835660e33c41c882e84ad07,0525 Travel Insurance SR's Japan trip (6-10 May),63.0
+131020 Unbilled receivables,0.9874384982312152,True,False,131020 Unbilled receivables,True,rHiVmbMM1iy2j3lpZ0Tn,691e90ffbc53c58fcd35dba0,1025 TheRefurb - Castlery 100% Revenue,-0.01
+611202 Online Subscription/Tool,0.8095609286576314,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,678df350e6aee1fc9402e117,1224 OpenAI,29.9999
+612007 Events/Community meetup,0.2908870988621763,False,True,612007 Events/Community meetup,True,Q4OUDdkX4NCsWYkvYq4Z,691469d335722c06dcd896df,1125 9 layer + bubble Balloons,360.0
+617207 Support Fee,0.8421618549524577,True,False,617207 Support Fee,True,ZDX0nccFh3TCRv7FNPFP,67595122a2fbbed9391fcdae,1124_CRS SG,2843.9952127999995
+612001 Paid Social,0.6936568887675675,False,True,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,675bb76ca509bfb294f60c1f,1124 brand campaign for luxury,1278.52
+614306 Other Employee Expenses,0.7734784370003092,False,False,614306 Other Employee Expenses,True,Sdo77dqAgGk4K3SF5iet,67356b53336a5b29089b0e97,1124 namecards,36.0
+511606 Audience Extension,0.946927923100038,False,False,511606 Audience Extension,True,bfN8jYCNYKQFk7yN2vvN,673dc2a9e47874c1a7eb8090,1024 SG Trade Desk_Platform Fee,1769.97
+614123 Employee On Record,0.9574180184534915,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,698993a14ec5be5478e8e60c,Feb 2026 (Pro Sellers),4737.38
+619202 Cleaning,0.9863060463222229,True,False,619202 Cleaning,True,pIhNHXXmhSUQOgDoaOnU,667e48d68619082f6009a30b,0624 SG Office Cleaning (2024),3600.0
+611202 Online Subscription/Tool,0.9151770616004606,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,675c107904f4583c5add8d03,1224 - CircleCI,112.2
+611202 Online Subscription/Tool,0.7671505312013542,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,677e50b5c517a42e43e507aa,1124 asiaregistry.com carousell.co.kr - domain renew 1 year(s),141.0
+617202 Legal Expenses,0.7209970156922655,False,False,617202 Legal Expenses,True,9uttFKe5Q4InVwOHZoV7,670646c0f8ee4897c75043d0,"0924 Professional charges for reviewing C&D letter from Roblox, draft letter and amending letter",750.0
+511606 Audience Extension,0.6053341962184097,False,True,132098 IC Clearing account,False,bfN8jYCNYKQFk7yN2vvN,668e47c6dd0e1826373a3589,0624 HK Trade Desk_Platform Fee,425.65
+619207 Utilities,0.989070433849302,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,6719f865c4b3a3ac9551a9b3,1024 8948299931 Electricity Services for SG Office (Jan-Dec 2024),1246.1148
+232101 Lease payable,0.5658353412524115,True,True,232101 Lease payable,True,vXoTa58Yp3NuzYn1Mp6V,679c532edeeb1d8f7bfd15db,1124 Monthly Rental,9200.0
+619206 Telephone & Internet,0.9672912537285582,True,False,619206 Telephone & Internet,True,6m656Er7lbi8RYz2ny1J,67230334b0e0be5514cc61c7,1024 Business 2Gbps - monthly subscription fee,888.0
+132098 IC Clearing account,0.88220687255263,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,6633568413843000e279e0c2,0224 Mudah,484.5
+617303 Recruiter Fees,0.9351126995011187,False,False,617303 Recruiter Fees,True,VGpMltxLedu3HLJ4VwZ9,682ae601a14443e41ead341b,0425 Work Permit for DAYANG NOR KHAIRUNNISA ABU BAKAR,35.0
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,6826e4279dbd75ac8ef2cc28,0525 - CircleCI,112.2
+134001 Prepaid Operating Expense,0.7385904267819714,False,False,132098 IC Clearing account,False,PCKhbCEHbD1lf6IEoWxe,690c552cfa34e49c7b842023,1125-1126 NetSuite Subscription,81723.15
+619205 Repairs and Maintenance,0.9431976591408385,True,False,619205 Repairs and Maintenance,True,SzNLPFDhlNGt6NiSaqlA,686b55dfbf31576c0ccf1cd3,0625 Supply labour and material to apply sealant,130.0
+614123 Employee On Record,0.9523674983341935,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,67c815031ed8e48a2e285b7a, 0325 Payment to Glints for advanced THR payment,2286.9
+617203 Tax Fee,0.972372313046126,True,False,617203 Tax Fee,True,AlTkkZdRabOAY6wf03o6,674d8fd0c7572af2385397ac,0224 - Tax - Additional Tax Fees - CRS SG,1466.67
+619201 Equipment Expense,0.7828206272773566,True,False,619201 Equipment Expense,True,XF58alrVrMQ6tvqZzD75,66619ebef3efaf7616e81ed8,Trusens Z-2000,2250.0
+619206 Telephone & Internet,0.9887171561341819,True,False,619206 Telephone & Internet,True,eMyEel2T1nxrCHrPpQbz,6852363abb07a96284b04624,0625 GigE Fibre 2Gbps Static Internet,829.9
+617103 Subcontractors/Outsource,0.8941371390628737,True,False,617103 Subcontractors/Outsource,True,zMxxgpHHnEVpTSl5mUIc,67ce9837886463b9f54d15f1,0225 Telesales campaign SG,852.8
+611202 Online Subscription/Tool,0.6891876421512626,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,667a3b82062a7c61a166363b,DIGITALOCEAN.COM +3100000000 NLD	,32.87
+232101 Lease payable,0.895313551706041,False,False,232101 Lease payable,True,g8FB4j8hTgAV5LPV82YF,68a29c19470921a4a4afffc9,0825 JTC Office Rental,73505.45
+617104 Temporary Staff,0.9497272220160704,True,False,617104 Temporary Staff,True,A7d9eRIy5UxpZSipMjca,684a27782175a386bcf761b8,0525 L1 Onsite Operation Engineering Overtime - May25,3330.0
+619202 Cleaning,0.9863060463222229,True,False,619202 Cleaning,True,pIhNHXXmhSUQOgDoaOnU,672361945b77c51781f90cc8,1024 SG Office Cleaning (2024),3600.0
+232101 Lease payable,0.5658353412524115,True,True,232101 Lease payable,True,vXoTa58Yp3NuzYn1Mp6V,679c533174b914eceaadb7b9,0325 Monthly Rental,9200.0
+611202 Online Subscription/Tool,0.9340902853213928,True,False,611202 Online Subscription/Tool,True,Hj42ZEGzc7Yt82Ph7BWW,6909a39cdc3823618406f1d5,1025 Temporal Subscription,331.58
+619209 Others,0.7064491263802167,False,False,619207 Utilities,False,g8FB4j8hTgAV5LPV82YF,68bffa02de5c958cbbbf6ac4,0925 JTC Service Charge 2025,11118.67
+132098 IC Clearing account,0.5924395727419054,False,True,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,677e75bcfab65a7c0b06d57d,1224 TW Goods - Demand - Facebook,3139.9934
+612013 Others,0.9006563390545747,False,False,612013 Others,True,lL1pcuEf3q6ufBVg2R75,674812dbb13d529fa52ed8da,1124 Jotform Gold Monthly,99.0
+619518 Courier and postage,0.986866432718918,True,False,619518 Courier and postage,True,TJhyM9fAecaK11P2XfDf,67f933b51768d33cf04b2cbd,0325 DHL Deliveries,69.65
+132098 IC Clearing account,0.853328564044551,False,False,132098 IC Clearing account,True,aKvOnH0w8RkCIHDKIVaY,66e18886571375a9c1fe4aad,0824 GA360 for Carousell Group - Chotot,564.6875
+132098 IC Clearing account,0.5810232915913531,False,True,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,677e75dffab65a7c0b06d5d2,1224 SG Autos SEM + PMAX Campaigns,44270.395000000004
+619203 Supplies/Expenses,0.9085442638397997,True,False,619203 Supplies/Expenses,True,L0ylCmwzBrhx2FHqnIXe,67a2e5e1ed8f5fb979f6b0c5,0225 BBX Espresso Blend (1kg)Roast date: 19 Jan 25,150.0
+611202 Online Subscription/Tool,0.9683743580400757,True,False,611202 Online Subscription/Tool,True,mCZC5opZSxa1FmCCYVEB,670decb064d9f994f7f5c03f,1024 Github Subscription,399.82
+611202 Online Subscription/Tool,0.6073841179187618,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66f3862c9001afc1c7346a53,0824 Tactiq_12 months license for Sulin,138.54
+132098 IC Clearing account,0.8574810263570977,True,False,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,66385ad179be3d61295caca6,0324 - 0524  Mudah LinkedIn Paymen,9691.84
+132098 IC Clearing account,0.8518370807555996,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,68e483ac956b8eb3a61ba7d8,0925 GAM (Chotot & Mudah),1466.57
+132098 IC Clearing account,0.5437468055244485,True,True,132098 IC Clearing account,True,1a0UUCEcLQe2jxrqIIMT,6695eac17e4ed15e0d907eb0,0724 PIVOI Nominee Director Services - SPI PH,125.0
+134001 Prepaid Operating Expense,0.825310410986307,True,False,134001 Prepaid Operating Expense,True,OKQ8xdwEti4kiWDZHLXG,661ca04fc589c37b84d4fcc0,0824 SG Membership to 31-Dec-2024,450.0
+619518 Courier and postage,0.9868823553773718,True,False,619518 Courier and postage,True,TJhyM9fAecaK11P2XfDf,68bfd50b149509a8506b54d6,0825 DHL Deliveries,62.34
+132098 IC Clearing account,0.7840146529381542,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,695e299bf22c15d0277e7a78, 0126 - Enterprise CDN and WAF,9736.0
+612005 Giveaway,0.8110828540043049,False,False,612005 Giveaway,True,lL1pcuEf3q6ufBVg2R75,67a5cb942147f8e828b501f0,0125 CNY Gifts for Merchants ,433.37
+611202 Online Subscription/Tool,0.9730645955335198,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,6926796591b8363bca4674f9,1125 - CircleCI,35.412
+132098 IC Clearing account,0.4497054608477565,False,True,611202 Online Subscription/Tool,False,A17M26ij1P8uGEnRFtP0,6661958e1984103f9ab2ed04,0524 Looker new PO (Google Cloud) - SG,5341.58
+617207 Support Fee,0.7345589442606781,True,False,617207 Support Fee,True,fqIhT8gLVD38Zf4xXmQJ,683feec12f29798a118bd088,1124 H2H connectivity,4000.0
+614306 Other Employee Expenses,0.9840705991136484,True,False,614306 Other Employee Expenses,True,nxjmb7KINcbVhi1c91z8,66442f49e15939cff4480223,0424 IHP Admin Fee,299.99969999999996
+611202 Online Subscription/Tool,0.7912310674437882,False,False,611202 Online Subscription/Tool,True,PUFLGwAsGqXRsERkjGXm,6899dd095fee3e180f271bc9,0725 VONAGE SG,3000.0
+614304 Insurance expenses,0.7446766931359752,False,False,134002 Prepaid Insurance,False,vtIzgRob65bnPQOM8eK7,6776187f5172a62daad317f5,0225 CRS,942.5
+611202 Online Subscription/Tool,0.8995980094529851,True,False,611202 Online Subscription/Tool,True,N7Jq83Gfb8LTiJM95LDs,68df7bcde700a14e1eef01e7,0925  Foreplay Subscription for 2025,49.0
+511301 Display COGS,0.9524908408829794,True,False,511301 Display COGS,True,0LvGmwBxxm9uBQIncwaE,673db905e47874c1a7eb57f4,1024 Tercept + Transaction Fee,532.0
+511601 Others,0.7874853271148564,True,False,511601 Others,True,eB2WtS8alRhQIiaHVSwN,68413edbd0ada195e7e482b2,"Printing & Distribution:Printing + HDB Door to DoorApril 2025 project.Printing of 297mm x 210mm (Open) / 210mm x 99mm (Closed)128gsm artpaperFull colourBased on 8 designs (provided by client)10,000 pcs each+HDB door to door - spread out from 1 landmarkadd on 16 landmarks",865.2
+611202 Online Subscription/Tool,0.358210334165538,False,True,132098 IC Clearing account,False,lL1pcuEf3q6ufBVg2R75,66a35f4cc9903293bfcfb93b,GRAB MAKATI PHL - PH Rep office,95.49
+617207 Support Fee,0.9864374547695741,True,False,617207 Support Fee,True,ZDX0nccFh3TCRv7FNPFP,693a62362f99fbbb356799ae,1125 Payroll Outsourcing Services (CRS SG),2004.003945
+611202 Online Subscription/Tool,0.5013694978651194,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66a35f4cc9903293bfcfb93b,XERO GLOBAL IN-5178822 +12013546577 USA		,124.0
+619209 Others,0.6607282549880235,False,True,619209 Others,True,IauJAnmgWoWo9JbHN7Vs,696635c948b457722b9e13dc,FY2025 - Estimated Audit Fees,458.34
+611202 Online Subscription/Tool,0.6252493399809224,True,True,611202 Online Subscription/Tool,True,HWFMgCWQD72K1rvM2Wlc,68b54a675a7f6af67289d8a3,0825  Jotform Subscription for 2025,99.0
+617204 Secretarial Expenses,0.6556329297713579,False,True,617204 Secretarial Expenses,True,WGq8xFuLbnenDqJ2ZsAB,668b62091a8a2933d2c05656,0724 RETURN OF ALLOTMENT OF SHARES,730.0
+611202 Online Subscription/Tool,0.7959865299147548,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6729d160cbe76b5e4f8bb419,"0924-1024 CCI Subscription - Sep 24-Oct 16, 2024",898.8
+619515 Engagement,0.906696363621449,True,False,619515 Engagement,True,KvJNcpRPuqJ2PkpSHFWG,671f055c5dcc0c571c971bd8,1-Way Delivery,50.0
+619515 Engagement,0.6976807213855498,True,True,612016 Collateral,False,EMf6OOZwrXTw0hi3eXjM,6659b2cd7f88e19b2ad71ddb,CMG Tote Bags,642.2
+619203 Supplies/Expenses,0.9841202007662162,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,688b0d40e66cc4ae733884b5,0125 F&B purchase for office pantry (weekly basis),632.76
+511102 External Commission,0.9764919469234961,True,False,511102 External Commission,True,8y610HSLzsdRhbC7Nqo8,66ce82c933eb6d237fc0299b,"0724 Transaction Charge - DBS IPP July 2024(SGD 156,490.00 x 0.2%)",312.98
+611202 Online Subscription/Tool,0.8462018096159355,True,False,611202 Online Subscription/Tool,True,zKG8lkrHOhbMTpWebpIZ,692e49c12143e25211224b41,1225 Expensify 03.2025 to 12.2025 ,18.0
+619201 Equipment Expense,0.786603897676447,False,False,619201 Equipment Expense,True,j2Q4TnAtTF4Zrto1IMYx,6835787a33c41c882e862d36,0225 IT Supplies,33.37
+619203 Supplies/Expenses,0.9333821944564473,True,False,619203 Supplies/Expenses,True,L0ylCmwzBrhx2FHqnIXe,694a3cb901d75d6c3b7d50b7,1225 BBX Espresso Blend (1kg),175.0
+614123 Employee On Record,0.9488946240933688,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,68f0e2e8c1bde192c707b0d4,1025 Monthly cost for Oct 2025,22261.0
+132098 IC Clearing account,0.4858545371015302,False,True,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,675bb74175b9f77841b69ae3,1124 PH Goods - Facebook Ads,500.0
+611202 Online Subscription/Tool,0.9709801669185999,True,False,611202 Online Subscription/Tool,True,mCZC5opZSxa1FmCCYVEB,66272bf2d86a5a1803f2faea,0424 Github Subscription,552.98
+132098 IC Clearing account,0.8281873848054314,False,False,132098 IC Clearing account,True,fzS9iUgai9GGi5jhtSaQ,66b5f6d82ca2a7d67f86a115,0824 Enteprise - Data - Mudah,153.32000000000002
+132098 IC Clearing account,0.760764114072353,True,False,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,69018d79ad0e7a0ba679f748,0925-1125 (Quarterly Payment for LinkedIn from Sep to Nov 2025) Revo,565.05
+132098 IC Clearing account,0.8191552329957449,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,66175f755f59400e07037d4c,0424 - Cloudflare Enterprise Service - Mudah - USD 5500,5499.999199999999
+617104 Temporary Staff,0.7082650012335598,True,False,619205 Repairs and Maintenance,False,A7d9eRIy5UxpZSipMjca,671f80ed59d868a1eb9df1e5,"1024 Supply of labour for testing of cables for Blessings, Kindle & Blk 71 ",1000.0
+611202 Online Subscription/Tool,0.831321370747406,True,False,611202 Online Subscription/Tool,True,OBRq3W4s3PrOnsHXb5pt,66f0eb4f0f4c9e2f34932e61,0724 Language inspired Bill,1427.73
+612002 Paid Search,0.7184215010596103,False,False,612002 Paid Search,True,A17M26ij1P8uGEnRFtP0,66f0f46f0f4c9e2f34939f87,0824 SG Mob Tactical Campaign,2351.7250000000004
+611202 Online Subscription/Tool,0.3107086409416349,False,True,614306 Other Employee Expenses,False,lL1pcuEf3q6ufBVg2R75,67481234b13d529fa52ed75e,Trip.com (Booking# 1578921946189159) - Macy,107.74
+611202 Online Subscription/Tool,0.8445575356820817,True,False,611202 Online Subscription/Tool,True,8or9b6dwO3R2KJ5Kr0qN,66fe34f5a198c7a12ebb0d06,0924 WhatsApp CTA Services,58.83
+132098 IC Clearing account,0.6426415430492833,False,True,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,6687d9a85745ac689d86e612,0624 Vonage SMS Cost. - MY,4840.984
+617205 Consultancy Expense,0.24378804738639076,False,True,611202 Online Subscription/Tool,False,2Za9VOzxFEjvUguyfwgE,67dd108ed7d2769a3ec24303,0325 Yearly subcription WP Rocket,59.0
+619209 Others,0.7064491263802167,False,False,619207 Utilities,False,g8FB4j8hTgAV5LPV82YF,6847957ca73edbaa23704249,0625 JTC Service Charge 2025,11118.67
+617103 Subcontractors/Outsource,0.8912436870714654,False,False,617103 Subcontractors/Outsource,True,QNJibOamjv4bIplwmIiJ,6708d79db51e7c9271807d3b,0824 Telesales Services,150.0
+611202 Online Subscription/Tool,0.5071736743222515,False,True,131011 Advance to Supplier - Companies,False,lL1pcuEf3q6ufBVg2R75,6747d9f30fff305633bba1e0,Elizabeth Chan VCA charges for dispute,11057.7
+619203 Supplies/Expenses,0.9019430575901857,True,False,619203 Supplies/Expenses,True,L0ylCmwzBrhx2FHqnIXe,687e0c6b5f9352ab46cb7630,0725 Equipment Rental,80.0
+617103 Subcontractors/Outsource,0.9612745197592392,True,False,617103 Subcontractors/Outsource,True,83VznVpU6nyp0edI0fiE,685a4afdecd8df4c1ba5ffa1,0525 Digitexx BPO Budget,76560.0
+617103 Subcontractors/Outsource,0.8897666477096264,True,False,617103 Subcontractors/Outsource,True,XlBfqEeqdAcAr238fJoq,66714187802caa8bc21d2eb2,052024 - Contractor - Chee Zong Hong,6669.8266
+617104 Temporary Staff,0.9801311150685715,True,False,617104 Temporary Staff,True,oU9KTCs4AvUgo60zr5kO,695f10aab98ce452fc726a91,0126 A-ChieveMent Technology Lease (Manning)  Manpower Extension: 02/01/06 Friday - 5pm to 8pm (3hrs extention) = (3 x $100) x 1.5 = $450,450.0
+611202 Online Subscription/Tool,0.8664020777975363,True,False,611202 Online Subscription/Tool,True,f3GWuSdHZz1JCDFgYq7y,696de58a28a1438205b600ad,VCA for domain,100.0
+617207 Support Fee,0.9351175685416587,True,False,617207 Support Fee,True,ZDX0nccFh3TCRv7FNPFP,66506917bd7445c1cca2d944,0424_CRS SG Invoice,3306.0
+617205 Consultancy Expense,0.5520773096020631,False,True,617205 Consultancy Expense,True,wKcFJSP7PPyv6ERIY7yi,683521a3b9235adfec48b394,1224 Notarial Certificate and To Certify True Copy forPassport of Marcus Tan Yi Wei,352.2
+134001 Prepaid Operating Expense,0.455382843781705,False,True,134001 Prepaid Operating Expense,True,8Lm1RWoO9yUPS2Y1i8Ky,6965bae7182232b9ac79c4ee,	0126-0127 Domain: thecarousell.com Google Meet Hardware Annual License Subscription Period: 20-Jan-2026 to 19-Jan-2027,3750.0
+617205 Consultancy Expense,0.3184275015975043,False,True,511601 Others,False,hzXhYLcoLXcFX8lAq0cr,68f73a3280ed4ed2e1b50af1,0825 JOOLA Essentials Pickleball Paddles & Balls Set,358.0
+611202 Online Subscription/Tool,0.8343048285348889,False,False,611202 Online Subscription/Tool,True,PUFLGwAsGqXRsERkjGXm,681b30ec6ceef38f48cf5a90,0425 Vonage SMS SG,80.21
+231101 Customer Prepayment,0.9677747395640091,True,False,231101 Customer Prepayment,True,8y2BQtMF74TubxeuYeAQ,6941541090dd6756112ff6d0,1225 Re: Refund | Scube Gift Pte Ltd (INV-02-1125-6339),4180.0
+617103 Subcontractors/Outsource,0.9596876676366782,True,False,617103 Subcontractors/Outsource,True,uHkLezUjGFwqrMmaPuUG,677cbb58e5122c84a625b3cb,dec 2024,1566.0
+612001 Paid Social,0.8812360918632955,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,6678eab39edf58810860cb42,0524 SG Goods - Supply - Facebook,1405.1699999999998
+232101 Lease payable,0.895313551706041,False,False,232101 Lease payable,True,g8FB4j8hTgAV5LPV82YF,68e48607d6552f5bfbdf98d5,1025 JTC Office Rental,73505.45
+617103 Subcontractors/Outsource,0.9269011989674225,True,False,617103 Subcontractors/Outsource,True,HdMknMeW9Cgupkmnsdh9,66b427a5d510680e825fa230, 0724 Data engineering vendor,2958.848
+617104 Temporary Staff,0.9457293106940554,True,False,617104 Temporary Staff,True,A7d9eRIy5UxpZSipMjca,66fe3d6ea198c7a12ebb543d,"0924 Working Hours - 9am to 1pm, Weekdays, 3 times a Week Location: Singapore - 79 One North Scope of Work: Monitoring of Office Network Infrastructure Dealing with hardware and application support queries and issues, report to helpdesk Troubleshoot problems associated with network connectivity and workstation, hardware & software Perform general preventive maintenance tasks on computers, laptops, printers Liaise with Senior Engineer remotely/physically and provide smart hands Laptops & Macbook deployment Pickup Macbook and deliver to service center and vice-versa, one trip per month",2700.0
+611202 Online Subscription/Tool,0.9619752674156704,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,68e37d74956b8eb3a6168d59,1025 - CircleCI,450.0
+223001 Salaries Payable,0.9884239446307345,True,False,223001 Salaries Payable,True,wzh4FrzeNYM5ErLIoZac,682da224d7f0a42a61a531e1,2272 Tax Directives,753.3
+132098 IC Clearing account,0.720633094890087,True,False,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,69018d79ad0e7a0ba679f748,0925-1125 (Quarterly Payment for LinkedIn from Sep to Nov 2025) Refash,3691.68
+611202 Online Subscription/Tool,0.8915133074504878,True,False,611202 Online Subscription/Tool,True,qbnLy47BhDVJ3439YVeH,693fd3192f8c14fc49b3cc70,1125 Analytics: All Access Monthly sub,9.0
+132098 IC Clearing account,0.8519117046462731,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,67c57212a372b4e72cf839c0,0225 GAM (Chotot & Mudah),1480.61
+611202 Online Subscription/Tool,0.5005453631460116,False,True,611202 Online Subscription/Tool,True,PUFLGwAsGqXRsERkjGXm,66603b221984103f9ab0f386,0524 Vonage SMS Cost. - ID,4968.082
+619203 Supplies/Expenses,0.9797471987595721,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,6889cbfae66cc4ae7322ec9e,0725 F&B purchase for office pantry (weekly basis),494.75
+511606 Audience Extension,0.9413889971330748,False,False,511606 Audience Extension,True,bfN8jYCNYKQFk7yN2vvN,668f48d0dd0e1826373c66e6,0624 SG Trade Desk_Media Fee,3866.49
+617205 Consultancy Expense,0.484920569732469,False,True,617205 Consultancy Expense,True,8HpjstncyhOBHEh1zsOj,67dc080ed25cf3f531793748,1224 Workiva Statutory Reporting - Implementation Service,50000.0
+619201 Equipment Expense,0.6930573724811988,False,True,619201 Equipment Expense,True,rRbCCZ03GCi5B731DCT6,683435ec688f304208b6ec35,"0525  4units Asus Mini-PC Chromebox 5-SC051UN (CELERON7305) Intel Celeron 7305, DDR4-8GB, 128GB SSD, Wifi6E, AC, Vesa, Chrome OS (no Chrome license included)",2160.0
+611202 Online Subscription/Tool,0.8998191765777508,True,False,611202 Online Subscription/Tool,True,8BiUT5aroEeGZ8jfM9R9,68397a1f302556d358d8cf25,0625  Couchdrop subscription ,180.0
+614306 Other Employee Expenses,0.7734784370003092,False,False,614306 Other Employee Expenses,True,Sdo77dqAgGk4K3SF5iet,66f0d2c74906b881badde5fa,0924 namecards,36.0
+614306 Other Employee Expenses,0.5918514764725973,False,True,614306 Other Employee Expenses,True,lL1pcuEf3q6ufBVg2R75,678e0a63e6aee1fc9405d7e7,1124 CMG top attainment - Nov,105.86
+617205 Consultancy Expense,0.9709756557233878,True,False,617205 Consultancy Expense,True,UJN4r2OnDMJ7jcICGmMC,68ff34c7e3bfde43cfe91df0,0125 Carousell ESOP Valuation,2916.67
+617201 Audit Fee,0.9431002367759781,False,False,617201 Audit Fee,True,IauJAnmgWoWo9JbHN7Vs,696635c948b457722b9e13dc,FY2025 - Estimated Audit Fees,8333.33
+619201 Equipment Expense,0.89864224186808,False,False,619201 Equipment Expense,True,NCVkPmqmDBvcsDbVY92N,677f2f0a9f1e927625f0b1b2,1024 AppleCare+ for 13-inch MacBook Air (M3),1080.0
+611202 Online Subscription/Tool,0.9567104236215789,True,False,611202 Online Subscription/Tool,True,xUKlwkMOsbfP3e4X8JDc,68d6156cf4b992e3c0a5a685,0825 VCA - Domain renewals - LLESUORAC.COM,28.5
+612005 Giveaway,0.8550645141171371,False,False,612005 Giveaway,True,rwinXVKboeduIezvkPER,68d63850de7623be47738034,0725 Jul Spike Campaign Giveaway Prizes,500.0
+131020 Unbilled receivables,0.9873410821961206,True,False,131020 Unbilled receivables,True,rHiVmbMM1iy2j3lpZ0Tn,6617888d5f59400e0703b4f7,0224 TheRefurb - Castlery 100% Revenue,28348.287
+611202 Online Subscription/Tool,0.7003067596812372,False,False,611202 Online Subscription/Tool,True,CIR35oQFG6m4RA3c0yI7,681b7e697f52907100069ee9,0425 SIFT Science SG,4620.0
+612003 Out of Home,0.8897105106517225,False,False,612003 Out of Home,True,5TXp4TA5R0CLXgBZMGbI,66de6d1c12dbfae34c5da38f,0624 Jun (Serangoon MRT + in-taxi screens) -Inv24/0002889,18994.29
+614123 Employee On Record,0.9648073414840207,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,66b071179d58e017cb01b9f1,0624 Glints Addtl Invoice for Nayanda Bonus,8571.43
+132098 IC Clearing account,0.8325399672127104,False,False,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,67a5a95e2147f8e828b29020,0125 VONAGE Allocation,26309.699999999997
+611103 Cloud server - Google,0.9288234380063961,False,False,611103 Cloud server - Google,True,A17M26ij1P8uGEnRFtP0,674ec34b11946bef2877fe0e,1124 Google Cloud,273217.53
+611202 Online Subscription/Tool,0.6548492244487457,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66f38d459001afc1c735613e,QUICKIE PLUS APP +611300408870 AUS	,0.5
+511102 External Commission,0.9820179221105039,True,False,511102 External Commission,True,8y610HSLzsdRhbC7Nqo8,67fe025b8bfc91bd9504b895,"0325 Transaction Charge - DBS IPP Mar 2025(SGD 95,851.80 x 0.2%)",191.7
+611202 Online Subscription/Tool,0.8772523198136236,False,False,611202 Online Subscription/Tool,True,PUFLGwAsGqXRsERkjGXm,68bfd768149509a8506b94be,0725 Vonage SMS SG,9.8
+617201 Audit Fee,0.9667035670847761,False,False,617201 Audit Fee,True,IauJAnmgWoWo9JbHN7Vs,660f604cde434f9f02b8f918,EY Audit fee for YE 2023,48333.0
+132098 IC Clearing account,0.897545524474698,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,68493972d7ac864f8c8d9b60,0625 - Mudah Zero Trust,2407.11
+132098 IC Clearing account,0.5267871753334563,False,True,132098 IC Clearing account,True,vtIzgRob65bnPQOM8eK7,691c15ff1efbd1bbd928a3db,0725 - 0626 GPA Rebonics Pte Ltd ,268.3
+611202 Online Subscription/Tool,0.9049047640670391,True,False,611202 Online Subscription/Tool,True,oPtuD5gMtHa5LtmuHzdz,6814a4ffeb968d02ec58f9dd,0425 - NewRelic,922.746
+132098 IC Clearing account,0.852821122414557,False,False,132098 IC Clearing account,True,aKvOnH0w8RkCIHDKIVaY,670cc7d6871e0a4cffa8f964,0924 GA360 for Carousell Group - Chotot gst,562.5
+611202 Online Subscription/Tool,0.6975497438784701,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66cfea5d9b7ffc422df44b4a,DIGITALOCEAN.COM       +310000000    NLD,32.87
+611103 Cloud server - Google,0.928812550626695,False,False,611103 Cloud server - Google,True,A17M26ij1P8uGEnRFtP0,67764c20e59939d65c273df1,1224 Google Cloud,272454.07
+134001 Prepaid Operating Expense,0.8775784303513202,False,False,134001 Prepaid Operating Expense,True,YMlHdrrFZqlnjy1xmLYw,6942cfff3133fc7fdcd90e66,1225-1226 Workiva Subscription 16/12/2025 to 15/12/2026,42120.0
+619201 Equipment Expense,0.8317982378549218,False,False,619201 Equipment Expense,True,rRbCCZ03GCi5B731DCT6,6879b4026ab8d26f4f853190,"0725 For 2 Year: FortiGate-60F 2 Year Unified Threat Protection (UTP) (24x7) Unified Threat Protection (UTP) included IPS, Advanced Malware Protection,Application Control, URL, DNS & Video Filtering, Antispam Service, andFortiCare Premium",1050.0
+614302 FWL,0.9383802161031984,False,False,614302 FWL,True,VGpMltxLedu3HLJ4VwZ9,68b51ab03c19c1c6b15a186f,0725 MoM Charges Foreign worker Levy - Jun2025,4007.53
+611202 Online Subscription/Tool,0.7513511418715906,True,False,611202 Online Subscription/Tool,True,Pk9feZyZICXdKAMfFHaR,68b6bc12ff545ef50f91a5d1,0725 Domain Registration - Domain:dongtot.vn,297.37
+132098 IC Clearing account,0.5531278184649178,True,True,132098 IC Clearing account,True,8jeKMUuCoSmYfCbaR8Cm,6895996c6cba5c48993931c6,0625-1225 Darwinbox Subscription Fee (Cho Tot),11660.49
+617103 Subcontractors/Outsource,0.7405245575062855,False,False,617103 Subcontractors/Outsource,True,slVoXpyue7rrtRN5wDyN,6644451ce15939cff4482eb1,0424 Part-timer telesales ,210.0
+612001 Paid Social,0.8655058287011576,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,661cf1f2c589c37b84d5788c,0224 sg_23039_dm_lux_always-on-bags_social_meta_demand-all_,3980.29756
+619206 Telephone & Internet,0.9715141754824086,True,False,619206 Telephone & Internet,True,eMyEel2T1nxrCHrPpQbz,66963ae5973dd8beca028e32,14-Jul-24 to 13-Aug-24 Service ID: carousell GigE Fibre 2GBps Static,829.9
+612005 Giveaway,0.8990132933008177,False,False,612005 Giveaway,True,wZQjeenhNILfGpxULPd6,68d64e9cde7623be4777b018,0725Lucky Draw Phase 1 Prizes ($2k Trip.com credits and USS Tickets with buffer),720.0
+617207 Support Fee,0.9765975947742478,True,False,617207 Support Fee,True,ZDX0nccFh3TCRv7FNPFP,66bb1a4d7b39f36765c28e42,0724 Payroll Outsourcing Services (ID Rep Office of Carousell Pte Ltd),469.66999999999996
+611202 Online Subscription/Tool,0.7309138959206077,False,False,132098 IC Clearing account,False,lL1pcuEf3q6ufBVg2R75,676a3c55fd47b98f89031936,1124 Sonarcloud is code analysis tool for both code coverage and security,1509.81012
+619209 Others,0.9823237463232025,True,False,619209 Others,True,CZU8x9iibW6yfBz8IAh3,6740470d2418c8ecbb689e5f,0924 Total Meter Charges,256.39
+134001 Prepaid Operating Expense,0.7194394651426904,False,False,132098 IC Clearing account,False,Y5TKBuF1J57KXH1e7mx3,67a574612147f8e828affe5c,0225-0525 Premier Success Plan (EM-Support) - FP (15/05/2024 - 14/05/2025),1684.6677700000002
+611202 Online Subscription/Tool,0.7212569707587316,False,False,611202 Online Subscription/Tool,True,CIR35oQFG6m4RA3c0yI7,672e4738c3bb98816af03d83,1024 Sift - SG,4087.8600000000006
+132098 IC Clearing account,0.6784315504345708,True,True,132098 IC Clearing account,True,q07M5dYYsyND6uy6cmf0,66333c5813843000e27995ca,0324  Refash SmartRecruiter Payment,531.54
+611202 Online Subscription/Tool,0.834223780928706,True,False,611202 Online Subscription/Tool,True,jdmr9pJ0WHqso4Wh3hCa,66d87b5626d2da43ff923a10,0924 Branch 2024 Sep,9000.0
+619209 Others,0.659698512526316,False,True,619209 Others,True,g8FB4j8hTgAV5LPV82YF,66506d72bd7445c1cca2e25f,0324 chilled water charge for office,2887.63
+132098 IC Clearing account,0.7353961839100663,True,False,134001 Prepaid Operating Expense,False,q07M5dYYsyND6uy6cmf0,66f3de0f32f8322e9a95984e,0924-0826 SmartRecruiter Payment from Sep 2024 to Feb 2025 (2.21% Allocation),3357.7
+511606 Audience Extension,0.48134564081939046,False,True,132098 IC Clearing account,False,bfN8jYCNYKQFk7yN2vvN,668f48d0dd0e1826373c66e6,0624 HK Trade Desk_Media Fee,7447.71
+611202 Online Subscription/Tool,0.8396766840312468,True,False,611202 Online Subscription/Tool,True,goiSWc8VvzUX8XOOiAc5,68807d2921575f6f3ee0cddf,0725 - DigiCert,296.0
+612005 Giveaway,0.9382903907655286,True,False,612005 Giveaway,True,xxNxUfMrOSXvmHtz9DyV,6835713333c41c882e85afc6,0425 Tangible Reward Experiment,500.0
+617203 Tax Fee,0.9737314183245681,True,False,617203 Tax Fee,True,ZDu2RIURPeLzEsTVRPwU,68f9b8c9848f5213a4e9319d,0625 Tax - additional tax fees - OneKyat-0625,310.91
+134001 Prepaid Operating Expense,0.6993680663990329,False,True,132098 IC Clearing account,False,8Lm1RWoO9yUPS2Y1i8Ky,686f8ecbe0c13905f97db824,0725-0726 SG-biz Domain: thecarousell.comGoogle Workspace Business Starter - RenewalSubscription Period: 04-Jul-2025 till 03-Jul-2026Term: 1-Year Annual Term,4032.0
+511606 Audience Extension,0.9452493001855048,False,False,511606 Audience Extension,True,bfN8jYCNYKQFk7yN2vvN,68182a35d3f8416ee9ce7acd,0425 SG Trade Desk_Media Fee/Platform Fee,372.45
+132098 IC Clearing account,0.7536607170742341,False,False,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,661e2b80d86a5a1803ea6933,0224 Vonage SMS Cost. - TW,5935.0706
+617103 Subcontractors/Outsource,0.9526554820700004,True,False,617103 Subcontractors/Outsource,True,83VznVpU6nyp0edI0fiE,67ea35521b08ccef76b777c6,0225 Digitexx BPO Budget,502.99836
+619203 Supplies/Expenses,0.8343045710028597,True,False,619203 Supplies/Expenses,True,q9mmH47AnH3LAk8G0WjK,6859271f301fc7695512bbea,0125 Office Supplies,-0.01
+617207 Support Fee,0.9766058080116968,True,False,617207 Support Fee,True,ZDX0nccFh3TCRv7FNPFP,666851a795af7f7b828e68a9,0524 Payroll Outsourcing Services (ID Rep Office of Carousell Pte Ltd),474.78
+619207 Utilities,0.9763588560626721,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,67d1405e033c80f860f61230,0325 Electricity Services for SG Office - 8948437275,32.82
+614123 Employee On Record,0.7666190538988603,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,68c8dafc1063836989351678,0925 (GLVN-EX-162) Vu Le Anh,3892.0
+132098 IC Clearing account,0.5973543789483112,False,True,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,675bb76675b9f77841b69b6b,1124 TW Goods - Demand - Facebook,4407.0
+619209 Others,0.5337515444587823,False,True,619209 Others,True,g8FB4j8hTgAV5LPV82YF,67aabfb6ed6ac64b8b956a3d,1224 chilled water charges for aircon,340.1637985
+611202 Online Subscription/Tool,0.8360596612701939,True,False,611202 Online Subscription/Tool,True,VZTKO8qxnAZ6ZR8GUVXn,66e05b2e7b91040cf201d386,0824 Foursqure,5000.0
+619206 Telephone & Internet,0.9589488447594954,True,False,619206 Telephone & Internet,True,eMyEel2T1nxrCHrPpQbz,66eaa20d62fdeb51b7ac4ce2,14-Sep-24 to 13-Oct-24 Service ID: carousell GigE Fibre 2GBps Static - giro,829.9
+617205 Consultancy Expense,0.9633703792728483,True,False,617205 Consultancy Expense,True,X4F7OugaZZgqMApZMyVe,6650680bbd7445c1cca2d71a,0923 20% OPEs Impairment Assessment,125.0
+612001 Paid Social,0.8659687261033703,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,66d85168dfd3c7b8e192b1d4,0724 SG Services Whales Tactical Campaign,2849.77
+132098 IC Clearing account,0.510160688969857,True,True,132098 IC Clearing account,True,rMV0dkeRpuEPRi4JGQwD,66963e86973dd8beca02cc74,Chotot - Splunk(VictorOps) 12 June 2024 - 11 June 2025,853.47
+619207 Utilities,0.9859439220900774,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,68b15aa6a30cd4bf70a95f7f,0825 Electricity Services for SG Office,861.59
+134001 Prepaid Operating Expense,0.4095639240648535,False,True,134004 Prepaid Subscription,False,PCKhbCEHbD1lf6IEoWxe,690c552cfa34e49c7b842023,1125-1126 NetSuite Subscription CRS SG,18521.78
+619505 User testing expense,0.8401180091203947,False,False,619505 User testing expense,True,lL1pcuEf3q6ufBVg2R75,66f3984d8c8c657645839d07,0924 Testing credit card,2.0
+619515 Engagement,0.43394961227983014,False,True,619515 Engagement,True,YpOQ9zmRmnlgfATypYmL,6644a71ce15939cff448ee4f,0524 F&B order for LuxLexicon office visit and dinner,650.0
+612005 Giveaway,0.9414654873990828,True,False,612005 Giveaway,True,x1MnMwHDB9ddbZNevd1a,689d4a02028d970844254ca8,0725 OS.com Fuel giveaway,100.0
+132098 IC Clearing account,0.6727065463898966,False,True,132098 IC Clearing account,True,aKvOnH0w8RkCIHDKIVaY,686b8c7e93246e864742ae13,0625 MD & CT,10597.26
+617103 Subcontractors/Outsource,0.9183723085948585,False,False,617103 Subcontractors/Outsource,True,QNJibOamjv4bIplwmIiJ,667b9c5dc5477f533cf8a19f,0524 Telesales - Services,367.5
+619203 Supplies/Expenses,0.9002076278619504,True,False,619203 Supplies/Expenses,True,L0ylCmwzBrhx2FHqnIXe,68a2a8c0c932f39d3ed4de22,0825 Equipment Rental,90.0
+611202 Online Subscription/Tool,0.8687615184052995,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,67908990d0a2a9ea3b28fdfd,1224 Atera Monthly Charges Network-Discovery and SD-ITDStandard-M,397.99788
+611202 Online Subscription/Tool,0.33353850433624743,False,True,611202 Online Subscription/Tool,True,fzS9iUgai9GGi5jhtSaQ,67f5e392a638a2141ec87c95,0425,1553.19
+134001 Prepaid Operating Expense,0.49684215050014635,False,True,134001 Prepaid Operating Expense,True,Y5TKBuF1J57KXH1e7mx3,6627206cd86a5a1803f2c094,0424 -Premier Success Plan (Support) - FP- 15-May-2024 - 14-Aug-2024 - CRS HK,1912.9541500000003
+134001 Prepaid Operating Expense,0.8392253372525738,False,False,611202 Online Subscription/Tool,False,uJjiPZ9Zhj8nPwpASydV,69840318ff33e42db83de263,0226 - Monthly Premium Plan Contract,409.0
+611205 Technical service,0.3183042425365465,False,True,611202 Online Subscription/Tool,False,CycdNXjWn8NVasRonRCh,69325fa438b8513e94750c92, 1225 Project: Create a Connection between NetSuite and  PowerBI viaSuiteAnalytics Connect,2000.0
+619205 Repairs and Maintenance,0.9106376193565922,True,False,619205 Repairs and Maintenance,True,xtrPYqFEZVYu3TjloqWv,671f0301741f7bd0be7fe328,"IV Pest Office Basic Treatment Package
+Pest Covered: Ants, Cockroach & Rodent
+Frequency: Bi-Monthly
+Monthly Dues: $200 (Excluding GST)
+For The Month Of Oct'24",200.0
+619518 Courier and postage,0.9868942567755142,True,False,619518 Courier and postage,True,TJhyM9fAecaK11P2XfDf,69116b1265e5ba6b446f3ae1,1125 DHL Deliveries,56.82
+611202 Online Subscription/Tool,0.2733098649875686,False,True,132098 IC Clearing account,False,82RZiBUxCyZg9rn4iof5,668b67161a8a2933d2c08268,0624 SG Autos Bing Q2 - Oneshift,18.94
+612001 Paid Social,0.8708728384239363,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,6690f03db969dd6042e90aea,0624 SG Goods T&G 2nd Life - Facebook ,23899.12
+619203 Supplies/Expenses,0.9019430575901857,True,False,619203 Supplies/Expenses,True,L0ylCmwzBrhx2FHqnIXe,685279eb1d79c3c40adaadf5,0625 Equipment Rental,80.0
+611202 Online Subscription/Tool,0.9503162998097904,True,False,611202 Online Subscription/Tool,True,xYAvqF9RZ7BmZJBPntR7,68f72be680ed4ed2e1b34851,0825 VCA for domain - llesuorac.com.tw - domain renew 1 year(s),140.99
+619205 Repairs and Maintenance,0.9296192579336849,True,False,619205 Repairs and Maintenance,True,z5addlgrmQS6Jq34ZKFF,6809e36d598ba31b21dd5b10,1124 Aircon servicing for Luxury,120.0
+611202 Online Subscription/Tool,0.8744109961460493,True,False,611202 Online Subscription/Tool,True,a5VieW6tKeCRDKgwRXZ6,67f93987d742d4beadcf30a8,0425 Pingdom Advanced - Monthly,89.95
+619210 Subscription,0.9601010480235695,False,False,619210 Subscription,True,bIyfGwdYjLrzE522reQo,68d6683fbd82e5d219cc2348,0925 ST sub,4.587165
+132098 IC Clearing account,0.8259608538548401,False,False,132098 IC Clearing account,True,CIR35oQFG6m4RA3c0yI7,66e06d2fb694d366fd9c7ca4,0824 Sift HK,3489.02
+619505 User testing expense,0.8882669327090447,False,False,619505 User testing expense,True,lL1pcuEf3q6ufBVg2R75,677e5405c517a42e43e588e5,1124 SGD VCA payment set-up SG User Testing (EVA),46.4
+611202 Online Subscription/Tool,0.5796327773666885,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6628bc80f1886cc8aac9a9a8,GREETLY DENVER USA		,119.0
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,683ecbb461c45c5a42c0cd83,0625 - CircleCI,112.2
+132098 IC Clearing account,0.8093365472294574,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,6639cb36f1af906cf14ce926,0524 Cloudflare - Chotot,6380.004000000001
+612005 Giveaway,0.7420466946640026,False,False,612005 Giveaway,True,lL1pcuEf3q6ufBVg2R75,6747d9f30fff305633bba1e0,Tyler - CAPITALAND VOUCHER Singapore SGP	,2150.0
+611202 Online Subscription/Tool,0.7753108137332184,True,False,611202 Online Subscription/Tool,True,VZTKO8qxnAZ6ZR8GUVXn,6989bff64ec5be5478eb8a46,0226 Foursquare API Access,5000.0
+614123 Employee On Record,0.88302755706495,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,68c8dafc1063836989351678,0925 (GLVN-EX-136) Tran Ha Nguyen,5497.0
+614123 Employee On Record,0.9560513955536467,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,68e5fc936aa555db9b63d864,1025 Monthly cost for Oct 2025,9724.56
+612002 Paid Search,0.8908169570985531,False,False,612002 Paid Search,True,A17M26ij1P8uGEnRFtP0,675bb77275b9f77841b69b83,1124 Google SEM Always On,6447.599
+619201 Equipment Expense,0.7907578679379582,False,False,619201 Equipment Expense,True,nyS61a2Nsw8Paen1OPrj,6808d1ad598ba31b21d3866e,0225 CCTV Camera 1 nos,125.0
+611202 Online Subscription/Tool,0.9063660285732308,True,False,611202 Online Subscription/Tool,True,xauTo6GdhkvCSN1hRvFx,6976d6f92488728ea0f8b102,0126 Atera Monthly Charges Network-Discovery and SD-ITDStandard-M,398.0
+511606 Audience Extension,0.631527308451622,False,True,132098 IC Clearing account,False,bfN8jYCNYKQFk7yN2vvN,6707865a6a5d0d7f6b108674,0924 HK Trade Desk_Platform Fee,1282.34
+611202 Online Subscription/Tool,0.9388249640379632,True,False,611202 Online Subscription/Tool,True,xYAvqF9RZ7BmZJBPntR7,692425f4eb9ef22b9f60d6a8,1125 VCA for domain -  llesuorac.com.hk - domain renew 1 year(s),125.99
+612005 Giveaway,0.9597080860111847,True,False,612005 Giveaway,True,x1MnMwHDB9ddbZNevd1a,68f1a42ab9f42a3bd988f9d6,1025 Monthly giveaway,100.0
+612001 Paid Social,0.39894852067740155,False,True,132098 IC Clearing account,False,n0DJwQASZSAWlSOv9UBF,66fe37caa198c7a12ebb1fa9,0924 TikTok BAU,15.83
+511301 Display COGS,0.4600096656618712,True,True,134001 Prepaid Operating Expense,False,0LvGmwBxxm9uBQIncwaE,67a0b7b914759a66b6914f40,22-October-2024 to 21-October- 2025 :One year subscription to Tercept Unified Analytics Platform,9000.0
+611202 Online Subscription/Tool,0.7685268018510654,True,False,611202 Online Subscription/Tool,True,jdmr9pJ0WHqso4Wh3hCa,6850ddefb2b9d9cd4d8a818d,0525 Branch - EngagementEssentials,7083.33
+511607 Online Subscriptions,0.9330480922197909,False,False,511607 Online Subscriptions,True,lL1pcuEf3q6ufBVg2R75,6628bc80f1886cc8aac9a9a8,Recurly,417.73
+612037 Radio,0.3104216942489522,False,True,612037 Radio,True,0rmJnKHHBUcK3UTSX8IL,675a5d4ff137579478344900,1124 - Mobiles Supply - Remaining payment for supply campaign,7870.67
+619518 Courier and postage,0.9047371933970875,True,False,619518 Courier and postage,True,TJhyM9fAecaK11P2XfDf,696e0cb1de0f5b9c82788fff,0126 - EXPRESS WORLDWIDE DOC,35.27
+611202 Online Subscription/Tool,0.8995980094529851,True,False,611202 Online Subscription/Tool,True,N7Jq83Gfb8LTiJM95LDs,6957379b72d64d51f26ec8fb,1225  Foreplay Subscription for 2025,49.0
+611202 Online Subscription/Tool,0.6484930155008709,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,672897b00e1172c5d24eceda,0924 Product Usage Charges ,32.87
+611202 Online Subscription/Tool,0.7463728951593556,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,672898d7681c93a912ba560a,1024 Pingdom Advanced - Monthly18 Oct 2024 - 18 Nov 2024,89.95
+511606 Audience Extension,0.6286174909264632,False,True,132098 IC Clearing account,False,bfN8jYCNYKQFk7yN2vvN,6759180af1375794782a792b,1124 HK Trade Desk_Platform Fee,1469.18
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,68d6733dbd82e5d219cc9456,0925 - CircleCI,112.2
+619502 Bank Charges,0.9489859439517959,False,False,619502 Bank Charges,True,MEw1RFnjOTYVxwSjEM9K,677e1e97c517a42e43df5f3a,1024-1224 Payment Usage - Addl,74.75
+611202 Online Subscription/Tool,0.8516695034764126,True,False,611202 Online Subscription/Tool,True,Mz5BISfd1xe5wjKD5wDd,6953c215f454fee51dc67255,1125 - DigitalOcean,39.11
+611202 Online Subscription/Tool,0.8118934832643896,True,False,611202 Online Subscription/Tool,True,VZTKO8qxnAZ6ZR8GUVXn,68a554b155c3e4cc5ce4b7b8,0825 Foursquare,5000.0
+617201 Audit Fee,0.9431002367759781,False,False,617201 Audit Fee,True,IauJAnmgWoWo9JbHN7Vs,696635c948b457722b9e13dc,FY2025 - Estimated Audit Fees,8333.33
+617103 Subcontractors/Outsource,0.9741739497320737,True,False,617103 Subcontractors/Outsource,True,PLZMnZGLVHXB275o6oii,6708d792b51e7c9271807d1f,0924 Telesales for Services,2250.0
+612021 Branding,0.5550034000266745,False,True,612016 Collateral,False,gbCH1HhALf4wLlBQTE7w,66f282f25d18f732132235a6,0824 Certified Stickers (Seal),200.0
+612001 Paid Social,0.8661430784439274,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,677e75def81879a016e46589,1224 SG Goods - Supply - Facebook,118.26232999999999
+611202 Online Subscription/Tool,0.7928775301475363,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66d0185e9b7ffc422df5408a,0724 OpenAI,50.140299999999996
+612016 Collateral,0.33108380517853553,False,True,132098 IC Clearing account,False,Sdo77dqAgGk4K3SF5iet,68bff64cde5c958cbbbf69c0,0525 vouchers for luxury team,12.0
+132098 IC Clearing account,0.9282195000203705,False,False,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,686b80d193246e864741e2e1,0625 VONAGE Allocation - PH,90.18
+132098 IC Clearing account,0.7559385486720323,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,6633568413843000e279e0c2,0224 Laku6,609.9
+611202 Online Subscription/Tool,0.8744109961460493,True,False,611202 Online Subscription/Tool,True,a5VieW6tKeCRDKgwRXZ6,6826aa46a21e982355a633f8,0525 Pingdom Advanced - Monthly,89.95
+619505 User testing expense,0.8781252209940216,False,False,619505 User testing expense,True,lL1pcuEf3q6ufBVg2R75,678f42776949868bdb78379a,1224 SGD VCA Payment set-up SG User testing (Abhijeet),12.62
+619203 Supplies/Expenses,0.9840588226959788,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,68f7375c80ed4ed2e1b4d8f2,0625 F&B purchase for office pantry (weekly basis),646.8
+617101 Customer Support - Others,0.9099034636862766,True,False,617101 Customer Support - Others,True,fRM6BdhL99zWvq0B9HRF,6958de0a72d64d51f2912648,1225  Monthly fees,2754.0
+611202 Online Subscription/Tool,0.9266521892299235,True,False,611202 Online Subscription/Tool,True,JmaXbMHiFNB0E3fxzoc6,690b23dd5a53f42117ff32f7,1125 Zoom Workplace Pro Monthly,15.99
+619203 Supplies/Expenses,0.9845346265891032,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,68f72eb980ed4ed2e1b37d30,0825 F&B purchase for office pantry (weekly basis),541.7
+131020 Unbilled receivables,0.9858726814082044,True,False,131020 Unbilled receivables,True,rHiVmbMM1iy2j3lpZ0Tn,6882fb98e23b5ed522295847,0325 TheRefurb - Castlery 100% Revenue,3443.53
+611202 Online Subscription/Tool,0.7291637241298436,False,False,611202 Online Subscription/Tool,True,CIR35oQFG6m4RA3c0yI7,66e06d2fb694d366fd9c7ca4,0824 Sift SG,3749.61
+611202 Online Subscription/Tool,0.8926999949819724,True,False,611202 Online Subscription/Tool,True,6OFDf8AENz87zRjVudFP,68b53d9a3c19c1c6b15bd408,0825 ChatGPT Pro Subscription,200.0
+611202 Online Subscription/Tool,0.9063661119637755,True,False,611202 Online Subscription/Tool,True,xauTo6GdhkvCSN1hRvFx,67e0ecd44db9e982e74501c0,0325 Atera Monthly Charges Network-Discovery and SD-ITDStandard-M,397.99788
+611202 Online Subscription/Tool,0.5299313852138747,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66cfea5d9b7ffc422df44b4a,COUCHDROP MOVEBOT      +642102234482 NZL,119.99
+611202 Online Subscription/Tool,0.5136265327462648,False,True,611202 Online Subscription/Tool,True,sH6a8RplwBoDR71QGx92,682efe2a3cadfb1384cac6df,0425 Imagify subscription,5.99
+617104 Temporary Staff,0.913325859665111,True,False,617207 Support Fee,False,A7d9eRIy5UxpZSipMjca,667915849edf588108630fcc,0524 L1 Onsite Operation Engineering - Exceeded 30hours (May24),5400.0
+612002 Paid Search,0.4082316129526541,False,True,612036 Video Ads,False,A17M26ij1P8uGEnRFtP0,668e0ea2dd0e18263736b407,0624 SG Goods T&G 2nd Life - Youtube,10391.1544
+611203 Product Platform,0.9447704653078627,True,False,611203 Product Platform,True,BkzdGW5tn3X0t53loSUQ,68ef52e80cb544ef3ad4503a,1025 Carousell Group - Bug Bounty Tracking ID: #741 - @SuaibS17,50.0
+619209 Others,0.49454929321548946,False,True,619207 Utilities,False,g8FB4j8hTgAV5LPV82YF,69368af42427c13fd0a8da93,1025 chilled water charges for aircon,2566.462716
+611202 Online Subscription/Tool,0.8687615184052995,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6790898e886e005e0ee025ce,0125 Atera Monthly Charges Network-Discovery and SD-ITDStandard-M,397.99788
+611202 Online Subscription/Tool,0.21727107965286613,False,True,132098 IC Clearing account,False,RvVHnlCkmIPgI3vMvjFf,68f7342780ed4ed2e1b423a5,0825 WPLN English Exam for Xiao Qipin - Refash SG,87.2
+132098 IC Clearing account,0.7060073713855277,False,False,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,6687d9a85745ac689d86e612,0624 Vonage SMS Cost. - TW,4884.732
+611202 Online Subscription/Tool,0.9052462344681594,True,False,611202 Online Subscription/Tool,True,oPtuD5gMtHa5LtmuHzdz,68410cbbd26ff2894f8b76a9,0525 - NewRelic,914.695
+614123 Employee On Record,0.9635604996605082,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,692eb8a6bdf09ee61238783d,1225 Monthly cost for Dec 2025,4769.38
+134001 Prepaid Operating Expense,0.4619907944011306,True,True,134001 Prepaid Operating Expense,True,at9wb6cm4OXue9QVlOMZ,670ddf7276579ecfe0327c52,0924 Carousell Linkedin Payment,20217.05
+619209 Others,0.8910697740991744,True,False,619209 Others,True,CZU8x9iibW6yfBz8IAh3,69801f72e85d532c0db90425,1125 Maintenance Charge,82.76
+611202 Online Subscription/Tool,0.7542560008080602,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,67480382bfd3e91483190ed5,1024 Sonarcloud is code analysis tool for both code coverage and security,4248.894039999999
+132098 IC Clearing account,0.2600832925764303,False,True,132098 IC Clearing account,True,n0DJwQASZSAWlSOv9UBF,6641d4fd09523a5c928fb1ac,"0324 - Social boosting for MY Carousell account for demand, supply and brand awareness",980.88
+617205 Consultancy Expense,0.9121964734465903,True,False,617205 Consultancy Expense,True,6D4MfMSTHiIcRE0AI1IV,693000b83671c301a4840392,1125 - Consultant Engagement,115950.0
+619207 Utilities,0.9890667288690032,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,6719f99dc4b3a3ac9551b193,1024 8948437275 Electricity Services for SG Office (Jan-Dec 2024),1074.01688
+612001 Paid Social,0.7301143627449663,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,6690f6bd164dd26f6b91fc20,0624 Luxury Seminar FB ads,912.936
+132098 IC Clearing account,0.548686600101208,False,True,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,6728379c45b782d5629c70e0,1024 PH Goods - Facebook Ads ,499.998
+611202 Online Subscription/Tool,0.8299748837017937,True,False,611202 Online Subscription/Tool,True,f3GWuSdHZz1JCDFgYq7y,69535caf6f64c426ea4fdf31,1225 VCA for domain - remall.hk - 1 Year/s (12/02/2026 - 11/02/2027) / remall.my - 1 Year/s (12/02/2026 - 11/02/2027) ,171.8
+132098 IC Clearing account,0.29174892946546194,False,True,611202 Online Subscription/Tool,False,aKvOnH0w8RkCIHDKIVaY,681b3ce46ceef38f48cfe450,0425 SG Data - Data Services & Technology - License: GA4,1250.0
+134001 Prepaid Operating Expense,0.5223465928758565,True,True,134001 Prepaid Operating Expense,True,8jeKMUuCoSmYfCbaR8Cm,6895996c6cba5c48993931c6,0625-1225 Darwinbox Subscription Fee (Carousell),17357.91
+619209 Others,0.7345109705906294,False,False,619209 Others,True,g8FB4j8hTgAV5LPV82YF,67594394f1375794782c4538,1124 chilled water charges,3022.1351895
+617203 Tax Fee,0.9219847035553183,False,False,617203 Tax Fee,True,eS2SwDqn8goQVq0UkuLW,69770c971509b67b610c8f8d,0124 - Tax- Transfer Pricing Study/ Refresher,2917.0
+611202 Online Subscription/Tool,0.6279758558397328,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66f38e7c9001afc1c735b0be,0824 Plytix,1128.684
+611202 Online Subscription/Tool,0.33494245948350526,False,True,132098 IC Clearing account,False,7dkV8PetzeNAZYIiG7Br,67bbe58dd0f673d72c64f92d,0225 Sonarcloud is code analysis tool for both code coverage and security,1518.80652
+614123 Employee On Record,0.9709294258812182,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,68c2409817c4421311af3155,0925 Monthly cost for Sep 2025,10874.0
+611202 Online Subscription/Tool,0.635989766309107,False,True,611202 Online Subscription/Tool,True,PUFLGwAsGqXRsERkjGXm,66b1b9c6b1e0ee6ebfeeb733,0724 Vonage SMS Cost. - SG,2827.72
+141001 Computer Equipment - Cost,0.8769537718351343,False,False,132098 IC Clearing account,False,H7Ta0nmj4GjzsZeuXz6A,66d7d1fd20635d3bbe27b31b,"0224 Apple MacBook Pro (2023, 14 inch, M3 Pro) 11 CPU – 14C GPU – 18GB Memory – 512GB SSD Storage",2355.0
+619515 Engagement,0.741031925727572,False,False,619515 Engagement,True,PFuGXvSxLAHJMqyvFIkS,68d618b9f4b992e3c0a5c393,0725 Production of 2025 LSA Plaques,2138.0
+132098 IC Clearing account,0.7018392465508178,False,False,132098 IC Clearing account,True,fzS9iUgai9GGi5jhtSaQ,678efdff48b5f0f8c0a53add,0125 Secoda Group,446.81
+134001 Prepaid Operating Expense,0.9235251758607039,True,False,134001 Prepaid Operating Expense,True,5bxnp4ZQAasEnsmgcocz,687df03e5f9352ab46c7a3d5,0725-1225 Zendesk Semi Annual Subscription 12/30/2024-06/29/2025,45360.0
+511606 Audience Extension,0.9479355366943755,False,False,511606 Audience Extension,True,bfN8jYCNYKQFk7yN2vvN,66b9bf04d9525fd9bf9c9818,0724 SG Trade Desk_Platform Fee,678.07
+611202 Online Subscription/Tool,0.6252493399809224,True,True,611202 Online Subscription/Tool,True,HWFMgCWQD72K1rvM2Wlc,6913040d6bb470917fc43d30,1125  Jotform Subscription for 2025,99.0
+611202 Online Subscription/Tool,0.8774373688794496,True,False,611202 Online Subscription/Tool,True,DfzxPpsTSyRnMP5R5ML5,68e369c1956b8eb3a6137c86,1025 - Maxmind,178.0
+132098 IC Clearing account,0.7721774757947478,True,False,132098 IC Clearing account,True,8jeKMUuCoSmYfCbaR8Cm,6895996c6cba5c48993931c6,0625-1225 Darwinbox Subscription Fee (OxLuxe),251.23
+132098 IC Clearing account,0.7027388882250998,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,67823462e507c1cf8d107104,0125 - Laku6  Zero Trust,609.9
+132098 IC Clearing account,0.7387640322168627,True,False,132098 IC Clearing account,True,q07M5dYYsyND6uy6cmf0,66333c5813843000e27995ca,0324  Mudah SmartRecruiter Payment,1763.37
+132098 IC Clearing account,0.6649079953330402,False,True,132098 IC Clearing account,True,CIR35oQFG6m4RA3c0yI7,666af6eb6a0ca3933fab7a26,0524 Sift - MY,2360.92
+611202 Online Subscription/Tool,0.9543616632800496,True,False,611202 Online Subscription/Tool,True,Hj42ZEGzc7Yt82Ph7BWW,68e39bfb956b8eb3a618c2ae,0925 Temporal Subscription,24.83
+612001 Paid Social,0.5468775953744988,False,True,132098 IC Clearing account,False,fkPInOrYT7R0kyIdio61,6679103b9edf58810862e109,0524 MY Country Marketing portion,3287.66
+612001 Paid Social,0.6982904521369767,False,True,132098 IC Clearing account,False,fkPInOrYT7R0kyIdio61,661d1cb7c589c37b84d5cb01,0224 [MY] FB CM JAN 2024 Social Boosting,999.94
+134001 Prepaid Operating Expense,0.30379822946612933,False,True,134001 Prepaid Operating Expense,True,4oWhtfP6qrLVp1rGui9z,68f5961c883b3b51f34392c9,"0725-0126 Test Management - Team Pro July 29, 2025 ~ Jan 13, 2026 (5.52 months)",1323.88
+134001 Prepaid Operating Expense,0.4964455634624021,False,True,132098 IC Clearing account,False,Y5TKBuF1J57KXH1e7mx3,6627206cd86a5a1803f2c094,0424 - Sales Cloud - Enterprise Edition (15-May-2024 - 14-Aug-2024) SPI,3801.30682
+619513 Team Bonding (Staff-HR Budget),0.2859755793007411,False,True,619103 Transportation,False,lL1pcuEf3q6ufBVg2R75,66f3979b8c8c6576458389c3,Grab (Faizal)	,9.0
+132098 IC Clearing account,0.5737356885939108,True,True,134001 Prepaid Operating Expense,False,at9wb6cm4OXue9QVlOMZ,680751fda34e2a7ecb19cb2e,0325-0326 Sales Navigator Advanced (1-9 Seats),8350.0
+619203 Supplies/Expenses,0.8949255867260163,True,False,619203 Supplies/Expenses,True,2q0RjG0eGcUZgE2Lz3V0,671f06765dcc0c571c971c0e,"Banana Chips
+Single Serve (15gm)",36.0
+619209 Others,0.9814735487093075,True,False,619209 Others,True,CZU8x9iibW6yfBz8IAh3,678dce31e6aee1fc94ff0496,1124 Rental Charges,650.0
+617208 Others,0.8418949517695111,False,False,617208 Others,True,VGpMltxLedu3HLJ4VwZ9,66569d281d0fc61e9d500bb0,0424 Visa fees payment in Apr 2024,1090.0
+619512 Meals (staff),0.715387892210399,True,False,619203 Supplies/Expenses,False,2q0RjG0eGcUZgE2Lz3V0,67e2667c5226e559336397f6,0325 Pantry Supplies,290.5
+612001 Paid Social,0.8868403805933813,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,677e6e52c517a42e43e7d58a,1124 Services FB ads (SG),2848.7000000000003
+614302 FWL,0.9365688547529157,False,False,614302 FWL,True,VGpMltxLedu3HLJ4VwZ9,682fe0703cadfb1384ce09ca,0525 MoM Charges Foreign worker Levy - Apr2025,3956.62
+619209 Others,0.983390184908076,True,False,619209 Others,True,CZU8x9iibW6yfBz8IAh3,688758036bdb07f63d77c383,0725 Meter Charges,193.44
+132098 IC Clearing account,0.8483371406806893,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,66601b231984103f9ab07af0,0624 Cloudflare - Mudah,5499.999199999999
+611202 Online Subscription/Tool,0.9397693702368751,True,False,611202 Online Subscription/Tool,True,xauTo6GdhkvCSN1hRvFx,67a2027c6e5f1b75b63c9768,1024 Atera Subscription,104.19
+611202 Online Subscription/Tool,0.5754766539261456,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6747d9f30fff305633bba1e0,asiaregistry.com 613-978-3180 AUS	,513.0
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,691e9160bc53c58fcd35df7d,1125 - CircleCI,112.2
+612032 Key Opinion Leader,0.4802435260639648,True,True,612014 Marketing Promo Costs,False,x9rLs4LGiQIxpK5SvdBW,69003f9a693433dbdef408c8,1025 SG Services Influencer Sponsorship (gjourney),120.0
+619101 Travelling,0.9677443571968054,True,False,619101 Travelling,True,SkyqvtcDTDeMXIqHRZdO,6847c39da19f2dd4c187ef96,"0625 flight - Jun 10, 2025 - PO996",123.5
+617303 Recruiter Fees,0.9358414899876152,False,False,617303 Recruiter Fees,True,VGpMltxLedu3HLJ4VwZ9,68d6424ede7623be47756cdd,0825 Work Permit for SURIYARAJ,35.0
+611202 Online Subscription/Tool,0.8800317639955099,True,False,611202 Online Subscription/Tool,True,xUKlwkMOsbfP3e4X8JDc,67c0057d96bbdd2c47d9916e,0225 VCA for domain (no accrual required),275.94
+611202 Online Subscription/Tool,0.959025657053788,True,False,611202 Online Subscription/Tool,True,xUKlwkMOsbfP3e4X8JDc,6859197e301fc76955108269,0625 VCA - Domain renewals - CAROUSELLAND.SG,77.37
+612002 Paid Search,0.86266487482952,False,False,612002 Paid Search,True,A17M26ij1P8uGEnRFtP0,692ec13ebdf09ee61238c250,0825-1025 HK services google campaign,-0.23
+141001 Computer Equipment - Cost,0.7506932015280505,False,False,141001 Computer Equipment - Cost,True,NCVkPmqmDBvcsDbVY92N,68a3d8633f45a179177de678,"0725 4units Apple14-inch MacBook Pro: Apple M4 Pro chip with 14-core CPU, 20-core GPU and 16-core Neural Engine - Space Black 48GB unified memory 512GB SSD storage 96W USB-C Power Adapter 14-inch Liquid Retina XDR display Three Thunderbolt 5 ports, HDMI port, SDXC card slot, headphone jack, MagSafe 3 port Backlit Magic Keyboard with Touch ID - US English",13120.0
+611202 Online Subscription/Tool,0.9065148178077744,True,False,611202 Online Subscription/Tool,True,8BiUT5aroEeGZ8jfM9R9,68397a1f302556d358d8cf25,0625  Couchdrop subscription ,119.99
+132098 IC Clearing account,0.7703046352008466,True,False,132098 IC Clearing account,True,8jeKMUuCoSmYfCbaR8Cm,665076f9bd7445c1cca2f0a3,0424-0624 Darwinbox Subscription Fee (Ox Luxe),101.33
+617104 Temporary Staff,0.9145374342263762,True,False,617104 Temporary Staff,True,oU9KTCs4AvUgo60zr5kO,690d9188e476552333e99652,1025 Extension hours fee,950.0
+611202 Online Subscription/Tool,0.7346633441926222,True,False,611202 Online Subscription/Tool,True,mvNPOZYCF0FtvAh0Q4iO,67a580bbf24a1bfc4da7c6f3,0425 Miros Service License,1000.0
+612031 Paid Content,0.9577279082456522,True,False,612031 Paid Content,True,BZU3LCKujGeOxGXbNXgT,6989951d4ec5be5478e90d4b,0126 Retainer,5000.0
+617207 Support Fee,0.9368121298729827,False,False,617207 Support Fee,True,H7Ta0nmj4GjzsZeuXz6A,6937f9ae15e05b0077aa28ea,"1125 IT support and automation for SMEs (MDM,  on/Off-boarding, procurement, inventory management, app  provisioning & IT support)",540.0
+617205 Consultancy Expense,0.9633703792728483,True,False,617205 Consultancy Expense,True,X4F7OugaZZgqMApZMyVe,6650680bbd7445c1cca2d71a,1023 20% OPEs Impairment Assessment,125.0
+611202 Online Subscription/Tool,0.7841339853003462,True,False,611202 Online Subscription/Tool,True,ldzMUWdT4dfxiU2n7oy7,6895e5baa40be3fdf1bf00a5,0825 Monthly Cost (MRC)Level 6 DID Incoming FOC 01 Aug 2025 to 31 Aug 2025,47.7
+132098 IC Clearing account,0.7921369792801577,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,66b9b389d9525fd9bf9bb737,0724 MY GAM - Mudah,1107.54
+612002 Paid Search,0.7126836962839377,False,False,612002 Paid Search,True,A17M26ij1P8uGEnRFtP0,68e39a75956b8eb3a618a50c,0925 services google campaign,3590.62
+134001 Prepaid Operating Expense,0.6717194008224536,True,True,134001 Prepaid Operating Expense,True,V4Db2KlhZZ9yb3Rgfl7S,6780dbd4fdd81e0252c06430,0125 Jobstreet Ad (for recharging to BU),2400.0
+619201 Equipment Expense,0.89864224186808,False,False,619201 Equipment Expense,True,NCVkPmqmDBvcsDbVY92N,66c852ec58c4af71687a0eb4,0724 AppleCare+ for 13-inch MacBook Air (M3),1080.0
+617303 Recruiter Fees,0.6237703654556797,True,True,617303 Recruiter Fees,True,xugD0K66WLHMQHAVzDSR,67ef79cb9a1996d83ccbe313,0325 Background Screening Services,110.0
+619209 Others,0.7609684445724387,False,False,619209 Others,True,g8FB4j8hTgAV5LPV82YF,661784025f59400e0703a980,0424 JTC Chilled Water Charge 2024,2503.0
+619203 Supplies/Expenses,0.6288875181327583,False,True,619203 Supplies/Expenses,True,64VU1OPE34jY6fuQCxjm,688b0babe66cc4ae73383892,0325 Supplies,28.64
+617303 Recruiter Fees,0.9272247417090629,False,False,617303 Recruiter Fees,True,VGpMltxLedu3HLJ4VwZ9,697042bdc1e9794ae68e04bf,112025 Work Pass Applications and Renewals,105.0
+611202 Online Subscription/Tool,0.9114512325096225,True,False,611202 Online Subscription/Tool,True,JmaXbMHiFNB0E3fxzoc6,695e1a23f22c15d0277de14c,0126 Zoom Workplace Pro Monthly,1.0
+151101 Trademarks - Cost,0.8268974657499082,False,False,617202 Legal Expenses,False,9uttFKe5Q4InVwOHZoV7,682d4c8bd7f0a42a619e7ea6,"0525 IR Refusal - IR No.1786082 Des New Zealand for ‘CAROUSELL' in Classes 9, 35 and 42 In the name of Carousell Pte Ltd  ",225.0
+511301 Display COGS,0.9580707007064494,True,False,511301 Display COGS,True,0LvGmwBxxm9uBQIncwaE,66e1062bd6bbbf4741e68f7f,0824 Tercept + Transaction Fee,330.0
+612031 Paid Content,0.9753371434822437,True,False,612031 Paid Content,True,BZU3LCKujGeOxGXbNXgT,68803ddd21575f6f3edaf6ce,0625 Retainer + 1 LIVE Adhoc,5500.0
+132098 IC Clearing account,0.852821122414557,False,False,132098 IC Clearing account,True,aKvOnH0w8RkCIHDKIVaY,6683b72855ede28a296cfd51,0524 GA360 for Carousell Group - Chotot gst,562.5
+511606 Audience Extension,0.6623624129764643,False,True,132098 IC Clearing account,False,bfN8jYCNYKQFk7yN2vvN,684010e8ab9280cdf05999c8,0525 HK Trade Desk_Media Fee/Platform Fee,278.13
+134001 Prepaid Operating Expense,0.7828105241440271,False,False,611202 Online Subscription/Tool,False,KcLS8RMd3UrRlSKbImS5,69005eb3693433dbdef70c13,1025 sendbird oct 2025,19934.0
+617202 Legal Expenses,0.7387167109985486,False,False,617202 Legal Expenses,True,WsTICGjhqs02Q7MDreMa,68088204598ba31b21c9d8b3,0325 Advisory for Employment matters,1000.0
+134001 Prepaid Operating Expense,0.6675942874672566,False,True,611202 Online Subscription/Tool,False,4oWhtfP6qrLVp1rGui9z,6789d96446336d90bb4555b9,"0125 Automate Mobile Tier 1 Jan 14, 2025 - Jan 13, 2026 (12 months)",22788.6
+132098 IC Clearing account,0.6510837369390843,False,True,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,66fe44893ca3f95807c09571,0924 PH Property Facebook,3264.0858000000003
+617205 Consultancy Expense,0.5737328237108258,False,True,617205 Consultancy Expense,True,wKcFJSP7PPyv6ERIY7yi,6889e463e66cc4ae7327c659,0525  Notarial Certificate and To Certify True Copy forCertificate of Residence of Carousell Pte Ltd,352.2
+617102 Customer Support - Zendesk,0.9288915627920347,False,False,617102 Customer Support - Zendesk,True,lL1pcuEf3q6ufBVg2R75,664f29642d6099875a9945c9,ZENDESK-MYREADRECEIPTS +13213360204 USA,157.21
+611202 Online Subscription/Tool,0.5773948892020215,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66cfea5d9b7ffc422df44b4a,GREETLY DENVER USA	,119.0
+619203 Supplies/Expenses,0.7204549169960772,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,693faebe2f8c14fc49b134ac,1125 Pantry Supplies,615.57
+619203 Supplies/Expenses,0.919856028608344,True,False,619203 Supplies/Expenses,True,tufZ6ITJYRPGtUyZ464Z,6743e7166276bbf4454e0914,1024 diffuser for luxury warehouse and showroom,140.0
+612016 Collateral,0.42531037893885437,False,True,612016 Collateral,True,gbCH1HhALf4wLlBQTE7w,66f283c55d18f73213223b0d,0824 Certified Comm Card,410.0
+619203 Supplies/Expenses,0.9369903035313124,False,False,619203 Supplies/Expenses,True,j2Q4TnAtTF4Zrto1IMYx,69783969cb1251d8878e9d37,1025 F&B purchase for office pantry (weekly basis) - VCA,16.03
+617207 Support Fee,0.3748522107492575,False,True,134001 Prepaid Operating Expense,False,nyS61a2Nsw8Paen1OPrj,6808d28f598ba31b21d387e1,0125 Biometrics reporting extraction monthly for CRS SG office 12 months IT support Maintenance Contract,6350.0
+511301 Display COGS,0.8623615967827823,False,False,511301 Display COGS,True,A17M26ij1P8uGEnRFtP0,67c57212a372b4e72cf839c0,0225 GAM (SG),2253.46
+619101 Travelling,0.9636821628489901,True,False,619101 Travelling,True,G7eErrrhF1YgcwcFg77v,6964f80404b575c3f1bf71f0,0126  flight -  SIU RUI QUEK ,107.2
+611101 Cloud server - AWS,0.9744803708519882,True,False,611101 Cloud server - AWS,True,CqDd0vpiICvu7gJ8rQJa,67a092a15977eedde82b0477,0125 AWS Service Charges,36.37
+132098 IC Clearing account,0.7898326833877752,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,66f0beb11aeedd1b2cddb750,0824 MY GAM - Mudah,934.3
+619207 Utilities,0.9890909557845142,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,6628ba5e56f2c0e67d8ac068,0424 8948299931 Electricity Services for SG Office (Jan-Dec 2024),1260.0
+611202 Online Subscription/Tool,0.9240048659485038,True,False,611202 Online Subscription/Tool,True,xUKlwkMOsbfP3e4X8JDc,69241e79eb9ef22b9f60599f,1125 VCA - Domain renewals - CAROUSELL.IO,137.21
+132098 IC Clearing account,0.7938569737183188,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,688d672814c3a74ed288b368,0725 SEM,49674.95
+614123 Employee On Record,0.9644496713353219,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,666034ed1984103f9ab0e5f3,062024 Glints Monthly Fee,2417.0564499999996
+511301 Display COGS,0.9580707007064494,True,False,511301 Display COGS,True,0LvGmwBxxm9uBQIncwaE,663b2970e3537af9ac36429f,0424 Tercept + Transaction Fee,330.0
+132098 IC Clearing account,0.9073831963069268,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,6850f727b96b39200e4e6760,0525 Looker Allocation,2892.52
+619203 Supplies/Expenses,0.9587063564137873,True,False,619203 Supplies/Expenses,True,L0ylCmwzBrhx2FHqnIXe,67174b4879b4da4e16d4f5e0,1024 Monthly rental Delonghi Prima Donna coffee machine,150.0
+611202 Online Subscription/Tool,0.8777672717790411,True,False,611202 Online Subscription/Tool,True,JmaXbMHiFNB0E3fxzoc6,67b2d1b33945da521c445ab7,0225 Payment for Zoom for SG Accounts,140.1
+612021 Branding,0.3076962466654424,False,True,612021 Branding,True,o0zKh37d3CJq6ZNVfJQp,676187c0660a409b4cc808dd,1124 TTS - Extra cables for freebies,380.0
+612005 Giveaway,0.7402656785562161,False,False,612005 Giveaway,True,lL1pcuEf3q6ufBVg2R75,66cffbae9b7ffc422df4af10,Tyler - CAPITALAND VOUCHER Singapore SGP	,2410.0
+611202 Online Subscription/Tool,0.6451051980361602,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66f38d459001afc1c735613e,TEMPORAL TECHNOLOGIES +12532027935 USA	,352.18
+612002 Paid Search,0.8335289508893234,False,False,612002 Paid Search,True,82RZiBUxCyZg9rn4iof5,66bd842a17a611bfc4c8a450,0724 - SG Services Bing Always on SEM,312.47
+617202 Legal Expenses,0.849114402885383,False,False,617202 Legal Expenses,True,9uttFKe5Q4InVwOHZoV7,68620b528d9b36d0a3ad32c3,0525 charges for IR Refusal - IR No. 1786982 Des Japan for Carousell,2084.94
+134001 Prepaid Operating Expense,0.48559891537607475,True,True,134001 Prepaid Operating Expense,True,at9wb6cm4OXue9QVlOMZ,697af6f6507f2f169ff4f5e2,1225 Carousell Linkedin Payment,18994.81
+617205 Consultancy Expense,0.7359390766405122,False,False,617205 Consultancy Expense,True,PodbRNlcJbDMYtsgGt0S,67b319da6157be06bf23799c,Data Scrapping Vendor,2736.0
+617205 Consultancy Expense,0.9818661360494019,True,False,617205 Consultancy Expense,True,X4F7OugaZZgqMApZMyVe,6650680bbd7445c1cca2d71a,1223 2023 Impairment Assessment,7500.0
+619102 Accommodation,0.35683360831425465,False,True,619102 Accommodation,True,Ok6jFW9STKLk7kvKm7dE,690316867e9aea15b3c5755f,0925 Hotel Accomodation - MY,266.51
+611202 Online Subscription/Tool,0.8019005947679644,True,False,611202 Online Subscription/Tool,True,ldzMUWdT4dfxiU2n7oy7,68c2892017c4421311b315d4,0925 Monthly Cost (MRC)Level 6 DID Incoming FOC 01 Sep 2025 to 30 Sep 2025,47.7
+511102 External Commission,0.9812399551744362,True,False,511102 External Commission,True,8y610HSLzsdRhbC7Nqo8,66a9d1c85f7aee498bc94bde,"0624 Transaction Charge - DBS IPP June 2024(SGD 160,360.00 x 0.2%)",320.72
+619202 Cleaning,0.984901346028168,True,False,619202 Cleaning,True,pIhNHXXmhSUQOgDoaOnU,68da3c3fbd82e5d219da16a8,0925 SG Office Cleaning,3800.0
+132098 IC Clearing account,0.37252985675449285,False,True,132098 IC Clearing account,True,82RZiBUxCyZg9rn4iof5,6655b38505871cc2a5289ce6,0424 SG Autos Bing Q2 - Oneshift,2965.84
+617103 Subcontractors/Outsource,0.9368861333365676,True,False,617103 Subcontractors/Outsource,True,HdMknMeW9Cgupkmnsdh9,6729985f328a096cd617e7fa, 1024 Data engineering vendor,110020.0
+142101 Office Equipment - Cost,0.8458860927520299,False,False,142101 Office Equipment - Cost,True,rRbCCZ03GCi5B731DCT6,68c22ed9163c21e9a94c9f8f,0925 Asus Compute System CN65H3,1300.0
+617103 Subcontractors/Outsource,0.9387213853104819,True,False,617103 Subcontractors/Outsource,True,RmEub47xaV8rpd2aDSuq,664c25b5bebf86d28d1a3a33,0424 Part-timer telesales ,440.0
+611202 Online Subscription/Tool,0.8673349441395325,True,False,611202 Online Subscription/Tool,True,OBRq3W4s3PrOnsHXb5pt,686340f16f11062c23764412,0625 - Language Inspired - USD 1200.00,204.88
+611202 Online Subscription/Tool,0.7099518087198484,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6628bc80f1886cc8aac9a9a8,NRI*NEW RELIC 888-643-8776 USA		,1520.4
+614123 Employee On Record,0.9614282273640713,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,686b40679e1dd506f50dcfa0,0725 Jul Glints Invoice,2961.44
+132098 IC Clearing account,0.7652716124705846,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,6982f62b83888e7f45902109,1225,2892.52
+619201 Equipment Expense,0.41534699288372123,False,True,132098 IC Clearing account,False,H7Ta0nmj4GjzsZeuXz6A,66d7d1f820635d3bbe27b30e,0724 INV-7732 Laptop (Apple MacBook Pro 13 16GB/512GB: C02G60GHML7H) Hrishi Eathakotha to India storage Name: Hrishi Eathakotha,35.0
+611202 Online Subscription/Tool,0.7912310674437882,False,False,611202 Online Subscription/Tool,True,PUFLGwAsGqXRsERkjGXm,695e2f2df22c15d0277e9519,1225 VONAGE SG,3000.0
+611202 Online Subscription/Tool,0.9085684368451907,True,False,611202 Online Subscription/Tool,True,mCZC5opZSxa1FmCCYVEB,68245a53b35597edb48e6555,0525 Github,4900.0
+611202 Online Subscription/Tool,0.9085684368451907,True,False,611202 Online Subscription/Tool,True,mCZC5opZSxa1FmCCYVEB,685238d3bb07a96284b06ba5,0625 Github,4900.0
+611202 Online Subscription/Tool,0.47503446604569144,False,True,611202 Online Subscription/Tool,True,PUFLGwAsGqXRsERkjGXm,661e2b80d86a5a1803ea6933,0224 Vonage SMS Cost. - ID,5912.233679999999
+619502 Bank Charges,0.9686324809821959,False,False,619502 Bank Charges,True,MEw1RFnjOTYVxwSjEM9K,686f9327e0c13905f97dec0b,0425-0625 Payment Usage,90.92
+614123 Employee On Record,0.9446606169207731,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,67c815031ed8e48a2e285b7a,0325 Payment to Glints for advanced THR payment,163.68
+619201 Equipment Expense,0.5154771030922305,False,True,619201 Equipment Expense,True,lL1pcuEf3q6ufBVg2R75,6747d9f30fff305633bba1e0,"Lazada, Amazon	",3681.14
+617203 Tax Fee,0.9737765406968151,True,False,617203 Tax Fee,True,ZDu2RIURPeLzEsTVRPwU,6960630cd391d292c8af0cb9,Tax - additional tax fees - OneKyat,464.8
+132098 IC Clearing account,0.5060013757756294,False,True,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,661ce36bc589c37b84d5537f,0324 Goods Taiwan Q1 2024,8589.505000000001
+617205 Consultancy Expense,0.75044942233825,False,False,132098 IC Clearing account,False,PodbRNlcJbDMYtsgGt0S,67b319da6157be06bf23799c,Data Scrapping Vendor,4560.0
+619515 Engagement,0.3029009096170657,False,True,619515 Engagement,True,PFuGXvSxLAHJMqyvFIkS,674d5d93022c326cb8c88a49,0924 LSA Plaque Production (Revised),4833.6
+611202 Online Subscription/Tool,0.7003067596812372,False,False,611202 Online Subscription/Tool,True,CIR35oQFG6m4RA3c0yI7,690e1d1994becea7edf8153f,1025 SIFT Science SG,4620.0
+134002 Prepaid Insurance,0.9334772506957828,False,False,134002 Prepaid Insurance,True,vtIzgRob65bnPQOM8eK7,66bc54d788239b41fc88fe2a,0424 to 0625  Employee Insurance - Mercer,115308.7554051
+619201 Equipment Expense,0.6722859257301306,True,True,619201 Equipment Expense,True,zWN2KDmGxnehvKgDSoWS,69796d4bd8863c97abacfb1f,"0126  Fingerprint + Face+ Door Access Card System Package for B1 To replace the Existing Door Access in to DS-K1T342MFWX-E1 Face Recognition Access Controller Ebelco 600lbs Magnetic lock with LED, Emergency break-glass , Exit release button, DC-12V 13Amp power supply with 7AH back-up battery, Installation of Equipment cabling work and Testing and Commissioning, Emid Card Free10Pcs ",450.0
+132098 IC Clearing account,0.4381738582655225,False,True,132098 IC Clearing account,True,Y5TKBuF1J57KXH1e7mx3,6627206cd86a5a1803f2c094,0424 -Sales Cloud - Enterprise Edition (15-May-2024 - 14-Aug-2024) CRS MY,1382.28926
+134001 Prepaid Operating Expense,0.8026353112935248,False,False,134001 Prepaid Operating Expense,True,KcLS8RMd3UrRlSKbImS5,69005eb3693433dbdef70c13,1125 sendbird nov 2025,19934.0
+612016 Collateral,0.848182788725198,False,False,612016 Collateral,True,diwffeRSdR4IBlL0ONvD,674576b4ad5ed19aa52b5bee,1124 [SG] Awards for Specialist Merchants Goods,987.75
+132098 IC Clearing account,0.8161760854743548,False,False,132098 IC Clearing account,True,aKvOnH0w8RkCIHDKIVaY,6683b72855ede28a296cfd51,0524 GA360 for Carousell Group - Chotot,6250.0
+611202 Online Subscription/Tool,0.916825509510383,True,False,611202 Online Subscription/Tool,True,31LefbQ4jVTqxsNFpcYw,693fe7822f8c14fc49b47a5b,1225 Greetly Monthly Subscription,119.0
+612001 Paid Social,0.6959840935194036,False,True,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,6728379745b782d5629c70bc,1024 Brand Campaign,5815.65
+612007 Events/Community meetup,0.8788632485723971,False,False,612007 Events/Community meetup,True,64VU1OPE34jY6fuQCxjm,690319157e9aea15b3c59d6f,0925 Little Caroupreneur 2025 - Event Props & Collaterals (with buffer),70.49
+617104 Temporary Staff,0.9457293106940554,True,False,617104 Temporary Staff,True,A7d9eRIy5UxpZSipMjca,674fb1ea2afd350d4510abc8,"1124 Working Hours - 9am to 1pm, Weekdays, 3 times a Week Location: Singapore - 79 One North Scope of Work: Monitoring of Office Network Infrastructure Dealing with hardware and application support queries and issues, report to helpdesk Troubleshoot problems associated with network connectivity and workstation, hardware & software Perform general preventive maintenance tasks on computers, laptops, printers Liaise with Senior Engineer remotely/physically and provide smart hands Laptops & Macbook deployment Pickup Macbook and deliver to service center and vice-versa, one trip per month",2700.0
+617103 Subcontractors/Outsource,0.9356676490250985,True,False,617103 Subcontractors/Outsource,True,uHkLezUjGFwqrMmaPuUG,696c7f7897a439b8df878dda,1225-Product Catalog mngt & ops,90.0
+611202 Online Subscription/Tool,0.7521379279993157,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6789fa642c5e4b14bf47455c,0125 Payment for Zoom for SG Accounts,222.501
+617202 Legal Expenses,0.9006664098895844,True,False,617202 Legal Expenses,True,GHhKrCLwESIgUhtSp00b,6706146145eea2038e950442,Project Libra - Legal,131.55
+223001 Salaries Payable,0.9899478885130673,True,False,223001 Salaries Payable,True,wzh4FrzeNYM5ErLIoZac,68ad264fec403c385ead4440,0825 1375 Tax Directives,7371.74
+617303 Recruiter Fees,0.9490192454334851,False,False,132098 IC Clearing account,False,VGpMltxLedu3HLJ4VwZ9,685931df301fc76955138020,0625 Work Permit for HEMA RAMESH - Refash,35.0
+612005 Giveaway,0.801751302513112,False,False,612005 Giveaway,True,lL1pcuEf3q6ufBVg2R75,679748057c3e60e681edb54b,0125 CNY Gifts for Merchants,1252.73
+132098 IC Clearing account,0.8656654125787605,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,6672cd5de0a2ec00b601ed5b,0624 Chotot,1242.6
+619203 Supplies/Expenses,0.9836920856970632,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,68d63fafde7623be4774f6ea,0825 F&B purchase for office pantry (weekly basis),733.66
+617205 Consultancy Expense,0.6415493782813697,False,True,511601 Others,False,BNRvPIcR3xfxakGPC7CC,666023861984103f9ab0b393,0224 Campaign giveaway - Volvo VN0T2(A) SMR2714L,37000.0
+614123 Employee On Record,0.97534494791602,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,67edf8b3619ce07f1c33553d,0425 April Glints Invoice,3041.0
+617205 Consultancy Expense,0.482637114664548,False,True,614336 Employee Training,False,9cnL9rFDggFnnOxkzF3y,68ee10acc5b7898febdb06c7,0925 - AI Festival Payment,1080.0
+614123 Employee On Record,0.9752754949797462,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,667542522f9b0a6c37697712,0624 Glints Monthly Fee,505.0009
+134004 Prepaid Subscription,0.2462011507757955,False,True,611202 Online Subscription/Tool,False,ekJJj7YJW2kD8sVFlXG9,69265752b2c9879c3cc83306,1125 UptimeRobot Annual 100 monitors annual renewal,348.0
+132098 IC Clearing account,0.8422154271203109,True,False,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,6678e3559edf58810860a1f8,0624 Mudah Linkedin Payment,9691.84
+134001 Prepaid Operating Expense,0.825310410986307,True,False,134001 Prepaid Operating Expense,True,OKQ8xdwEti4kiWDZHLXG,661ca04fc589c37b84d4fcc0,1124 SG Membership to 31-Dec-2024,450.0
+617205 Consultancy Expense,0.9838396889541247,True,False,617205 Consultancy Expense,True,UJN4r2OnDMJ7jcICGmMC,68ff34c7e3bfde43cfe91df0,0625 Carousell Goodwill Impairement Assessment,5000.0
+619203 Supplies/Expenses,0.8387065727838242,True,False,619203 Supplies/Expenses,True,q9mmH47AnH3LAk8G0WjK,685933b2301fc76955138373,0625 office Supplies,242.89
+611202 Online Subscription/Tool,0.5060927057189969,False,True,611202 Online Subscription/Tool,True,brlVzdvJJvy4v1l4DxtS,6846b52ff3c9691d1321a5bc,0525 SG Subscription Management,5139.608
+134001 Prepaid Operating Expense,0.825310410986307,True,False,134001 Prepaid Operating Expense,True,OKQ8xdwEti4kiWDZHLXG,661ca04fc589c37b84d4fcc0,1024 SG Membership to 31-Dec-2024,450.0
+619206 Telephone & Internet,0.9887175229795188,True,False,619206 Telephone & Internet,True,eMyEel2T1nxrCHrPpQbz,691e8934cedfdb699322babe,1125 GigE Fibre 2Gbps Static Internet,829.0
+617103 Subcontractors/Outsource,0.9614974083189253,True,False,617103 Subcontractors/Outsource,True,83VznVpU6nyp0edI0fiE,67b7ec76466e66e0d7a2d984,0125 Digitexx BPO Budget,83672.0
+614123 Employee On Record,0.9750415191013391,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,67ca869a9dfe8df20f944225,0325 March Glints Invoice,3157.15
+612009 Agency Commission/Retainer Fee,0.9692872214959797,True,False,612009 Agency Commission/Retainer Fee,True,lB3h31Zvmf83dQNHV1in,685912c8301fc769550faf02,"0625 voice over service for spike campaign (singapore - chinese version) - central, marketing, brand",270.15
+619203 Supplies/Expenses,0.6609401985882586,True,True,619515 Engagement,False,hN0x4DfKdzf4DOrM5ec5,67c0102596bbdd2c47dafe5b,0225 Alcohol purchased for Luxury CNY Event,226.98
+132098 IC Clearing account,0.8281873848054314,False,False,132098 IC Clearing account,True,fzS9iUgai9GGi5jhtSaQ,6613bd53d24a7f8b003ff9b9,0424 Enteprise - Data - Mudah,153.32000000000002
+611202 Online Subscription/Tool,0.5066582579909348,False,True,611202 Online Subscription/Tool,True,xqp1L1yWtYW4mdFSx359,67a09287d96675c7f376bcb5,0225 - CRS Enterprise CDN and WAF,8944.0
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,684bf4bf10c289301400fc83,0625 - CircleCI,112.2
+619203 Supplies/Expenses,0.9625491757355509,True,False,619203 Supplies/Expenses,True,L0ylCmwzBrhx2FHqnIXe,6646c27bc3a7738ea6eb434e,0524 Monthly rental Delonghi Prima Donna coffee machine.,80.0
+619209 Others,0.9834287043261263,True,False,619209 Others,True,CZU8x9iibW6yfBz8IAh3,6745acb0a1cb4b35e70cfd98,1124 Meter Charges,170.43
+611202 Online Subscription/Tool,0.7761861698128999,False,False,611202 Online Subscription/Tool,True,CIR35oQFG6m4RA3c0yI7,67aa2e6de7dbb22931ccd63c,0125 SIFT Science SG,981.9822
+614304 Insurance expenses,0.7205426588561777,False,False,614304 Insurance expenses,True,vtIzgRob65bnPQOM8eK7,67f63cdb0a4a852ed110c06b,0524 CRS,1110.48
+511301 Display COGS,0.8464303022750025,True,False,511301 Display COGS,True,02PGvHiHdHywSpHLUw1g,668277230bee9b78dfd48b5b,0624 SG LiveRamp Campaign Reports (M1),500.0
+132098 IC Clearing account,0.6561272861909043,False,True,132098 IC Clearing account,True,Y0nuUR4bWvAiuGQ8Ff5A,68789c7609cdf6f86d31350a,Acrobat Pro - Enterprise (Allocation) From 30-APR-2025 to 29-APR-2026,6719.04
+611202 Online Subscription/Tool,0.9151770616004606,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,678df9a3e6aee1fc9403ae73,1124 - CircleCI,112.2
+132098 IC Clearing account,0.9270620290401677,False,False,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,67c91b7bf3b5632e1fd133a9,0225 VONAGE Allocation PH,87.23500000000001
+617205 Consultancy Expense,0.9709756557233878,True,False,617205 Consultancy Expense,True,UJN4r2OnDMJ7jcICGmMC,68ff34c7e3bfde43cfe91df0,0225 Carousell ESOP Valuation,2916.67
+611202 Online Subscription/Tool,0.7950432830227279,False,False,611202 Online Subscription/Tool,True,PUFLGwAsGqXRsERkjGXm,695e2f2df22c15d0277e9519,1225 VONAGE SG,257.67
+614123 Employee On Record,0.9471782217539956,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,6660358d1984103f9ab0e7e7,062024 Glints Monthly Fee,34603.000250000005
+617205 Consultancy Expense,0.7369043010411475,False,False,134001 Prepaid Operating Expense,False,S0Lw2pzqEqUQm4l71kLY,6620de2ed86a5a1803edc9a5,TIA advertorial,7830.0
+151101 Trademarks - Cost,0.6376934414502001,False,True,617202 Legal Expenses,False,9uttFKe5Q4InVwOHZoV7,685a5e9f301fc769551f4645,"0625 IR Refusal - IR No.1786082 Des Malaysia for‘CAROUSELL' Application No. TM2024010965 in Classes 9, 35 and 42In the name of Carousell Pte Ltd",725.0
+611202 Online Subscription/Tool,0.8345223234581952,True,False,611202 Online Subscription/Tool,True,jdmr9pJ0WHqso4Wh3hCa,68e36c65956b8eb3a613adb2,1025 Branch,7083.33
+612002 Paid Search,0.9173058166233246,False,False,612002 Paid Search,True,A17M26ij1P8uGEnRFtP0,668e0caadd0e1826373666d7,0624 - SG Services Google,17803.302
+619203 Supplies/Expenses,0.8262720383774148,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,693faaf261197231e4464d4b,1025 Pantry Supplies,12.45
+619205 Repairs and Maintenance,0.9597763253124295,True,False,619205 Repairs and Maintenance,True,z5addlgrmQS6Jq34ZKFF,675ac3767ab6382771a60378,1124 Repair of aircon in the Luxury room,1500.0
+611202 Online Subscription/Tool,0.8216245140610459,True,False,611202 Online Subscription/Tool,True,OBRq3W4s3PrOnsHXb5pt,686340f16f11062c23764412,0625 - Language Inspired - USD 1200.00,1200.0
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,69802ebce85d532c0db9de56,0126 - CircleCI,112.2
+132098 IC Clearing account,0.88220687255263,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,6655b55405871cc2a528a0be,0524 Mudah,484.5
+612005 Giveaway,0.8570366663038025,False,False,612005 Giveaway,True,cuCOP0hZdTdUxr3OPPWn,6964adfcb3575731c60f393f,1125 SG Home Cluster CNY Mahjong Tiles ,189.56
+611203 Product Platform,0.8681918260383696,False,False,611203 Product Platform,True,lL1pcuEf3q6ufBVg2R75,664f29642d6099875a9945c9,PLYTIX +34691132785 ESP,1104.42
+132098 IC Clearing account,0.8853891840723132,False,False,132098 IC Clearing account,True,CIR35oQFG6m4RA3c0yI7,67cf092c0005dad5832484e3,0225 SIFT Science Allocation,7148.009
+617201 Audit Fee,0.969946868793138,False,False,617201 Audit Fee,True,IauJAnmgWoWo9JbHN7Vs,674ece8acfdf0ffba8633600,0324 - Audit fees,39483.2971475
+611202 Online Subscription/Tool,0.8961986867531938,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,677deef1e26c0a8dc2743468,1224 Greetly Monthly Subscription,119.0
+611202 Online Subscription/Tool,0.4903117602013792,False,True,611202 Online Subscription/Tool,True,PUFLGwAsGqXRsERkjGXm,66e165cf571375a9c1fdb59b,0824 Vonage SMS Cost. - ID,5327.115999999999
+231101 Customer Prepayment,0.9713285975288094,True,False,231101 Customer Prepayment,True,8y2BQtMF74TubxeuYeAQ,6761855f660a409b4cc7f929,1224 Jet E Motor Trading double payment refund,1088.0
+619207 Utilities,0.9827352905738905,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,66bc80e56f11559d6bde827d,0824 Acct. No. 8948437283 Electricity Services,491.53
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,67ea07b90d170c911c4c37ca,0325 - CircleCI,112.2
+142101 Office Equipment - Cost,0.562906627590639,False,True,142101 Office Equipment - Cost,True,rRbCCZ03GCi5B731DCT6,687f10786f843a8caebf64f1,0725 TP-Link SG6428XHP Omada 24-Port Gigabit Stackable L3Managed PoE+ Switch with 4 10G Slots,2120.0
+619518 Courier and postage,0.9869051958789125,True,False,619518 Courier and postage,True,TJhyM9fAecaK11P2XfDf,68bfd617149509a8506b6548,0825 DHL Deliveries,51.64
+132098 IC Clearing account,0.8021002176937686,True,False,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,6850fb4f9d8962dea4e98677,0625 one Shift Linkedin Payment,904.08
+617207 Support Fee,0.9368626121954017,False,False,617207 Support Fee,True,H7Ta0nmj4GjzsZeuXz6A,67161398a61dd1a54240bf8d,"0924 IT support and automation for SMEs (MDM,  on/Off-boarding, procurement, inventory management, app  provisioning & IT support) ",513.0
+611202 Online Subscription/Tool,0.7368449046522835,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66f38d459001afc1c735613e,NRI*NEW RELIC 888-643-8776 USA	,1043.1
+617101 Customer Support - Others,0.9777983771978012,True,False,617101 Customer Support - Others,True,fRM6BdhL99zWvq0B9HRF,6980328d239c80f07497b121,Emily@Carousell Monthly fees,22000.0
+141001 Computer Equipment - Cost,0.918107940608949,False,False,141001 Computer Equipment - Cost,True,NCVkPmqmDBvcsDbVY92N,66c852ec58c4af71687a0eb4,0724 Apple 13-inch MacBook Air,6832.0
+612002 Paid Search,0.36909969299915735,False,True,611202 Online Subscription/Tool,False,A17M26ij1P8uGEnRFtP0,6858fb4c301fc769550d4271,0525 Registration of Chrome Web Store Developer,4.59
+614123 Employee On Record,0.9607224917539968,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,68a2abbffedc5c8c7b653b06,0825 Monthly cost for Aug 2025,22261.0
+617205 Consultancy Expense,0.4998723620914632,False,True,617202 Legal Expenses,False,wKcFJSP7PPyv6ERIY7yi,66b5e1722ca2a7d67f86494f,0624 Notary Fees - FY23 Audit,1756.6
+614123 Employee On Record,0.9515611286968874,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,682d430d3607f7de6be19628,0525 Monthly cost for May 2025,1.44
+611202 Online Subscription/Tool,0.6805799038689035,False,True,611202 Online Subscription/Tool,True,xqp1L1yWtYW4mdFSx359,663357cd13843000e279e4a5,0424 CRS,2730.3
+611202 Online Subscription/Tool,0.8345223234581952,True,False,611202 Online Subscription/Tool,True,jdmr9pJ0WHqso4Wh3hCa,689052df4706e9be57d1a88e,0825 Branch,7083.33
+614123 Employee On Record,0.9690314985851481,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,692ebc3dbdf09ee612389de3,1225 Glints Invoice Reimbursement,308.09
+134001 Prepaid Operating Expense,0.4803035770966563,True,True,134001 Prepaid Operating Expense,True,at9wb6cm4OXue9QVlOMZ,677e7002fab65a7c0b06d53a,1224 Carousell Linkedin Payment,20217.01
+619205 Repairs and Maintenance,0.8979622382060622,True,False,619205 Repairs and Maintenance,True,c71z93z0YtDiEWrUxWZ3,67edf2b4062e237ad1f45844,"1224 AppleCare+	Service	Fee	for	Mac	(Screen/Enclosure), Lid	Angle	Sensor,  Display,	Space	Gray",126.61
+619203 Supplies/Expenses,0.7345193793873708,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,6912acb15a53f4211748e390,0825 Pantry Supplies,521.41
+614304 Insurance expenses,0.42194971182448227,False,True,614304 Insurance expenses,True,IxrEBzzoMn7WbJqchcHd,696dddacde0f5b9c82784f15,0126 Insurance - QUEK SIU RUI - VCA,45.48
+611202 Online Subscription/Tool,0.7346633441926222,True,False,134001 Prepaid Operating Expense,False,mvNPOZYCF0FtvAh0Q4iO,674eadfc11946bef287749dd,0125 Miros Service License,1000.0
+132098 IC Clearing account,0.6139802912820022,False,True,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,66ec0deeecdb44137eb3a756,0824 Looker MY,329.79
+619210 Subscription,0.9114149500937867,False,False,611202 Online Subscription/Tool,False,bIyfGwdYjLrzE522reQo,67244db3818439c90e1814bd,oct ST sub,9.082557
+132098 IC Clearing account,0.6584601664271221,False,True,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,661e2b80d86a5a1803ea6933,0224 Vonage SMS Cost. - MY,6339.98948
+132098 IC Clearing account,0.8224706205645952,False,False,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,66e165cf571375a9c1fdb59b,0824 Vonage SMS Cost. - HK,7699.214
+612014 Marketing Promo Costs,0.8306024733429811,True,False,612014 Marketing Promo Costs,True,x9rLs4LGiQIxpK5SvdBW,68d37c67bab15a3ae0bc77c9,0925 SG Services Merchant Payment,180.0
+232101 Lease payable,0.89373746843101,False,False,232101 Lease payable,True,g8FB4j8hTgAV5LPV82YF,668e2f22dd0e1826373777ee,0724 JTC Office Rental 2024,68804.0
+611202 Online Subscription/Tool,0.8422048878419536,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,672897b3681c93a912ba55e2,1024 Docker team Subscription,992.0
+134001 Prepaid Operating Expense,0.6350057524303665,False,True,611202 Online Subscription/Tool,False,CycdNXjWn8NVasRonRCh,69672b616d4ea75b302a7f5a,1225 - Professional Services: NetCash Implementation by Netgain and Customisation for data push to NetCash 30% Upon Training Sign Off,5160.6
+619208 Insurance,0.8933640799242939,True,False,619208 Insurance,True,gx3ttMR6T1pO7xb5PO51,68afd3c4dbcd2b717f4ac849,0525-0326 INDUSTRIAL ALL RISKS,791.51
+619203 Supplies/Expenses,0.7721470993150639,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,693faebe2f8c14fc49b134ac,1125 Pantry Supplies - discount,-50.0
+619201 Equipment Expense,0.7035472260503766,True,False,619201 Equipment Expense,True,QrGdvUINHBQ2s6HmFv4k,68e5cf138fe5551706ea564f,1025 RMA-DTH-SENRoom Alert Digital Temperature & Humidity Sensor 25' (7.62 m),1014.3
+612024 TV Ads,0.897562486906405,False,False,612024 TV Ads,True,bfN8jYCNYKQFk7yN2vvN,68bad4440ddcea07f7f76fa5,0825 Connected TV,1427.27
+151101 Trademarks - Cost,0.8866505890734752,False,False,151101 Trademarks - Cost,True,9uttFKe5Q4InVwOHZoV7,685002004deb25eb8dc2beb1,0325 Renewal of International Registration No. 1270769  ‘ ’ designating Australia in Classes 35 and 42 and China in Class 35 In the name of Carousell Pte. Ltd. ,2431.067
+134001 Prepaid Operating Expense,0.7176308914703405,False,False,134001 Prepaid Operating Expense,True,uJjiPZ9Zhj8nPwpASydV,69840318ff33e42db83de263,1026 - WhatsApp Monthly Fee Contract,38.0
+611202 Online Subscription/Tool,0.590931118013956,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,67289554681c93a912ba55b8,1024 GeoTrust Wildcard DV1 Year,510.0
+614306 Other Employee Expenses,0.505001302592261,False,True,614306 Other Employee Expenses,True,Sdo77dqAgGk4K3SF5iet,66c3f6be0c65cc4abd367409,0724 namecards for emloyees,48.0
+132098 IC Clearing account,0.9075780564590976,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,677e7cee120cb726cef83a1e,1124 Allocation,2799.21
+614101 Salaries,0.9199055937382973,False,False,614101 Salaries,True,uVxUIafc42VT0aBxFd4p,682db6dfd7f0a42a61a7f385,0525 Special Arrangement - Payroll for Mohd Fikhril Hakim Bin Hamzah [EMP2285],854.51
+611202 Online Subscription/Tool,0.394960012631228,False,True,611202 Online Subscription/Tool,True,r8GpizJBxnWJC9IwPW2p,68b12da23fc59c10943309ed,0925 Atlassian Monthly payment subscription,6129.15
+617104 Temporary Staff,0.7561255547578305,True,False,617104 Temporary Staff,True,A7d9eRIy5UxpZSipMjca,68be75e19d44f78aa12e3a4c,"0825 As per our quotation ref: PGAP-DL-250171 Scope of work: End user tech support (Remote & Onsite), Triage & troubleshooting User Account Management, Detection of potential major incidents & problems Proactive maintenance and incident management, patch & software installation Issue documents & resolution steps, desk moves, additions of changes AV/VC event support, Asset inventory & management",1689.0
+612001 Paid Social,0.7985408321326286,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,665712b91d0fc61e9d5141c0,0424 Luxury Meta Ads,4746.04
+619209 Others,0.6607296458472626,False,True,619209 Others,True,IauJAnmgWoWo9JbHN7Vs,696635c948b457722b9e13dc,FY2025 - Estimated Audit Fees,458.33
+617205 Consultancy Expense,0.6931955008093285,False,True,132098 IC Clearing account,False,f9TZSscLVrn5uSGLH48f,68654b84882f69c75dbe973a,0625 Monetization and Growth diagnostic project - Travel expense,983.89
+614336 Employee Training,0.8884288767669417,False,False,614336 Employee Training,True,lL1pcuEf3q6ufBVg2R75,66a367bac9903293bfcfd668,0624 group guild gathering,7790.12
+611202 Online Subscription/Tool,0.9619752674156704,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,68638f09e4440b32dd5b944a,0725 - CircleCI,450.0
+617303 Recruiter Fees,0.8039116925061882,False,False,617303 Recruiter Fees,True,VGpMltxLedu3HLJ4VwZ9,67b30ec56157be06bf224b75,0125 Mom charges - recruiter fees,100.0
+132098 IC Clearing account,0.6762028914856875,False,True,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,67283798a97c0f49f87da228,1024 HK FB Ads Goods,734.8660000000001
+619101 Travelling,0.9321722004156111,False,False,619101 Travelling,True,IxrEBzzoMn7WbJqchcHd,692032b1522aedf4092c94ec,1125 flight insurance - SR,35.0
+511606 Audience Extension,0.946640255231042,False,False,511606 Audience Extension,True,bfN8jYCNYKQFk7yN2vvN,6983fcf0ff33e42db83dac8f,1225 SG Trade Desk_Media Fee/Platform Fee,552.12
+132098 IC Clearing account,0.30577060849192556,False,True,611202 Online Subscription/Tool,False,8Lm1RWoO9yUPS2Y1i8Ky,6690c7c022ef868f48106d77,0624-0125 Google  Meet Hardware - Renewal Domain thecarousell.com,333.34
+232101 Lease payable,0.38035063971913624,False,True,619204 Rental,False,g8FB4j8hTgAV5LPV82YF,69368bf77e6da2abd6facbcc,1225 SG Office Rent in December,66876.56
+617104 Temporary Staff,0.9457293106940554,True,False,617104 Temporary Staff,True,A7d9eRIy5UxpZSipMjca,6824099c270155db371485f8,"0425 Working Hours - 9am to 1pm, Weekdays, 3 times a Week Location: Singapore - 79 One North Scope of Work: Monitoring of Office Network Infrastructure Dealing with hardware and application support queries and issues, report to helpdesk Troubleshoot problems associated with network connectivity and workstation, hardware & software Perform general preventive maintenance tasks on computers, laptops, printers Liaise with Senior Engineer remotely/physically and provide smart hands Laptops & Macbook deployment Pickup Macbook and deliver to service center and vice-versa, one trip per month",2700.0
+132098 IC Clearing account,0.7593523453311031,False,False,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,677e75cdf81879a016e46578,1224 PH Property FB,73.72140999999999
+132098 IC Clearing account,0.8378670960015027,True,False,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,670ddf7276579ecfe0327c52,0924 OneShift Linkedin Payment,978.5
+612005 Giveaway,0.8440416915252754,False,False,612005 Giveaway,True,cuCOP0hZdTdUxr3OPPWn,6979d8bc507f2f169fec32ab,1125 SG Home Cluster CNY Mahjong Tiles ,546.46
+511301 Display COGS,0.862587078014389,False,False,511301 Display COGS,True,A17M26ij1P8uGEnRFtP0,692ea0c7bdf09ee61237a9f5,1125 GAM (SG),2611.47
+612005 Giveaway,0.2596987712859361,False,True,132098 IC Clearing account,False,cuCOP0hZdTdUxr3OPPWn,6883275de23b5ed5222d0cbc,0725 magnetic pins RMB520 + shipping RMB51 for the luxury team. ,96.94
+611202 Online Subscription/Tool,0.9619752674156704,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,68902ac14706e9be57cfedbf,0825 - CircleCI,450.0
+132098 IC Clearing account,0.7109347041072936,False,False,132098 IC Clearing account,True,vtIzgRob65bnPQOM8eK7,691c15ff1efbd1bbd928a3db,0725 - 0626 GPA One Shift Pte Ltd 134,441.93
+619209 Others,0.7064491263802167,False,False,619209 Others,True,g8FB4j8hTgAV5LPV82YF,67f4aa9f2553abf59baa6cde,0425 JTC Service Charge 2025,11118.67
+611202 Online Subscription/Tool,0.8835651730695558,True,False,611202 Online Subscription/Tool,True,goiSWc8VvzUX8XOOiAc5,68807dac21575f6f3ee0e255,0625 - DigiCert,126.0
+614302 FWL,0.9052042348350258,False,False,614302 FWL,True,VGpMltxLedu3HLJ4VwZ9,6964a0a4b3575731c60eaa0c,1225 MoM charges - levy,5500.0
+141001 Computer Equipment - Cost,0.8914865994125301,False,False,141001 Computer Equipment - Cost,True,C8L3imc1Ii8eCGbq08a5,68d2680310818c5c951d0dc6,"0925 - 1unit LENOVO V15-IRU 83A100UPID GX41K04313Intel® Core i5-13420H, 16GB, 512GB SSD, 15.6'' FHD IPS AG, Win11 Home, WIFI, Bluetooth, 1x USB 2.0, 1x USB 3.2 Gen 1, 1x USB-C® 3.2 Gen 1 (support data transfer, Power Delivery 3.0 and DisplayPort™ 1.2), 1x HDMI® 1.4b, 1x Ethernet (RJ-45), 1x Headphone / microphone combo jack (3.5mm), 1x Power connector"", Office Home 2024 & MIL-STD-810H, Iron Grey, WARRANTY 3/3/3",16261500.0
+617103 Subcontractors/Outsource,0.9368861333365676,True,False,617103 Subcontractors/Outsource,True,HdMknMeW9Cgupkmnsdh9,674d15ddf80c18dcce252765,1124  Data engineering vendor,110020.0
+612013 Others,0.9090479325340572,False,False,612013 Others,True,lL1pcuEf3q6ufBVg2R75,66a35f4cc9903293bfcfb93b,JOTFORM INC. +14154154154 USA	,99.0
+617207 Support Fee,0.9839547849104691,True,False,617207 Support Fee,True,ZDX0nccFh3TCRv7FNPFP,6870b82ee0c13905f98768ac,0625 Payroll Outsourcing Services (Indonesia),200.17
+619203 Supplies/Expenses,0.5055344228877114,False,True,619203 Supplies/Expenses,True,w2Y0EkyEiCodfCCiy4r4,66273af4f129daa08d3dfdbc,Taobao,1063.4
+619205 Repairs and Maintenance,0.8443201170678952,True,False,619205 Repairs and Maintenance,True,z5addlgrmQS6Jq34ZKFF,6938eb721e5095437a7076fe,1025-1225 2025 Q4 Aircon Servicing,2750.0
+141001 Computer Equipment - Cost,0.804708049213512,False,False,619201 Equipment Expense,False,C8L3imc1Ii8eCGbq08a5,684ff0d3a1b235a51d17ef5c,"0225 6 units ASUS Chromebox 5 CN67 (Celeron) Intel Celeron 7305: 5C/5T, NA/1.1GHz (15W) Integrated DDR4 16G*1 256G PCIE G4 SSD 2x2 Intel Wi-Fi 6E(802.11ax) module VESA Mounting Kit Chrome OS (Celeron) Warranty 3 Years",61605000.0
+611202 Online Subscription/Tool,0.9088051187522761,True,False,611202 Online Subscription/Tool,True,f9Spb229KKNnrkwASbgF,685fb1deb4e62592b7ac5831,0725 Quickie Subscription L&L - VCA giro,2.0
+511601 Others,0.7758998550861329,True,False,511601 Others,True,eB2WtS8alRhQIiaHVSwN,68413edbd0ada195e7e482b2,"Printing & Distribution:Printing + HDB Door to DoorApril 2025 project.Printing of 297mm x 210mm (Open) / 210mm x 99mm (Closed)128gsm artpaperFull colourBased on 8 designs (provided by client)10,000 pcs each+HDB door to door - spread out from 1 landmarkadd on 16 landmarks",3460.8
+611202 Online Subscription/Tool,0.5831796059270669,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66f38d459001afc1c735613e,FOREPLAY.CO +18889693199 CAN	,49.0
+619515 Engagement,0.22657221318891957,False,True,619203 Supplies/Expenses,False,cuueC8QWWgJjDdV7lwnu,68c8e0241063836989351770,0925 wall stickers for blk79 office,1060.0
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,67ff972086a65b72d6a8baf4,0425 - CircleCI,112.2
+617205 Consultancy Expense,0.9818661360494019,True,False,617205 Consultancy Expense,True,X4F7OugaZZgqMApZMyVe,6650680bbd7445c1cca2d71a,0423 2023 Impairment Assessment,7500.0
+612036 Video Ads,0.8046632918082981,False,False,612036 Video Ads,True,A17M26ij1P8uGEnRFtP0,6890140a7060f24897415d46,0725 Google Campaign,16822.73
+611202 Online Subscription/Tool,0.7452018039935423,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66cfea5d9b7ffc422df44b4a,DigiCert               Lehi          USA,1020.0
+619209 Others,0.5925267072388857,False,True,619209 Others,True,g8FB4j8hTgAV5LPV82YF,67aabfb6ed6ac64b8b956a3d,1224 chilled water charges for aircon,749.7572593
+132098 IC Clearing account,0.7325161363040494,True,False,132098 IC Clearing account,True,q07M5dYYsyND6uy6cmf0,66333c5813843000e27995ca,0324  Revo SmartRecruiter Payment,118.12
+617205 Consultancy Expense,0.3984917768194399,False,True,617202 Legal Expenses,False,wKcFJSP7PPyv6ERIY7yi,676a372bfd47b98f8902bbd0,1224 Notary Fee NRIC of Marcus Tan,352.2
+612002 Paid Search,0.8857531840074613,False,False,612002 Paid Search,True,A17M26ij1P8uGEnRFtP0,675bb77275b9f77841b69b83,1124 Google SEM Always On,700.6659999999999
+151101 Trademarks - Cost,0.8229432785662494,False,False,151100 Trademarks,False,9uttFKe5Q4InVwOHZoV7,6627777d9c9caaf6659a3250,"0424 INTERNATIONAL REGISTRATION NO. 1786082 DESIGNATING MALAYSIA, INDONESIA, VIETNAM, PHILIPPINES, INDIA, CHINA, UNITED STATES OF AMERICA, JAPAN, THAILAND, AUSTRALIA AND NEW ZEALAND FOR ‘CAROUSELL' IN CLASSES 9, 35 AND 42 IN THE NAME OF CAROUSELL PTE. LTD.",180.0
+619518 Courier and postage,0.9867789798993719,True,False,619518 Courier and postage,True,TJhyM9fAecaK11P2XfDf,68f8b9f7c5a6ee377dcd110c,1025 DHL Deliveries,110.94
+617203 Tax Fee,0.7161673958508333,False,False,617203 Tax Fee,True,eS2SwDqn8goQVq0UkuLW,6682181cd795fc6ae9501d61,Out of pocket expenses 5% and technology costs 5% of professional fees,280.0
+619201 Equipment Expense,0.7866092843486047,False,False,619201 Equipment Expense,True,j2Q4TnAtTF4Zrto1IMYx,683579df33c41c882e8637fc,0225 IT Supplies,59.85
+612016 Collateral,0.26942455116891717,False,True,617205 Consultancy Expense,False,u5j0jUSpVTK4TotEs5Si,689d932373603588e49f031d,0825 Off-site Professional Services (Scripting),2700.0
+611202 Online Subscription/Tool,0.7280048417732101,False,False,134001 Prepaid Operating Expense,False,lL1pcuEf3q6ufBVg2R75,674d8fcac7572af238539790,1124-1125 Annual Bill for Docker-2025,8513.523599999999
+132098 IC Clearing account,0.8196442639717872,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,68e38a0c956b8eb3a6178fc8,0925 SEM - Oneshift,50000.0
+612002 Paid Search,0.9154357425848332,False,False,612002 Paid Search,True,A17M26ij1P8uGEnRFtP0,66f0f4de0f4c9e2f3493a050,0824 SG Services Google,10239.67
+611202 Online Subscription/Tool,0.8883789066545932,True,False,611202 Online Subscription/Tool,True,qbnLy47BhDVJ3439YVeH,67ad7a16805bd3b339d22613,0125 Analytics: All Access1/8/2025-2/7/2025,9.0
+611202 Online Subscription/Tool,0.5773948892020215,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,664f29642d6099875a9945c9,GREETLY DENVER USA,119.0
+617103 Subcontractors/Outsource,0.9554390800995042,True,False,617103 Subcontractors/Outsource,True,3KXCfxFlqn6xa1smCgzc,6644409ce15939cff44825cc,0424 Part-timer telesales ,1490.0
+132098 IC Clearing account,0.7018392465508178,False,False,132098 IC Clearing account,True,fzS9iUgai9GGi5jhtSaQ,6846ce1dde32e9103f76f6cb,0625 Secoda Group,446.81
+614123 Employee On Record,0.9695600544189732,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,66b19fe8fa52fc8789299365,0824_Glints Estimate Amount Nayanda Haberty,4327.691999999999
+619206 Telephone & Internet,0.9887171561341819,True,False,619206 Telephone & Internet,True,eMyEel2T1nxrCHrPpQbz,6788cf4696bbe2cdea0bbc59,0125 GigE Fibre 2Gbps Static Internet,829.9
+134001 Prepaid Operating Expense,0.4302236635292165,False,True,134001 Prepaid Operating Expense,True,5HZXgLcgjB8OPLhiBT1Q,67a348f4b83bb7a00fdd1b85,1224-1225 QB Renewal 22/12/2024 to 21/12/2025 - SG,2821.0
+232101 Lease payable,0.9392037564419244,True,False,232101 Lease payable,True,vXoTa58Yp3NuzYn1Mp6V,667e3ea91dcc0030d3d6a13d,0724 Revo - No.1 Kung Chong Rd,8000.0
+617205 Consultancy Expense,0.9737693807965102,True,False,617205 Consultancy Expense,True,UJN4r2OnDMJ7jcICGmMC,680b52c8a61371ec9929a3dc,0124-1024 Carousell ESOP Valuation,9000.0
+511103 DM Services/Bundle,0.6200281174824144,False,True,132098 IC Clearing account,False,fkPInOrYT7R0kyIdio61,6850f7c9b96b39200e4e67ad,0525 [TW Preferred Merchant] External Ads - FB/IG (2025 Mar),11.97
+611202 Online Subscription/Tool,0.8961986867531938,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,677e16b5e26c0a8dc276e051,0125 Greetly Monthly Subscription,119.0
+611202 Online Subscription/Tool,0.8661622314068884,True,False,611202 Online Subscription/Tool,True,Mz5BISfd1xe5wjKD5wDd,68b5403f3c19c1c6b15bf581,0925 Product Usage Charges - VCA,32.87
+134004 Prepaid Subscription,0.8013352447910849,False,False,134004 Prepaid Subscription,True,Y0nuUR4bWvAiuGQ8Ff5A,663de9ec668a32c6d137a6f9,0524-0425 Photoshop – Pro Edition,1721.88
+617204 Secretarial Expenses,0.9266053027748289,False,False,617204 Secretarial Expenses,True,WGq8xFuLbnenDqJ2ZsAB,666b03696a0ca3933fab9fa4,0624 ACRA lodgement fees on extension of time under Section 175,200.0
+612001 Paid Social,0.8871562434802308,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,677e75c5fab65a7c0b06d58e,1224 Services FB ads (SG),1083.82
+132098 IC Clearing account,0.8555175066281799,False,False,132098 IC Clearing account,True,aKvOnH0w8RkCIHDKIVaY,66617bd81984103f9ab28464,0424 GA360 for Carousell Group - Mudah,6812.5
+611202 Online Subscription/Tool,0.8998191765777508,True,False,611202 Online Subscription/Tool,True,8BiUT5aroEeGZ8jfM9R9,67c1510f354eadcbd427465c,0325  Couchdrop subscription ,180.0
+132098 IC Clearing account,0.8021859107652087,True,False,132098 IC Clearing account,True,8jeKMUuCoSmYfCbaR8Cm,6895996c6cba5c48993931c6,0625-1225 Darwinbox Subscription Fee (Laku6),651.63
+134004 Prepaid Subscription,0.7600239743395832,False,False,134004 Prepaid Subscription,True,MEw1RFnjOTYVxwSjEM9K,67da266bcf2b09107cf0e10b,0425-0326 Peakflo renewal 04.2025 ot 03.2026,2715.0
+134001 Prepaid Operating Expense,0.8573018738049543,False,False,134001 Prepaid Operating Expense,True,5A0T82G7m1UVNOaUxNkm,666ae43795af7f7b82959183,0724-0725 Slack Pro 02-Jul-24 to 01-Jul-25 ,99923.85
+619201 Equipment Expense,0.8694259985459312,False,False,619201 Equipment Expense,True,rRbCCZ03GCi5B731DCT6,696ef3cec1e9794ae68704c1,1225 Aruba Instant On AP25 (RW) 4x4 Wi-Fi 6 Access Point,780.0
+134001 Prepaid Operating Expense,0.7871254384829104,False,False,134001 Prepaid Operating Expense,True,06WRZ13aJJ4jVmtVuL6M,667e20361dcc0030d3d52a80,0624-0525 applitools 01-Jun-24 to 31-May-25,9000.0
+151101 Trademarks - Cost,0.8793295695741965,False,False,151101 Trademarks - Cost,True,9uttFKe5Q4InVwOHZoV7,66f6755c964fd9a2ba39721c,0424 disbursement,1304.0030000000002
+611202 Online Subscription/Tool,0.7052750379371407,False,False,611202 Online Subscription/Tool,True,fzS9iUgai9GGi5jhtSaQ,686ce53eb6df63c6a80613c4,0725 Secoda SG,1553.19
+611202 Online Subscription/Tool,0.6850617989657302,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66cfea5d9b7ffc422df44b4a,ATLASSIAN,14340.4
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,67bc32e87e7b58e2e4b200f5,0225 - CircleCI,112.2
+619518 Courier and postage,0.9481761401123319,True,False,619518 Courier and postage,True,PV8DxsBvaoIB8fSSX6e6,67fc7287732538507074f5b6,0425 Duty & Tax (30% of cargo value),366.0
+151101 Trademarks - Cost,0.8838797105318367,False,False,151101 Trademarks - Cost,True,9uttFKe5Q4InVwOHZoV7,67dab574bf44f2b661d45fb1,"1024 Singapore Trade Mark Application No. 40202254571X 'OX LUXE Logo' in Classes 35, 38 and 42 in the name of Carousell Pte. Ltd.",475.0025
+511301 Display COGS,0.8014925706390775,True,False,511301 Display COGS,True,02PGvHiHdHywSpHLUw1g,672361b05b77c51781f90da5,0924 LiveRamp Campaign Reports (M1),499.99600000000004
+611202 Online Subscription/Tool,0.6798147772614583,False,True,132098 IC Clearing account,False,lL1pcuEf3q6ufBVg2R75,678de44ee6aee1fc9400fadc,Oct24 HK Subscription Management,694.38
+619515 Engagement,0.30691799723569924,False,True,619515 Engagement,True,rwinXVKboeduIezvkPER,67c00aa296bbdd2c47da4a37,0225 2024 Biz Team Champions,2000.0
+619209 Others,0.7064491263802167,False,False,619207 Utilities,False,g8FB4j8hTgAV5LPV82YF,68a29c19470921a4a4afffc9,0825 JTC Service Charge 2025,11118.67
+617205 Consultancy Expense,0.847026768611912,True,False,617205 Consultancy Expense,True,n5hUOft3OT0E6sv3oXxj,68872709d55a359279d1de97,SEO Optimization,5000.0
+611202 Online Subscription/Tool,0.48998384604031014,False,True,611202 Online Subscription/Tool,True,aKvOnH0w8RkCIHDKIVaY,66fba59a110ac754b13b2038,0724 GA360 for Carousell Group - CRS,11.0325
+134001 Prepaid Operating Expense,0.6670668058512463,False,True,134001 Prepaid Operating Expense,True,Lok08fkugkUIlINsTxqm,66bc27482dc18ff2f4e8803b,0825 AIM subscription,7024.4
+612001 Paid Social,0.5070746109280504,False,True,132098 IC Clearing account,False,fkPInOrYT7R0kyIdio61,665471dae430fef601deb3e3,0424 META ads (TW) Goods,1017.38308
+617103 Subcontractors/Outsource,0.94016951644392,True,False,617103 Subcontractors/Outsource,True,bj8bw5VDzQmFCfVp0Uvn,66444491e15939cff4482d36,0424 Part-timer telesales ,770.0
+612002 Paid Search,0.9075988640079264,False,False,132098 IC Clearing account,False,A17M26ij1P8uGEnRFtP0,68b94c4ed941ed5920428d8b,0825 Services Google Campaign,-8.12
+611202 Online Subscription/Tool,0.6278497787570315,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66f38e7c9001afc1c735b0be,0824 Plytix,1131.516
+611103 Cloud server - Google,0.9286348738607154,False,False,611103 Cloud server - Google,True,A17M26ij1P8uGEnRFtP0,6687c7bf5745ac689d868f98,0624 Google Cloud,260618.49
+132098 IC Clearing account,0.8523581039037952,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,67ede08e062e237ad1f44573,0325 GAM (Chotot & Mudah),1568.45
+619515 Engagement,0.6855720282966554,False,True,619515 Engagement,True,8rKnAoXMXx6Yi6dtIH1d,68592a7e301fc76955132595,0525 SG Office Occasion Gifting,90.83
+132098 IC Clearing account,0.8067380693845958,False,False,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,691fdb2332bbc3140196aa51,1025 PH__FB_Property_Developer_Invoice,1611.42
+611203 Product Platform,0.9359574770913103,True,False,611203 Product Platform,True,BkzdGW5tn3X0t53loSUQ,674ebc6911946bef2877bf16,1224 Carousell Group - Bug Bounty Tracking ID: #649 (Suaib S),50.0
+132098 IC Clearing account,0.4634221699051975,False,True,611202 Online Subscription/Tool,False,CIR35oQFG6m4RA3c0yI7,67571fd64c858b96bf28294e,11/24 Sift,5272.91
+134004 Prepaid Subscription,0.5047353045686056,False,True,134004 Prepaid Subscription,True,u5j0jUSpVTK4TotEs5Si,689d932373603588e49f031d,0825-0826 Gleematic A.I. Designer License,6000.0
+611202 Online Subscription/Tool,0.8419237758958548,False,False,611202 Online Subscription/Tool,True,PUFLGwAsGqXRsERkjGXm,695e2f2df22c15d0277e9519,1225 VONAGE SG,79.63
+132098 IC Clearing account,0.8325079509233357,False,False,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,677e1440e26c0a8dc276cdf8,1224 Vonage SMS Cost. - Allocation,26117.484
+132098 IC Clearing account,0.6708582984318894,False,True,132098 IC Clearing account,True,aKvOnH0w8RkCIHDKIVaY,68e4ee77956b8eb3a622a9af,0925 MD & CT,10916.08
+614123 Employee On Record,0.8732897142836833,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,696deac728a1438205b64f8b,0126 Monthly Fee (excess),8.0
+612001 Paid Social,0.8851655017782968,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,66fe423abcc5b3ed551ba327,0924 Facebook ads SG (Services),2000.0
+617207 Support Fee,0.9135802588264558,True,False,617207 Support Fee,True,ZDX0nccFh3TCRv7FNPFP,6964759504b575c3f1bcb92e,1225 - Monthly Recurring Payroll Processing Minimum Fee,286.17
+132098 IC Clearing account,0.8407430859300888,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,67823462e507c1cf8d107104,0125 - Mudah Zero Trust,484.5
+614123 Employee On Record,0.8854974469825118,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,68c8dafc1063836989351678,0925 (GLVN-EX-278) Mai Thanh Ba Huy,4323.0
+511301 Display COGS,0.8384247062273451,False,False,511301 Display COGS,True,A17M26ij1P8uGEnRFtP0,66f0beb11aeedd1b2cddb750,0824 SG GAM,3109.94
+611101 Cloud server - AWS,0.9823279845636664,True,False,611101 Cloud server - AWS,True,CqDd0vpiICvu7gJ8rQJa,6850fa9ab96b39200e4e6839,0525 AWS Service Charges Acct no. 251540188589,35.51
+132098 IC Clearing account,0.4067308723033527,False,True,132098 IC Clearing account,True,Y5TKBuF1J57KXH1e7mx3,688750216bdb07f63d77921b,0825-1125 Sales & Service Cloud - Enterprise Edition (Emerging Market) ,11231.13822
+611202 Online Subscription/Tool,0.8340527836077661,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,673dbc04e47874c1a7eb6bf3,1024 - NewRelic,1078.099
+511601 Others,0.8677587192827946,True,False,511601 Others,True,eB2WtS8alRhQIiaHVSwN,667b997fc5477f533cf89a70,0524 VVIP Printing Flyers (GC),1690.4
+612009 Agency Commission/Retainer Fee,0.9718090394770936,True,False,612009 Agency Commission/Retainer Fee,True,lB3h31Zvmf83dQNHV1in,685a5c6d301fc769551f19dd,"0625 purchase additional voiceover service for spike campaign (singapore) - central, marketing, brand",171.61
+611202 Online Subscription/Tool,0.8019371781532783,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66cfea5d9b7ffc422df44b4a,CIRCLECI.COM           +14159443995  USA,1123.2
+619518 Courier and postage,0.9869355619212662,True,False,619518 Courier and postage,True,TJhyM9fAecaK11P2XfDf,69538fd477b31ce1be948bb5,1225 DHL deliveries,35.35
+619206 Telephone & Internet,0.9887171561341819,True,False,619206 Telephone & Internet,True,eMyEel2T1nxrCHrPpQbz,68ef572b0cb544ef3ad47aa7,1025 GigE Fibre 2Gbps Static Internet,829.9
+134001 Prepaid Operating Expense,0.5589942767222145,True,True,134001 Prepaid Operating Expense,True,rMV0dkeRpuEPRi4JGQwD,6850f9a89d8962dea4e9861f,0625-0626 Carousell - Splunk(VictorOps) 12 June 2025 - 11 June 2026,18792.0
+619203 Supplies/Expenses,0.9019430575901857,True,False,619203 Supplies/Expenses,True,L0ylCmwzBrhx2FHqnIXe,682c19a2405d4116482d039a,0525 Equipment Rental,80.0
+132098 IC Clearing account,0.88220687255263,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,66bc44f688239b41fc88a2d3,0724 - Mudah,484.5
+611202 Online Subscription/Tool,0.8586507057989062,True,False,611202 Online Subscription/Tool,True,jdmr9pJ0WHqso4Wh3hCa,679c2d9804199ee3441c9e8f,0225 Branch 2025 Feb,9000.0
+619209 Others,0.9228369092995024,True,False,619209 Others,True,CZU8x9iibW6yfBz8IAh3,696f206cc1e9794ae68995af,0226 - Billing for the agreement number: L00043681,650.0
+612021 Branding,0.8859486650003394,False,False,612021 Branding,True,Sdo77dqAgGk4K3SF5iet,68b93581a5c790742dbcfe6b,0725 SG Certified Mobiles Stickers,400.0
+511606 Audience Extension,0.9438514263834336,False,False,511606 Audience Extension,True,bfN8jYCNYKQFk7yN2vvN,66bad09d90115d8e8794a104,0724 SG Trade Desk_Media Fee,1133.85
+612002 Paid Search,0.8923047428673653,False,False,612002 Paid Search,True,A17M26ij1P8uGEnRFtP0,6728367e33c4ab2c8be6277e,1024 SG Mobiles S2C Campaign - Google Search ads,7355.48747
+612001 Paid Social,0.6939973038332918,False,True,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,695b8d2ba716594ee2f325aa,1225 Furniture Demand Meta Campaign,3739.62
+134001 Prepaid Operating Expense,0.4961412073036603,True,True,611202 Online Subscription/Tool,False,uyFDwszaZbkXR0Tf0AuI,660e223cde434f9f02b7d95f,CleverTap March 2024 - February 2025,0.7053999999999999
+511601 Others,0.7520330221603937,True,False,511601 Others,True,eB2WtS8alRhQIiaHVSwN,67d003970dc302b652416648,0125 VVIP flyers - SG (Services),3460.8
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,6889e651e66cc4ae73284d1b,0725 - CircleCI,112.2
+619207 Utilities,0.9861870621005577,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,68d515aa9bbbf0744727ab88,0925 Electricity Services for SG Office,941.95
+232101 Lease payable,0.5658353412524115,True,True,232101 Lease payable,True,vXoTa58Yp3NuzYn1Mp6V,679c51f14b7344383292593f,0725 Monthly Rental,9200.0
+132098 IC Clearing account,0.8656654125787605,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,6633568413843000e279e0c2,0224 Chotot,1242.6
+619201 Equipment Expense,0.7316810683037286,False,False,619201 Equipment Expense,True,rRbCCZ03GCi5B731DCT6,6790c09a0aea5527493c4763,"0125 Anker PowerConf C300 Smart Full HD AI-Powered Framing & Autofocus, 1080p Webcam with NoiseCancelling Microphones, Adjustable FoV, HDR, 60 FPS, Low-Light Correction, Zoom Certified",540.0
+132098 IC Clearing account,0.8394707441267116,False,False,132098 IC Clearing account,True,8Lm1RWoO9yUPS2Y1i8Ky,6776073c469986780ddad1e3,1224 Allocation-Group Google Workspace  Annual License - Renewal - Domain: thecarousell.com Annual Payment,1669.01
+132098 IC Clearing account,0.792874426945495,False,False,132098 IC Clearing account,True,brlVzdvJJvy4v1l4DxtS,69646ba7b3575731c60c6cda,1225 HK Subscription Management,1253.512
+617103 Subcontractors/Outsource,0.9613092296274423,True,False,617103 Subcontractors/Outsource,True,83VznVpU6nyp0edI0fiE,67ea35521b08ccef76b777c6,0225 Digitexx BPO Budget,77603.64078
+131020 Unbilled receivables,0.9871646616197077,True,False,131020 Unbilled receivables,True,rHiVmbMM1iy2j3lpZ0Tn,67163665a61dd1a542421972,0924 TheRefurb - Castlery 100% Revenue,19399.5
+612036 Video Ads,0.8840581142355174,False,False,612036 Video Ads,True,Q4OUDdkX4NCsWYkvYq4Z,6979d976507f2f169fec3ac8,1225 vca request for video production assets - WavebeatsMusic,65.65
+611202 Online Subscription/Tool,0.8744109961460493,True,False,611202 Online Subscription/Tool,True,a5VieW6tKeCRDKgwRXZ6,6850fd2b9d8962dea4e986b8,0625 Pingdom Advanced - Monthly,89.95
+134001 Prepaid Operating Expense,0.710978297409172,False,False,134001 Prepaid Operating Expense,True,UZMFlbQAMtKcc1ODOj9A,685133504deb25eb8dd220f5,0525-0426 DocuSign Fee,32890.0
+151101 Trademarks - Cost,0.7474079529470143,False,False,151101 Trademarks - Cost,True,9uttFKe5Q4InVwOHZoV7,66f6694ec940d05b17323600,Disbursements subject to GST,45.0
+141001 Computer Equipment - Cost,0.9179169664107097,False,False,141001 Computer Equipment - Cost,True,NCVkPmqmDBvcsDbVY92N,677f2ef39f1e927625f0b18e,0125 Apple 13-inch MacBook Air: Apple M3 chip 8-core CPU 10-core GPU / 8GB RAM / 512SSD,6832.0
+611202 Online Subscription/Tool,0.8904993241048651,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,677648c731bf60463c89846f,0125 - CircleCI,450.0
+619210 Subscription,0.9601010480235695,False,False,619210 Subscription,True,bIyfGwdYjLrzE522reQo,693baf3bfcd551c59c4efd4d,1225 ST Sub,4.587165
+232101 Lease payable,0.895313551706041,False,False,232101 Lease payable,True,g8FB4j8hTgAV5LPV82YF,677e207bc517a42e43df9916,0125 JTC Office Rental,73505.45
+619201 Equipment Expense,0.22893832462329564,False,True,619201 Equipment Expense,True,ax9pbfDaTUonxfGRew24,69548ce642bb06dfb23c986d,1225 RoomAlert 3S Box Assembly,3.0
+617207 Support Fee,0.9845615153233502,True,False,617207 Support Fee,True,ZDX0nccFh3TCRv7FNPFP,6870b82ee0c13905f98768ac,0625 Payroll Outsourcing Services (Indonesia),475.97
+141001 Computer Equipment - Cost,0.9524431973432559,False,False,141001 Computer Equipment - Cost,True,C8L3imc1Ii8eCGbq08a5,669117cbb969dd6042e963b9,0724 MBP CTO M3 Pro 14” ,52281000.0
+619205 Repairs and Maintenance,0.8957557067249831,True,False,619205 Repairs and Maintenance,True,xtrPYqFEZVYu3TjloqWv,66503394bd7445c1cca265d8,0524 IV Pest Office Basic Treatment Package,200.0
+611202 Online Subscription/Tool,0.7864894747219324,True,False,611202 Online Subscription/Tool,True,Pk9feZyZICXdKAMfFHaR,6953629ab96d1b9aff4d1b93,1225 Domain renewal -- Domain:chototmail.vn,203.19
+611202 Online Subscription/Tool,0.3833778918588135,False,True,611202 Online Subscription/Tool,True,r8GpizJBxnWJC9IwPW2p,68884f1be1ddb3ecdfc42ff2,0825 Atlassian Monthly payment subscription,6690.13
+617207 Support Fee,0.9368121298729827,False,False,617207 Support Fee,True,H7Ta0nmj4GjzsZeuXz6A,6819c972fbdf8a2f50b6afc6,"0425 IT support and automation for SMEs (MDM,  on/Off-boarding, procurement, inventory management, app  provisioning & IT support)",540.0
+132098 IC Clearing account,0.4685373614937311,False,True,132098 IC Clearing account,True,bfN8jYCNYKQFk7yN2vvN,6617806f5f59400e0703a481,0324 HK Trade Desk,14506.08
+511606 Audience Extension,0.4927919844958761,False,True,132098 IC Clearing account,False,bfN8jYCNYKQFk7yN2vvN,66bad09d90115d8e8794a104,0724 HK Trade Desk_Media Fee,2147.7
+611202 Online Subscription/Tool,0.692266868948741,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,667a5f41062a7c61a168188f,Atera,651.55
+132098 IC Clearing account,0.6204303738580678,False,True,611202 Online Subscription/Tool,False,fzS9iUgai9GGi5jhtSaQ,6613bd53d24a7f8b003ff9b9,0424 Enteprise - Data,1471.89
+614123 Employee On Record,0.9732035985305721,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,68a2abbffedc5c8c7b653b06,0825 Monthly cost for Aug 2025,3892.0
+134002 Prepaid Insurance,0.9329262062823421,False,False,134002 Prepaid Insurance,True,vtIzgRob65bnPQOM8eK7,66bc511788239b41fc88f4c0,0424 to 0625  Employee Insurance - Mercer,62076.24579170001
+511601 Others,0.8784619098517406,True,False,511601 Others,True,eB2WtS8alRhQIiaHVSwN,67d003970dc302b652416648,0125 VVIP flyers - SG (Luxury),865.2
+132098 IC Clearing account,0.7676520559447098,True,False,132098 IC Clearing account,True,8jeKMUuCoSmYfCbaR8Cm,695e071fb98ce452fc71f863,0126 - 0326 Darwinbox Subscription Fee LuxLexicon,480.98
+611202 Online Subscription/Tool,0.9279677608714079,True,False,611202 Online Subscription/Tool,True,xauTo6GdhkvCSN1hRvFx,6902deb252f12d32a3bd9e6a,0925 Atera Monthly Charges Network-Discovery and SD-ITDStandard-M,77.99736
+134001 Prepaid Operating Expense,0.6701266215723084,False,True,134001 Prepaid Operating Expense,True,IUhoI3EzFkdBv6w6jQf0,6902c3a7f569fb31e99030a2,"1125-1126 Wizer SG Nov 20, 2025 – Nov 20, 2026",4313.4
+132098 IC Clearing account,0.8554544245133954,False,False,132098 IC Clearing account,True,aKvOnH0w8RkCIHDKIVaY,668b6a801a8a2933d2c0a996,0624 GA360 for Carousell Group - Mudah,6250.0
+612031 Paid Content,0.5835599500770063,True,True,612031 Paid Content,True,WXZlEoBG3zt47aMxxYg6,68f84480d54602ea18cc1f20,0925 VWG 3 reels x September 2025,1800.0
+611202 Online Subscription/Tool,0.8359918254461695,True,False,611202 Online Subscription/Tool,True,Hj42ZEGzc7Yt82Ph7BWW,6989b35f4ec5be5478eb2489,Dec 2025 - Dec 2026,392.02
+611202 Online Subscription/Tool,0.9211169522938895,True,False,611202 Online Subscription/Tool,True,6OFDf8AENz87zRjVudFP,696f1ba8b05c35e9476b015e,0126 OpenAI - VCA,20.0
+611202 Online Subscription/Tool,0.7194783064838327,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,664f29642d6099875a9945c9,Recurly SG,3521.81
+132098 IC Clearing account,0.7559385486720323,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,66c833c5ff84e078b26cde1c,0924 - Laku6,609.9
+132098 IC Clearing account,0.384404625062797,False,True,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,665fd4b0c838776dcd05f95b,0524 Taiwan Goods - Facebook,1.4168
+617201 Audit Fee,0.9431002588728464,False,False,617201 Audit Fee,True,IauJAnmgWoWo9JbHN7Vs,696635c948b457722b9e13dc,FY2025 - Estimated Audit Fees,8333.34
+612033 Display Ads,0.9373171223664415,False,False,612033 Display Ads,True,bfN8jYCNYKQFk7yN2vvN,689320f0e8f13538d75dbed9,0725 Retargeting Display Ads,2910.99
+612005 Giveaway,0.9373163024584041,True,False,612005 Giveaway,True,xxNxUfMrOSXvmHtz9DyV,68d63cb6de7623be4774573d,0425 Tangible Reward Experiment,610.0
+151101 Trademarks - Cost,0.8888106445343509,False,False,151101 Trademarks - Cost,True,9uttFKe5Q4InVwOHZoV7,66f6755c964fd9a2ba39721c,0424 HONG KONG TRADE MARK APPLICATION NOS.:  (1)   306493195 FOR “REFASH” IN CLASS 35  (2) 306493203 FOR “   ” IN CLASS 3,540.0015
+612001 Paid Social,0.4685262949930335,False,True,132098 IC Clearing account,False,fkPInOrYT7R0kyIdio61,664d9f5ef569e7cd8df71530,0424 Philippines Property - Facebook,3480.0
+132098 IC Clearing account,0.5654100759666839,False,True,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,660e856bde434f9f02b8d3d9,0324 [HK] FB TM MAR 2024 PO,4548.5614
+134001 Prepaid Operating Expense,0.8969129497683036,True,False,134001 Prepaid Operating Expense,True,9TatD3pEXJLMg9fS5byg,68aeb8052f8c855eab5f808f,0825-0826 Enterprise contract for platform trial period,24000.0
+132098 IC Clearing account,0.8158508980784875,False,False,132098 IC Clearing account,True,aKvOnH0w8RkCIHDKIVaY,66617bd81984103f9ab28464,0424 GA360 for Carousell Group - Chotot,6812.5
+611101 Cloud server - AWS,0.9778409079706823,True,False,611101 Cloud server - AWS,True,CqDd0vpiICvu7gJ8rQJa,6617a01c5f59400e0703ca44,0324  AWS 2024,865.74
+619203 Supplies/Expenses,0.804869026872954,True,False,619203 Supplies/Expenses,True,2q0RjG0eGcUZgE2Lz3V0,67b448b957fc31f8981a733a,"Deluxe Nut Mix
+Single Serve (30gm) (Baked Almond,
+Baked Cashew, Walnut, Roasted
+Hazelnut, Brazil Nut)",62.0
+132098 IC Clearing account,0.8093365472294574,False,False,132098 IC Clearing account,True,xqp1L1yWtYW4mdFSx359,66c60cddff84e078b25d1b2f,0824 Cloudflare Chotot,6380.004000000001
+611202 Online Subscription/Tool,0.3329462032218298,False,True,619206 Telephone & Internet,False,lL1pcuEf3q6ufBVg2R75,664f29642d6099875a9945c9,MYREPUBLIC BROADBAND P SINGAPORE SGP,2694.62
+617303 Recruiter Fees,0.8987783982857337,True,False,617303 Recruiter Fees,True,xugD0K66WLHMQHAVzDSR,676136a7660a409b4cc60a33,1124 MOM Work Pass Package for EP Renewal - Abhijeet Vaikar,110.0
+611202 Online Subscription/Tool,0.8998191765777508,True,False,611202 Online Subscription/Tool,True,8BiUT5aroEeGZ8jfM9R9,686228e6eb183afe9ffbe7a7,0725  Couchdrop subscription ,180.0
+611202 Online Subscription/Tool,0.6138139380762409,False,True,611202 Online Subscription/Tool,True,A17M26ij1P8uGEnRFtP0,66ec0deeecdb44137eb3a756,0824 Looker ID,51.97
+617103 Subcontractors/Outsource,0.9338093143116099,True,False,617103 Subcontractors/Outsource,True,bj8bw5VDzQmFCfVp0Uvn,673c0e60be4ed02559865e52,1124 Telesales for Services listing evaders,575.0
+611202 Online Subscription/Tool,0.8532937216486299,True,False,611202 Online Subscription/Tool,True,jdmr9pJ0WHqso4Wh3hCa,672363525b77c51781f90f03,1124 Branch 2024 Nov,9000.0
+617207 Support Fee,0.8556630620505946,True,False,617207 Support Fee,True,ZDX0nccFh3TCRv7FNPFP,662f75a9cd4b366a0b8d00b0,0324_SG Invoice,3724.0
+213005 AP clearing,0.9639627033020749,True,False,213005 AP clearing,True,m7upxByWqXMchPiLgpt6,688b0e85b38c19aeee1bf818,0725 Q2 2025_VAT on Digital Service,3656.14
+617205 Consultancy Expense,0.6572941923113498,False,True,612007 Events/Community meetup,False,wGWhptg8OqvtzjEGqiwp,667bd93ec5477f533cfbe689,Carousell 2.0 section for Refash Chinatown Point event,6340.0
+231101 Customer Prepayment,0.9715603673853473,True,False,231101 Customer Prepayment,True,8y2BQtMF74TubxeuYeAQ,69676fbb9b7be9bb2ac31a2b,0126 -  Refund for merchant: MISTER MOBILE TRADING PTE. LTD,2350.0
+611202 Online Subscription/Tool,0.8118934832643896,True,False,611202 Online Subscription/Tool,True,VZTKO8qxnAZ6ZR8GUVXn,67ed0019115e0d1b047f6c13,0325 Foursquare,5000.0
+617202 Legal Expenses,0.6421559925362551,False,True,617202 Legal Expenses,True,9uttFKe5Q4InVwOHZoV7,689c63e8028d970844212a1c,0725 IR refusal 1786082 des USA for Carousell Application No 79394016,4200.0
+134001 Prepaid Operating Expense,0.7185179155180356,False,False,134001 Prepaid Operating Expense,True,Z2YZhryHo3lqZffx4i8S,66594fd584834508af771fd5,0624-0525 Jedox 2024 License Fees for the period: 01.06.2024 to 31.05.2025,75999.96
+617207 Support Fee,0.9189672277586675,False,False,617207 Support Fee,True,H7Ta0nmj4GjzsZeuXz6A,66507338bd7445c1cca2e928,"0424 IT support and automation for SMEs (MDM, on/Off-boarding, procurement, inventory management, app provisioning & IT support) Apr 24",576.0
+617205 Consultancy Expense,0.9633703792728483,True,False,617205 Consultancy Expense,True,X4F7OugaZZgqMApZMyVe,6650680bbd7445c1cca2d71a,0123 20% OPEs Impairment Assessment,125.0
+611202 Online Subscription/Tool,0.5691287176197409,False,True,611202 Online Subscription/Tool,True,A17M26ij1P8uGEnRFtP0,677e7b2cc517a42e43e8949b,0924 SG,6146.0209434
+132098 IC Clearing account,0.6935439510745904,False,True,132098 IC Clearing account,True,Y5TKBuF1J57KXH1e7mx3,66973be0973dd8beca063ac2,0824-1124 Premier Success Plan (Support) - FP (15/08/2024 - 14/11/2024) - SPI PH ,570.19668
+619205 Repairs and Maintenance,0.839893787268376,True,False,619205 Repairs and Maintenance,True,z5addlgrmQS6Jq34ZKFF,6814706a152fd119253df00d,0125-0325 2025 Q1 Aircon Servicing,2985.0
+611202 Online Subscription/Tool,0.9370249332844017,True,False,611202 Online Subscription/Tool,True,xUKlwkMOsbfP3e4X8JDc,68832d06e23b5ed5222d4e81,0625 VCA - Domain renewals - THECAROUSELL.com,132.54
+614123 Employee On Record,0.9247193546200245,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,696deac728a1438205b64f8b,0126 Monthly Fee (Foundation),3693.0
+611202 Online Subscription/Tool,0.6529884853704453,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,664f29642d6099875a9945c9,DOCKER,992.0
+619207 Utilities,0.9541418819622561,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,6746da4e15134a386bddb3a1,1124 Acct. No. 8948437283 Electricity Services - giro,512.45
+611202 Online Subscription/Tool,0.7003067596812372,False,False,611202 Online Subscription/Tool,True,CIR35oQFG6m4RA3c0yI7,67f4012db881f33732801e54,0325 SIFT Science SG,4620.0
+611202 Online Subscription/Tool,0.8657248615919244,True,False,611202 Online Subscription/Tool,True,JmaXbMHiFNB0E3fxzoc6,6805dff3634dd458a732d2df,0425 Payment for Zoom for SG Accounts,228.501
+611202 Online Subscription/Tool,0.7274658337372794,True,False,611202 Online Subscription/Tool,True,Mz5BISfd1xe5wjKD5wDd,67f933961768d33cf04b2c92,0425 Product Usage Charges,32.87
+134001 Prepaid Operating Expense,0.6500273236210564,False,True,134001 Prepaid Operating Expense,True,h90eE0dPP0Wj6da6sSwt,68f5f7d0883b3b51f3493fd1,0426 Phase 4: Bank feed and bill pay (1 Apr 2026) ,3000.0
+132098 IC Clearing account,0.803674387100037,False,False,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,663a0a97e3537af9ac34b4eb,0424 Vonage SMS Cost. - HK,3556.22
+614123 Employee On Record,0.9685302066110877,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,684ff18ea1b235a51d17efcc,0625 Monthly cost for Jun 2025,67.0
+132098 IC Clearing account,0.7891934933448256,False,False,132098 IC Clearing account,True,Y0nuUR4bWvAiuGQ8Ff5A,68901aff03fc21c11b81fe22,0725 Illustrator – Edition 4 - EDITION 4 (Allocation),590.04
+617202 Legal Expenses,0.7267812115586089,False,False,617202 Legal Expenses,True,9uttFKe5Q4InVwOHZoV7,6659832a84834508af778acb,0524 IP Infringement: KaruJapan,1000.0
+511606 Audience Extension,0.9449491589758259,False,False,511606 Audience Extension,True,bfN8jYCNYKQFk7yN2vvN,67edf3ba062e237ad1f45d56,0325 SG Trade Desk_Media Fee/Platform Fee,2417.25
+611202 Online Subscription/Tool,0.9065148178077744,True,False,611202 Online Subscription/Tool,True,8BiUT5aroEeGZ8jfM9R9,67c1510f354eadcbd427465c,0325  Couchdrop subscription ,119.99
+612016 Collateral,0.5059566618037954,False,True,511601 Others,False,c4FpaDw1Z3PDHcgkv6Re,6708d797b51e7c9271807d2d,0924 Services Shirt for merchant,129.0
+617103 Subcontractors/Outsource,0.9396538566674345,True,False,617103 Subcontractors/Outsource,True,uHkLezUjGFwqrMmaPuUG,66f1190b339f0e2fab926530,0824 Project Authority Catalogue mgt and Catalogue Ops Sep 2023 to Aug 2024,1800.0
+132098 IC Clearing account,0.852144929491155,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,6865f9da3fa7ef926de7fbc6,0625 GAM (Chotot & Mudah),1525.66
+619518 Courier and postage,0.9869448697126626,True,False,619518 Courier and postage,True,TJhyM9fAecaK11P2XfDf,69538f5877b31ce1be94831f,1225 DHL deliveries,27.08
+611202 Online Subscription/Tool,0.9151770616004606,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6797050546efd1c63d5007c5,0125 - CircleCI,112.2
+511601 Others,0.9498447826146033,True,False,511601 Others,True,eB2WtS8alRhQIiaHVSwN,6842598edb06372bc3b3bb87,0525 VVIP FLYERS - LUXURY SG,865.2
+611202 Online Subscription/Tool,0.8315972770024886,True,False,611202 Online Subscription/Tool,True,goiSWc8VvzUX8XOOiAc5,6808886a598ba31b21cb1f16,0325 - DigiCert GeoTrust DV SSL Wildcard,214.0
+611101 Cloud server - AWS,0.9823808409220078,True,False,611101 Cloud server - AWS,True,CqDd0vpiICvu7gJ8rQJa,686499138c4118e8c0a90719,0625 AWS Service Charges Acct no. 251540188589,34.81
+511102 External Commission,0.9736793574798467,True,False,511102 External Commission,True,8y610HSLzsdRhbC7Nqo8,68832530d01d5d3e07f586e6,0625 Quickpay Charge for Jun 2025,6.45
+619207 Utilities,0.9865807725403986,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,67933fdd12cffed2b0293e26,0125 Electricity Services for SG Office,1095.79
+611202 Online Subscription/Tool,0.8843873180056958,True,False,611202 Online Subscription/Tool,True,EESDmiOG6l6gn97HqYYe,68cd2e5616d89410c55103a3,0925 Plytix,5.82
+611202 Online Subscription/Tool,0.8774373688794496,True,False,611202 Online Subscription/Tool,True,DfzxPpsTSyRnMP5R5ML5,68b6bd7e3638c70251e5ed24,0925 - Maxmind,178.0
+611103 Cloud server - Google,0.9286185215434385,False,False,611103 Cloud server - Google,True,A17M26ij1P8uGEnRFtP0,6639cebaf1af906cf14cf3cd,0424 Google Cloud,259585.05
+619201 Equipment Expense,0.6980569487780651,False,True,619201 Equipment Expense,True,j2Q4TnAtTF4Zrto1IMYx,68070ec0e37cacd5c7162355,0325 Lazada Purchases,22.44
+619203 Supplies/Expenses,0.5016251116625686,False,True,619203 Supplies/Expenses,True,Sdo77dqAgGk4K3SF5iet,68e371eb956b8eb3a6147998,0725 namecard for employees,24.0
+619502 Bank Charges,0.9701202964914643,False,False,619502 Bank Charges,True,MEw1RFnjOTYVxwSjEM9K,677e1e97c517a42e43df5f3a,1124 Payment Usage,50.0
+619203 Supplies/Expenses,0.963453030643533,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,697069e1c1e9794ae68fc339,0126 PX VCA - F&B purchase for office pantry (weekly basis),416.55
+617303 Recruiter Fees,0.8144423062440602,False,False,617303 Recruiter Fees,True,VGpMltxLedu3HLJ4VwZ9,68d64d4cde7623be47772a21,0825 Work Permit for GERBASHINI,35.0
+617202 Legal Expenses,0.6579634949846324,False,True,617202 Legal Expenses,True,hPt9XLlX0NgpPmJX4tNZ,68ae6f492f8c855eab5aac19,0825 - Legal Service on Data Protection Compliance (VN) - 0825,2391.0
+611202 Online Subscription/Tool,0.9065148178077744,True,False,611202 Online Subscription/Tool,True,8BiUT5aroEeGZ8jfM9R9,679b15ac169bba7d9685de1a,0225  Couchdrop subscription ,119.99
+134001 Prepaid Operating Expense,0.825310410986307,True,False,134001 Prepaid Operating Expense,True,OKQ8xdwEti4kiWDZHLXG,661ca04fc589c37b84d4fcc0,1224 SG Membership to 31-Dec-2024,450.0
+617201 Audit Fee,0.9699994831367748,False,False,617201 Audit Fee,True,IauJAnmgWoWo9JbHN7Vs,688c7f5eec53656f1f58a097,1124 - Audit fees,40258.33
+611202 Online Subscription/Tool,0.8399464540954303,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,678de399e6aee1fc9400f584,Sep24 SG Subscription Management ,5689.01
+132098 IC Clearing account,0.7472946495373501,False,False,132098 IC Clearing account,True,Y5TKBuF1J57KXH1e7mx3,66973be0973dd8beca063ac2,0824-1124 Sales & Service Cloud - Enterprise Edition (Emerging Market) (15/08/2024 - 14/11/2024) - SPI PH,3801.31682
+612021 Branding,0.4497314430313485,False,True,612016 Collateral,False,Sdo77dqAgGk4K3SF5iet,66f2837f5d18f7321322395a,0824 Certified Stickers (Tear drop),300.0
+132098 IC Clearing account,0.8294304948858784,False,False,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,66603b221984103f9ab0f386,0524 Vonage SMS Cost. - SPI PH,8414.992
+614306 Other Employee Expenses,0.9837901964118372,True,False,614306 Other Employee Expenses,True,nxjmb7KINcbVhi1c91z8,67aee66fede7caa59f220a3e,0125 IHP Admin Fee,400.0
+617205 Consultancy Expense,0.3995751524736767,False,True,617204 Secretarial Expenses,False,wKcFJSP7PPyv6ERIY7yi,67ad663fa75a9915d5ce4d6e,0225 Notarisation for INDC,1757.6
+611202 Online Subscription/Tool,0.7992441986226307,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,664f29642d6099875a9945c9,CIRCLECI.COM +14159443995 USA,786.6
+611202 Online Subscription/Tool,0.3086968310317911,False,True,614306 Other Employee Expenses,False,lL1pcuEf3q6ufBVg2R75,67481234b13d529fa52ed75e,Trip.com (Booking# 1578921946189183) - Macy,107.8
+619512 Meals (staff),0.7095881151517088,True,False,619512 Meals (staff),True,2q0RjG0eGcUZgE2Lz3V0,66432b2e09523a5c9291be9d,0524 Pantry Supplies,237.0
+611202 Online Subscription/Tool,0.9135227061558941,True,False,611202 Online Subscription/Tool,True,xYAvqF9RZ7BmZJBPntR7,68f72dff80ed4ed2e1b36c86,1025 VCA for domain - carousell.com.hk - domain renew 1 year(s),124.49
+614306 Other Employee Expenses,0.9840705991136484,True,False,614306 Other Employee Expenses,True,nxjmb7KINcbVhi1c91z8,672adbde4cf7892ef54ee199,1024 IHP Admin Fee,299.99969999999996
+611202 Online Subscription/Tool,0.9103475692774302,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,672b152c1908bcb2c5e961bc,1024 Temporal Subscription,330.82
+611202 Online Subscription/Tool,0.4207972351795093,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,667a5f41062a7c61a168188f,educative.io,246.0
+612001 Paid Social,0.886484829915878,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,6694cf0865fae7b9984110b3,0624 FB ads for SG Goods for Whales Merchants,2000.0
+619203 Supplies/Expenses,0.9874088870627096,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,688b0836e66cc4ae7337c00a,0125 F&B purchase for office pantry (weekly basis),12.39
+611202 Online Subscription/Tool,0.8783517338025801,True,False,611202 Online Subscription/Tool,True,qbnLy47BhDVJ3439YVeH,68edbab943fbadbb2dda8ed7,0925 Analytics: All Access 9/8/2025 - 10/7/2025,9.0
+619209 Others,0.7064483926645705,False,False,619209 Others,True,g8FB4j8hTgAV5LPV82YF,67068fd8f8ee4897c751d1d6,1024 JTC Service Charge 2024,11118.78
+617205 Consultancy Expense,0.3912180119547845,False,True,617205 Consultancy Expense,True,wKcFJSP7PPyv6ERIY7yi,6889e4dfe66cc4ae7327feee,0525 Notarial Certificate and To Notarising theAuthorisation Letter signed by Quek Siu Rui on behalf of CarousellPte Ltd,382.2
+617104 Temporary Staff,0.6906532474390247,True,True,619201 Equipment Expense,False,A7d9eRIy5UxpZSipMjca,66bdbcf117a611bfc4ca9f78,Nearity A20 SpeakerMicrophones,1142.0
+617104 Temporary Staff,0.8921667396709989,True,False,617104 Temporary Staff,True,A7d9eRIy5UxpZSipMjca,66b42678d510680e825fa20c,0724 L1 Onsite Operation Engineering - Exceeded 56 Hours (Jul24),10080.0
+132098 IC Clearing account,0.5206456561721606,False,True,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,6850f79eb96b39200e4e6783,0525 SEM,50000.0
+617101 Customer Support - Others,0.7347900963361091,True,False,617101 Customer Support - Others,True,fRM6BdhL99zWvq0B9HRF,6980328d239c80f07497b121, Additional tickets in January 2026,3035.4
+511601 Others,0.3104787534717974,False,True,511601 Others,True,e3lxQHROtyek9qgOdYe3,686790d518594bbaa6239c5d,COTY2024,424.0
+511601 Others,0.5281771891294519,True,True,511600 Cost of Sales - Others,False,eB2WtS8alRhQIiaHVSwN,663b3537e3537af9ac366923,0324 VVIP Flyers GC,1690.4
+619512 Meals (staff),0.7182969833048027,True,False,619203 Supplies/Expenses,False,2q0RjG0eGcUZgE2Lz3V0,695b8221a716594ee2ef8345,1225 Pantry Supplies,326.0
+511601 Others,0.8452916794684805,True,False,511601 Others,True,eB2WtS8alRhQIiaHVSwN,6710c092ad08b87ba45d5c67,0924 Flyers distribution for Goods,280.0
+511102 External Commission,0.9823129128058945,True,False,511102 External Commission,True,8y610HSLzsdRhbC7Nqo8,677e54ef432e65c16711629c,1224 Quickpay Charge for Dec 2024,8.7
+611202 Online Subscription/Tool,0.44618460616947303,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,675bb98f75b9f77841b69c8f,1224 Couchdrop Static IP - additional,180.0
+619203 Supplies/Expenses,0.91927200757957,True,False,619203 Supplies/Expenses,True,tufZ6ITJYRPGtUyZ464Z,6823ff9a46e3002f67f6278b,0525 diffuser for luxury warehouse,140.0
+611202 Online Subscription/Tool,0.6815401128005713,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66f38d459001afc1c735613e,ATLASSIAN,14834.08
+611202 Online Subscription/Tool,0.842527846579089,True,False,611202 Online Subscription/Tool,True,8or9b6dwO3R2KJ5Kr0qN,66b191debea89d5bf8243bb2,0724 WhatsApp CTA Services,63.75
+132098 IC Clearing account,0.7737271975244622,False,False,132098 IC Clearing account,True,CIR35oQFG6m4RA3c0yI7,664da893f569e7cd8df73419,04/24 Sift - HK,3213.8299999999995
+611202 Online Subscription/Tool,0.5066582579909348,False,True,611202 Online Subscription/Tool,True,xqp1L1yWtYW4mdFSx359,695e299bf22c15d0277e7a78,0126 - CRS Enterprise CDN and WAF,8944.0
+614123 Employee On Record,0.779666389509859,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,68663d7fe4c352c269319fac,0525-0625 Bram - AI Subscription,40.0
+612001 Paid Social,0.6534058025161619,False,True,132098 IC Clearing account,False,fkPInOrYT7R0kyIdio61,692ec7a3bdf09ee61238edc6,1125 Furniture Demand Meta Ads,2000.0
+141001 Computer Equipment - Cost,0.7032540866043984,False,False,141001 Computer Equipment - Cost,True,NCVkPmqmDBvcsDbVY92N,66c8553b58c4af71687a0ee6,"0524 Apple MacBook Air 13"" M3",7908.0
+614123 Employee On Record,0.8382038949843499,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,68789c8511b393cb0a204bd5,(GLVN-EX-164) Nguyen Duc Long Claims (Meal with team),84.0
+619203 Supplies/Expenses,0.958764941426206,True,False,619203 Supplies/Expenses,True,q9mmH47AnH3LAk8G0WjK,68f723c280ed4ed2e1b2f344,0925 F&B purchase for office pantry (weekly basis),226.51
+619210 Subscription,0.7749005312270687,False,False,611202 Online Subscription/Tool,False,bIyfGwdYjLrzE522reQo,669635d8973dd8beca024696,jul sph sub,9.082557
+611202 Online Subscription/Tool,0.5712110617037846,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66cfea5d9b7ffc422df44b4a,BITLY.COM,348.0
+617205 Consultancy Expense,0.9838396889541247,True,False,617205 Consultancy Expense,True,UJN4r2OnDMJ7jcICGmMC,68ff34c7e3bfde43cfe91df0,0325 Carousell Goodwill Impairement Assessment,5000.0
+612016 Collateral,0.5194727689343539,False,True,619515 Engagement,False,c4FpaDw1Z3PDHcgkv6Re,67c9682119911767844aa827,0225 Customised printing of baby rompers,120.0
+132098 IC Clearing account,0.8554544245133954,False,False,132098 IC Clearing account,True,aKvOnH0w8RkCIHDKIVaY,67593aacf1375794782bb3ff,1124 GA360 for Carousell Group - Mudah,6250.0
+612021 Branding,0.7897974786241576,False,False,612021 Branding,True,ioEWV36U4ZQJ3vrwGlcW,68b935cca5c790742dbcfe91,0725 SG Mobiles Certified Boxes (Small),2616.96
+619206 Telephone & Internet,0.9672912537285582,True,False,619206 Telephone & Internet,True,6m656Er7lbi8RYz2ny1J,67a5c2630443e7fc187d4ad5,0225 Business 2Gbps - monthly subscription fee,888.0
+611202 Online Subscription/Tool,0.44318881437422963,False,True,132098 IC Clearing account,False,lL1pcuEf3q6ufBVg2R75,6747d9f30fff305633bba1e0,EXABYTESSG* EXABYTES.S Oneshift	,93.63
+617104 Temporary Staff,0.9604474528894044,True,False,617104 Temporary Staff,True,A7d9eRIy5UxpZSipMjca,6710aedc153ffbdf19612e8b,0924 L1 Onsite Operation Engineering Overtime,5940.0
+619205 Repairs and Maintenance,0.949146593215768,True,False,619205 Repairs and Maintenance,True,xtrPYqFEZVYu3TjloqWv,67bfcc1a29775b937e6c9048,0225 Pest Control for SG Office,200.0
+611202 Online Subscription/Tool,0.9362610090787644,True,False,611202 Online Subscription/Tool,True,Hj42ZEGzc7Yt82Ph7BWW,6892f5d4e8f13538d751c860,0725 Temporal Subscription,290.77
+612032 Key Opinion Leader,0.7645013879470143,False,False,619515 Engagement,False,1TF1bIh2qjKCRpYJNxyS,660e2a18d80c9d808e90758d,Kobe Influencer agency,15000.0
+134001 Prepaid Operating Expense,0.7413450178500194,False,False,132098 IC Clearing account,False,5A0T82G7m1UVNOaUxNkm,687f034f74244ed9c5c0e683,0725-0726 SG-entity Slack Pro 12 Months 02-Jul-2025 - 01-Jul-2026,7521.15
+612001 Paid Social,0.6677919726262461,False,True,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,69098566dc3823618405263d,1025 Furniture Demand Meta Campaign,1791.16
+511607 Online Subscriptions,0.8586826847286375,False,False,611202 Online Subscription/Tool,False,lL1pcuEf3q6ufBVg2R75,6628bc80f1886cc8aac9a9a8,Recurly,2906.23
+617205 Consultancy Expense,0.6438958218882109,False,True,617205 Consultancy Expense,True,ykuYRlKUI6E5eOfF6dxh,66821c7cd795fc6ae9508417,1223 Consultation on phantom share programme,1800.0
+223001 Salaries Payable,0.9857478504014422,True,False,223001 Salaries Payable,True,wzh4FrzeNYM5ErLIoZac,67e10c6450930161af6505d0,0325 Tax Directives,28.14
+614123 Employee On Record,0.9600479034274082,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,669497f465fae7b9983eb1ae,0724_Glints Invoice  Danny Santoso and Nayanda Haberty,4327.4798232
+614302 FWL,0.9207456217872833,False,False,614302 FWL,True,VGpMltxLedu3HLJ4VwZ9,6685000ca5da1bad78411ca1,0624 Foreign worker Levy Jun24,2742.7
+619515 Engagement,0.9413612273574317,True,False,619515 Engagement,True,KvJNcpRPuqJ2PkpSHFWG,671f055c5dcc0c571c971bd8,De Box Standard - Asian Chicken - 3 Compartment,360.0
+611202 Online Subscription/Tool,0.8892815577948108,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,67908aac9ebf8a694b893cf4,1224 Atera Monthly Charges Network-Discovery and SD-ITDStandard-M,78.00211999999999
+611202 Online Subscription/Tool,0.839083106591032,True,False,611202 Online Subscription/Tool,True,OBRq3W4s3PrOnsHXb5pt,6814a7c4eb968d02ec590525,0425 - Language Inspired - USD 1200.00,682.06
+614123 Employee On Record,0.96151321704166,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,692eb8a6bdf09ee61238783d,1225 Glints Invoice,2650.2
+611202 Online Subscription/Tool,0.755128692029296,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6628bc80f1886cc8aac9a9a8,EXPENSIFY,18.0
+511102 External Commission,0.9753974247201211,True,False,511102 External Commission,True,8y610HSLzsdRhbC7Nqo8,67fe01e58bfc91bd9504b6d9,0125 Quickpay Charge for Jan 2025,10.35
+132098 IC Clearing account,0.6538389952941299,True,True,132098 IC Clearing account,True,q07M5dYYsyND6uy6cmf0,67ca690eb5e22b75480bfd49,0325 Chotot  smartrecruiter Payment,1540.29
+611202 Online Subscription/Tool,0.6597997000532274,False,True,132098 IC Clearing account,False,lL1pcuEf3q6ufBVg2R75,678de399e6aee1fc9400f584,Sep24 HK Subscription Management,903.43
+132098 IC Clearing account,0.7519265398682515,False,False,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,6785e3dcb653efb4b55ef78b,1224 VN GAM - ChoTot,899.21
+619205 Repairs and Maintenance,0.9263324655218605,True,False,619205 Repairs and Maintenance,True,xtrPYqFEZVYu3TjloqWv,660d374f6eef8eaa9d0cf788,0223 Pest Control for Singapore Office (2023),2.0
+611202 Online Subscription/Tool,0.9063661119637755,True,False,611202 Online Subscription/Tool,True,xauTo6GdhkvCSN1hRvFx,6790898c2130a8da2c8b4742,0225 Atera Monthly Charges Network-Discovery and SD-ITDStandard-M,397.99788
+611202 Online Subscription/Tool,0.8789888232643016,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,67723711ee58b5b4c5394eba,0125  Couchdrop subscription ,180.0
+617103 Subcontractors/Outsource,0.9611789353719757,True,False,617103 Subcontractors/Outsource,True,83VznVpU6nyp0edI0fiE,6881f933a79757e3fb2600ed,0625 Digitexx BPO Budget,73796.9852
+132098 IC Clearing account,0.7898866907266425,False,False,132098 IC Clearing account,True,brlVzdvJJvy4v1l4DxtS,6976ec6f71c58aa443c2f84e,0126 HK Subscription Management,1101.21
+619209 Others,0.9814735487093075,True,False,619209 Others,True,CZU8x9iibW6yfBz8IAh3,6887497c7efdff22a76b926d,0825 Rental Charges,650.0
+612001 Paid Social,0.7917993211521327,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,67c52bc0c5f60ec2c73c6605,0225 FB ads Merchant SG,2918.18
+134001 Prepaid Operating Expense,0.7903109339092739,False,False,134001 Prepaid Operating Expense,True,KcLS8RMd3UrRlSKbImS5,66389bec79be3d61295d3ff8,0624 Sendbird 2024,26578.0
+132098 IC Clearing account,0.7913821353697849,True,False,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,6678e3559edf58810860a1f8,0624 Refash Linkedin Payment,2680.24
+132098 IC Clearing account,0.37639413763981533,False,True,132098 IC Clearing account,True,A17M26ij1P8uGEnRFtP0,6890140a7060f24897415d46,0725 tw summer google campaigns,185.99
+612002 Paid Search,0.5023321732508677,False,True,132098 IC Clearing account,False,A17M26ij1P8uGEnRFtP0,6639d511f1af906cf14cfc4c,0424 Google PPC,1091.42
+617303 Recruiter Fees,0.6237703654556797,True,True,617303 Recruiter Fees,True,xugD0K66WLHMQHAVzDSR,686b533c64411859a15eea39,0625 Background Screening Services,110.0
+511606 Audience Extension,0.507928622880781,False,True,511606 Audience Extension,True,fkPInOrYT7R0kyIdio61,6937f2bc15e05b0077a90f9a,1025 Meta Campaigns Oct 2025,4026.42
+132098 IC Clearing account,0.7686691958874808,True,False,132098 IC Clearing account,True,q07M5dYYsyND6uy6cmf0,66333c5813843000e27995ca,0324  One Shift SmartRecruiter Payment,194.06
+611202 Online Subscription/Tool,0.6805831440316051,False,True,611202 Online Subscription/Tool,True,xqp1L1yWtYW4mdFSx359,6672cd5de0a2ec00b601ed5b,0624 CRS,2730.2
+132098 IC Clearing account,0.5248561328306188,False,True,132098 IC Clearing account,True,n0DJwQASZSAWlSOv9UBF,66b1c31db1e0ee6ebfeecb4c,0724 TikTok Test Campaign + BAU - Carousell Autos - Oneshift,2787.99
+617103 Subcontractors/Outsource,0.8908882263087361,True,False,617103 Subcontractors/Outsource,True,XlBfqEeqdAcAr238fJoq,664345df09523a5c9291ebe1,042024 - Contractor - Chee Zong Hong,6669.8266
+619202 Cleaning,0.984901346028168,True,False,619202 Cleaning,True,pIhNHXXmhSUQOgDoaOnU,68b6c0a83638c70251e6081c,0825 SG Office Cleaning,3800.0
+611202 Online Subscription/Tool,0.9279677608714079,True,False,611202 Online Subscription/Tool,True,xauTo6GdhkvCSN1hRvFx,67e0ecd9b813a387c2d1d83c,0325 Atera Monthly Charges Network-Discovery and SD-ITDStandard-M,77.99736
+619518 Courier and postage,0.9869388042671369,True,False,619518 Courier and postage,True,TJhyM9fAecaK11P2XfDf,680f534ef44cfb8c8f3c56c4,0425 DHL Deliveries,33.07
+134001 Prepaid Operating Expense,0.35190711208185504,False,True,611202 Online Subscription/Tool,False,8Lm1RWoO9yUPS2Y1i8Ky,68650e123fa7ef926de343bb,0725-026 Annual Support Services Subscription Period: 04-Jul-2025 till 03-Jul-2026,400.08
+611202 Online Subscription/Tool,0.6047320974677483,False,True,611202 Online Subscription/Tool,True,xqp1L1yWtYW4mdFSx359,6687d2865745ac689d86be18,0724 Cloudflare - CRS,6800.000400000001
+617104 Temporary Staff,0.9541888642525324,True,False,617104 Temporary Staff,True,A7d9eRIy5UxpZSipMjca,682409d4270155db37148650,0425 L1 Onsite Operation Engineering Overtime - Apr25,3780.0
+132098 IC Clearing account,0.39557510669071366,False,True,132098 IC Clearing account,True,n0DJwQASZSAWlSOv9UBF,6655b1f605871cc2a5289824,0424 SG Autos TikTok - Oneshift,2598.882
+612001 Paid Social,0.6690164190574904,False,True,612001 Paid Social,True,n0DJwQASZSAWlSOv9UBF,6633651e19f128a18e7938a6,0324 - SG Goods BP WF Tiktok boosting,973.6545
+611202 Online Subscription/Tool,0.7832490883534718,False,False,611202 Online Subscription/Tool,True,CIR35oQFG6m4RA3c0yI7,68bef1d12f6bbd87b3378b0d,0825 SIFT Science SG,728.86
+511301 Display COGS,0.8533105308584287,False,False,511301 Display COGS,True,CM0fyBmxr74yeS5PaK90,673b550b0a1a6a367aa3ce2e,1024 SG Social Display Advertising Fee (Mothercare),131.17
+142101 Office Equipment - Cost,0.7110305241306797,False,False,142101 Office Equipment - Cost,True,rRbCCZ03GCi5B731DCT6,6762beaad7559b1153d6802b,"1124 FortiGate-120G Firewall (Hardware Only, Excluded License & Hardware Support)",2590.0
+132098 IC Clearing account,0.4774262501827436,False,True,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,68b80be2b42fe17593169194,0725 TW summer Meta Campaign,1016.16
+611202 Online Subscription/Tool,0.8033013270215745,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6790e9d586a919e000174b7c,0125 - Maxmind,178.0
+614123 Employee On Record,0.8447901714075837,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,68c8dafc1063836989351678,0925 (GLVN-EX-291) Huynh Thanh Duy,2886.0
+132098 IC Clearing account,0.8270946237065093,True,False,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,697af6f6507f2f169ff4f5e2,1225 Mudah Linkedin Payment,8006.81
+617103 Subcontractors/Outsource,0.9709106537180922,True,False,617103 Subcontractors/Outsource,True,PLZMnZGLVHXB275o6oii,66e2f53d6dc6923dc8831863,0824 Telesales Goods ,2170.0
+611202 Online Subscription/Tool,0.7822561566302573,True,False,611202 Online Subscription/Tool,True,N7Jq83Gfb8LTiJM95LDs,67bd58a8569b520fc250ca71,"0225 Inspiration Feb 3 – Mar 3, 2025",49.0
+619203 Supplies/Expenses,0.40783319026702053,False,True,619203 Supplies/Expenses,True,lL1pcuEf3q6ufBVg2R75,682d376fd7f0a42a619c94e4,1124 VCA charges - Pantry Supplies,3860.3
+612014 Marketing Promo Costs,0.9298938504559084,True,False,612014 Marketing Promo Costs,True,x9rLs4LGiQIxpK5SvdBW,68fb3625789a43b81b0f1a76,1025 SG Services Merchant promo reimbursment for gjourney,283.0
+611202 Online Subscription/Tool,0.33494245948350526,False,True,132098 IC Clearing account,False,7dkV8PetzeNAZYIiG7Br,68075df10ca35b9845cc72de,0425 Sonarcloud is code analysis tool for both code coverage and security,1518.80652
+620107 Gain/loss on disposal of Fixed Assets,0.8358355216144759,False,False,617208 Others,False,YVaqSN1ObTn5vjTzELIp,66f1214a8f1a57e676e4c317,QUOTATION FOR E-WASTE SCRAP SERVICES PO00000510,348.6196
+132098 IC Clearing account,0.8281873848054314,False,False,132098 IC Clearing account,True,fzS9iUgai9GGi5jhtSaQ,672e0e7ca1c56c8b6f6b21eb,1124 Enteprise - Data - Mudah,153.32000000000002
+619201 Equipment Expense,0.6381937787778478,False,True,619201 Equipment Expense,True,lL1pcuEf3q6ufBVg2R75,66cffbae9b7ffc422df4af10,"Lazada, Amazon",2123.14
+132098 IC Clearing account,0.27760186680139565,False,True,134002 Prepaid Insurance,False,vtIzgRob65bnPQOM8eK7,691c15ff1efbd1bbd928a3db,0725 - 0626 GPA - Carousell Pte Ltd,8932.88
+611202 Online Subscription/Tool,0.7772944566765025,True,False,611202 Online Subscription/Tool,True,ldzMUWdT4dfxiU2n7oy7,680b22dd6521c39289c6a84b,"Activation Cost (OTC)
+Level 6 DID
+Incoming FOC
+Outgoing: 0.193 MYR/Min(Local)
+12 Months Contractual Duration (min)",50.0
+223001 Salaries Payable,0.9778471400696996,True,False,223001 Salaries Payable,True,wzh4FrzeNYM5ErLIoZac,66716cbf802caa8bc21e1eaa,0624 Tax Directive_DO THI NGOC ANH,536.0
+511301 Display COGS,0.8626111726682392,False,False,511301 Display COGS,True,A17M26ij1P8uGEnRFtP0,67ede08e062e237ad1f44573,0325 GAM (SG),2660.08
+132098 IC Clearing account,0.711743580390785,True,False,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,697af6f6507f2f169ff4f5e2,1225 Revo Linkedin Payment,565.05
+134004 Prepaid Subscription,0.5039008888855305,False,True,132098 IC Clearing account,False,PCKhbCEHbD1lf6IEoWxe,673d7970ec18fb045ec7a7ad,"281124-271125 NetSuite 2024 Renewal (186,994/24*12) - Others",88948.36
+611202 Online Subscription/Tool,0.8744109961460493,True,False,611202 Online Subscription/Tool,True,a5VieW6tKeCRDKgwRXZ6,67ad7b45805bd3b339d22657,0225 Pingdom Advanced - Monthly,89.95
+612032 Key Opinion Leader,0.46101229281772027,True,True,612032 Key Opinion Leader,True,x9rLs4LGiQIxpK5SvdBW,6881963fd1fc5716b449a548,0725 KOl Sponsorship - Gjourney,240.0
+614123 Employee On Record,0.9695745323271007,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,6940c04daaf395001aca34c3,1225 Monthly cost for Nov 2025,3694.0
+611202 Online Subscription/Tool,0.6924659807958121,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6628bc86acee5be3cd8c0ab1,ATERA,649.33
+619515 Engagement,0.84858638912117,False,False,619515 Engagement,True,YPvQzcbwx2q6uaB4U4hc,6643235109523a5c9291b317,0524 May TT Lunch,1016.5
+617205 Consultancy Expense,0.6115492745813995,False,True,614336 Employee Training,False,9cnL9rFDggFnnOxkzF3y,68ee10b35fcf53336d58b1d1,0925 - AI Festival Payment,6148.0
+612021 Branding,0.7166721068213986,False,False,612021 Branding,True,Sdo77dqAgGk4K3SF5iet,68b935f7a5c790742dbcfea4,0825 SG Mobiles Certified Paper Bags,5000.0
+611202 Online Subscription/Tool,0.6176417214660797,False,True,611202 Online Subscription/Tool,True,CIR35oQFG6m4RA3c0yI7,6690fde9b969dd6042e932eb,0624 Sift - ID,1127.9899999999998
+611202 Online Subscription/Tool,0.7383090434792128,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6789d4b26c2da83264e49e7c,0125 Appfigures Analytics: All Access,9.0
+611202 Online Subscription/Tool,0.959267499111245,True,False,611202 Online Subscription/Tool,True,mCZC5opZSxa1FmCCYVEB,691e82e9bc53c58fcd356c20,1125 Github,348.32
+611202 Online Subscription/Tool,0.9151770616004606,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,678df92fe6aee1fc9403a25f,1124 - CircleCI,112.2
+612013 Others,0.9006563390545747,False,False,612013 Others,True,lL1pcuEf3q6ufBVg2R75,678e009be6aee1fc940470bb,0125 Jotform Gold Monthly,99.0
+132098 IC Clearing account,0.7816304806677653,False,False,132098 IC Clearing account,True,CIR35oQFG6m4RA3c0yI7,66e06d2fb694d366fd9c7ca4,0824 Sift PH,1346.57
+619209 Others,0.9810084288831553,True,False,619209 Others,True,CZU8x9iibW6yfBz8IAh3,68da3d02bd82e5d219da21c5,0925 Rental Charges,135.12
+611202 Online Subscription/Tool,0.6587632047528963,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,66a35f4cc9903293bfcfb93b,"EXPENSIFY, INC. +19713653939 USA		",18.0
+617303 Recruiter Fees,0.7413381053109732,False,False,617303 Recruiter Fees,True,VGpMltxLedu3HLJ4VwZ9,68d5232f9bbbf074472e5e35,0825 MoM Charges Work Permit,2295.0
+617207 Support Fee,0.9207367212873364,False,False,617207 Support Fee,True,H7Ta0nmj4GjzsZeuXz6A,6690ed46b969dd6042e8fc3b,"IT support and automation for SMEs (MDM, on/Off-boarding, procurement, inventory management, app provisioning & IT support) - Jun 24",504.0
+151101 Trademarks - Cost,0.8175178837876801,False,False,151101 Trademarks - Cost,True,9uttFKe5Q4InVwOHZoV7,66f6694ec940d05b17323600,TW trade mark application no. 112078405 ,750.0
+619203 Supplies/Expenses,0.91927200757957,True,False,619203 Supplies/Expenses,True,tufZ6ITJYRPGtUyZ464Z,67847e4b8f25742c5305647b,0125 diffuser for luxury warehouse,140.0
+619205 Repairs and Maintenance,0.9702130621125298,True,False,619203 Supplies/Expenses,False,SzNLPFDhlNGt6NiSaqlA,695b6745a716594ee2e3b2a0,1225 Supply labour and material to replace 28W ceiling light,140.0
+132098 IC Clearing account,0.8472970086921068,True,False,132098 IC Clearing account,True,at9wb6cm4OXue9QVlOMZ,66385ad179be3d61295caca6,0324 - 0524  Chotot LinkedIn Paymen,8764.4
+619201 Equipment Expense,0.3287974805013137,False,True,611202 Online Subscription/Tool,False,G4Ncj9kyl4WzNgXCgbXb,68d6112ff4b992e3c0a43712,0825 APPLE DEVELOPER ENTERPRISE PR,418.62
+132098 IC Clearing account,0.8023688785242884,False,False,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,68b972d57c82353fbc0c2260,0725 PH__FB_Property_Developer_Invoice_July_2025,1191.16
+619203 Supplies/Expenses,0.9746617789232144,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,697c7ad67ebcd2eaeff7306d,1025 F&B purchase for office pantry (weekly basis) - VCA,448.58
+619515 Engagement,0.3976728283604252,False,True,619513 Team Bonding (Staff-HR Budget),False,N6lerqG9PEO49wbrLsxd,68071095e37cacd5c716be6e,0325 SG Biz team teambonding,409.17
+619207 Utilities,0.9890385885405404,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,66bc84da6f11559d6bdea09b,0824 8948437275 Electricity Services for SG Office (Jan-Dec 2024),1057.7526599999999
+619203 Supplies/Expenses,0.9633591836113073,True,False,619203 Supplies/Expenses,True,L0ylCmwzBrhx2FHqnIXe,66973d52973dd8beca0654e7,0724 Monthly rental Delonghi Prima Donna coffee machine,80.0
+611202 Online Subscription/Tool,0.6145068427977415,False,True,611202 Online Subscription/Tool,True,CIR35oQFG6m4RA3c0yI7,66b58d8c4f7cc63c8977a067,0724 Sift - ID,1162.98
+142101 Office Equipment - Cost,0.49540351822442735,False,True,142101 Office Equipment - Cost,True,rRbCCZ03GCi5B731DCT6,696ef3cec1e9794ae68704c1,1225 TP-Link SG6428XHP Omada 24-Port Gigabit Stackable L3,2060.0
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,68edb30643fbadbb2dda17ba,1025 - CircleCI,112.2
+132098 IC Clearing account,0.6151586814348337,False,True,132098 IC Clearing account,True,CIR35oQFG6m4RA3c0yI7,66b58d8c4f7cc63c8977a067,0724 Sift - TW,733.33
+617303 Recruiter Fees,0.6919083038207223,True,True,617303 Recruiter Fees,True,xugD0K66WLHMQHAVzDSR,67a44edffbe392e066627acc,0125 EP application,110.0
+132098 IC Clearing account,0.816435150214123,False,False,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,66fe4240bcc5b3ed551ba33f,0924 PH__FB_Property_Developer_Invoice_September_2024,1792.6613172000002
+619207 Utilities,0.9714691000967156,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,6628b8e556f2c0e67d8aab78,0424 8948437275 Electricity Services for SG Office (Jan-Dec 2024),17.24
+619203 Supplies/Expenses,0.5655180691041771,False,True,619203 Supplies/Expenses,True,j2Q4TnAtTF4Zrto1IMYx,68ba842a0ddcea07f7f07275,0425 Chocolate for Office,26.33
+611202 Online Subscription/Tool,0.9168255024538189,True,False,611202 Online Subscription/Tool,True,31LefbQ4jVTqxsNFpcYw,67f7eff4e8ffaadd00b7ad16,0425 Greetly Monthly Subscription,119.0
+614123 Employee On Record,0.8122628126719836,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,686b40679e1dd506f50dcfa0,0725  Darindra Ramantya Khadifa July 2025 14th Bonus,85.4
+511601 Others,0.9426771853046252,True,False,511601 Others,True,eB2WtS8alRhQIiaHVSwN,680b21f082fbb033e0bd5b42,0425 VVIP FLYERS - GOOD SG,2595.6
+134001 Prepaid Operating Expense,0.8392253372525738,False,False,134001 Prepaid Operating Expense,True,uJjiPZ9Zhj8nPwpASydV,69840318ff33e42db83de263,0326 - Monthly Premium Plan Contract,409.0
+134001 Prepaid Operating Expense,0.7892461273116704,False,False,132098 IC Clearing account,False,5A0T82G7m1UVNOaUxNkm,696f2be9c1e9794ae68a0414,022026 - 052026 Premier Success Plan (Support) - Salesforce Platform - Fee - FP,1912.95
+619203 Supplies/Expenses,0.982210459367068,True,False,619203 Supplies/Expenses,True,hN0x4DfKdzf4DOrM5ec5,6889d670e66cc4ae7324a2d3,0725 F&B purchase for office pantry (weekly basis),333.07
+611202 Online Subscription/Tool,0.6887734819482069,False,True,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,6628bc80f1886cc8aac9a9a8,DigiCert Lehi USA		,476.0
+617103 Subcontractors/Outsource,0.9269011989674225,True,False,617103 Subcontractors/Outsource,True,HdMknMeW9Cgupkmnsdh9,674d15ddf80c18dcce252765,1124  Data engineering vendor,2958.848
+132098 IC Clearing account,0.4917575422661844,False,True,132098 IC Clearing account,True,Y5TKBuF1J57KXH1e7mx3,6627206cd86a5a1803f2c094,0424 -Premier Success Plan (Support) - FP- 15-May-2024 - 14-Aug-2024 - CRS MY,207.33771000000002
+611202 Online Subscription/Tool,0.48911842307795866,False,True,132098 IC Clearing account,False,PUFLGwAsGqXRsERkjGXm,6687da695745ac689d86e72c,0624 Vonage SMS Cost. - SPI PH,11.969999999999999
+611202 Online Subscription/Tool,0.6559760193561909,False,True,611202 Online Subscription/Tool,True,fzS9iUgai9GGi5jhtSaQ,672e0e7ca1c56c8b6f6b21eb,1124 Enteprise - Data - SG,1471.88
+611202 Online Subscription/Tool,0.8151410103380825,True,False,611202 Online Subscription/Tool,True,goiSWc8VvzUX8XOOiAc5,68f73d4680ed4ed2e1b5329a,09 - DigiCert,381.23
+617205 Consultancy Expense,0.35962636651917745,False,True,617205 Consultancy Expense,True,8HpjstncyhOBHEh1zsOj,67dc080ed25cf3f531793748,1224 Workiva Statutory Reporting - OPE,367.17
+611202 Online Subscription/Tool,0.8360596550811831,True,False,611202 Online Subscription/Tool,True,VZTKO8qxnAZ6ZR8GUVXn,6707682d6a5d0d7f6b0eae99,0924 Foursqure,5000.0
+151101 Trademarks - Cost,0.9312289358991188,False,False,151101 Trademarks - Cost,True,9uttFKe5Q4InVwOHZoV7,685001064deb25eb8dc28849,0325 Renewal of Hong Kong Trade Mark No. 303399724  ‘ ’ in Classes 35 and 42 In the name of Carousell Pte. Ltd.  ,499.998
+619515 Engagement,0.8486631522865693,False,False,619515 Engagement,True,PFuGXvSxLAHJMqyvFIkS,68abdef50eaeddc9c2c49646,0825 Hackathon Plaque Production for Grand Winner,80.0
+511301 Display COGS,0.9580707007064494,True,False,511301 Display COGS,True,0LvGmwBxxm9uBQIncwaE,6686154bcb0b993c7e466eb0,0624 Tercept + Transaction Fee,330.0
+617202 Legal Expenses,0.5549981523977395,False,True,617202 Legal Expenses,True,I1mFsKGlrfRGtZRkV5ND,6944c34f4fe7a03dae4986e5,0925-1225 Legal opinion on matter with ITEL in relation to Orion SPV and mCars,9757.8
+612032 Key Opinion Leader,0.9075554659094083,False,False,612032 Key Opinion Leader,True,qGdD9Ty5C3eeWGdbIu7R,66178c2c5f59400e0703b92d,0324 - SG Goods BP WF influencer campaign,1199.99735
+617303 Recruiter Fees,0.8110760930746971,False,False,617303 Recruiter Fees,True,VGpMltxLedu3HLJ4VwZ9,69800c89e85d532c0db6da79,1025 MoM Charges Work Permit Receipts,1230.0
+611202 Online Subscription/Tool,0.9360788051850844,True,False,611202 Online Subscription/Tool,True,6OFDf8AENz87zRjVudFP,69572487e177f2c9068b64e7,1225 OpenAI subscription,200.0
+611202 Online Subscription/Tool,0.8151130245014153,False,False,611202 Online Subscription/Tool,True,lL1pcuEf3q6ufBVg2R75,677e512dc517a42e43e5247b,1124 asiaregistry.com carousell.fr - domain renew 1 year(s),95.5
+614123 Employee On Record,0.9695645221290986,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,67fcce0a8c774cb24d2e6097,0425 April Glints Invoice,21449.0
+617205 Consultancy Expense,0.9709756557233878,True,False,617205 Consultancy Expense,True,UJN4r2OnDMJ7jcICGmMC,68ff34c7e3bfde43cfe91df0,0525 Carousell ESOP Valuation,2916.67
+619201 Equipment Expense,0.8121352801496191,False,False,619201 Equipment Expense,True,rRbCCZ03GCi5B731DCT6,6867a9199bf9cac946683a87,0225 Ubiquiti UniFi U-POE-at PoE+ Adapter 802.3AT HighPower Injector,150.0
+617104 Temporary Staff,0.9230479469563967,True,False,617104 Temporary Staff,True,A7d9eRIy5UxpZSipMjca,6690d0f65a6e87970ce4795e,L1 Onsite Operation Engineering - Exceeded 35 Hours (Jun24),6300.0
+134001 Prepaid Operating Expense,0.7730254082734235,False,False,134001 Prepaid Operating Expense,True,2E8ykdyJgURRwOBWO6uS,66f0c5e77a34a8712463471a,Service : Zoho VaultPlan : EnterprisePayment Duration : YearlyStart 12 October 2024 End 11 October 2025,19110.0
+611202 Online Subscription/Tool,0.8732698715622884,True,False,611202 Online Subscription/Tool,True,EESDmiOG6l6gn97HqYYe,68aeb5ad2f8c855eab5f1d2e,0825 Plytix,1189.17
+619207 Utilities,0.9606866629808569,True,False,619207 Utilities,True,xBtTdG7TDPtwoZCi9zxw,67639ebedd0dec5555587fd1,1224 Acct. No. 8948437283 Electricity Services - giro,493.25
+132098 IC Clearing account,0.5895314862821803,False,True,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,67066cbdf8ee4897c751b9fb,0924 Vonage SMS Cost. - MY,12346.024000000001
+132098 IC Clearing account,0.49355781648217134,False,True,132098 IC Clearing account,True,fkPInOrYT7R0kyIdio61,665fd8b9c838776dcd05ff49,0524 META ads (HK) Goods,5006.33
+151101 Trademarks - Cost,0.8707132506367798,False,False,151101 Trademarks - Cost,True,9uttFKe5Q4InVwOHZoV7,668e5a77dd0e1826373af0dd,0624 Malaysia Trade Mark Application No. TM2019026074,375.0
+611202 Online Subscription/Tool,0.9721615723813811,True,False,611202 Online Subscription/Tool,True,q0E1jVCl0c0jK050eS0q,687e12fb5f9352ab46cc237c,0725 - CircleCI,112.2
+134001 Prepaid Operating Expense,0.37797031351405963,False,True,619210 Subscription,False,6TS9AUT1cNbMJ4RhwIvH,670cd5739c80af415c31a3a5,1024 Export Download FunctionalitySubscription Period: 16/08/2024-15/08/2025,1600.0
+141001 Computer Equipment - Cost,0.945012618209115,False,False,141001 Computer Equipment - Cost,True,C8L3imc1Ii8eCGbq08a5,683d6af3d8eaaad5ae75f55a,APPLE MacBook Pro CTO M4 Pro 14 inch + APPLE Care 2 years,108558000.0
+619201 Equipment Expense,0.513879420855989,False,True,619201 Equipment Expense,True,nyS61a2Nsw8Paen1OPrj,6808d1ad598ba31b21d3866e,0225 Professional service charges for Labour and installation,500.0
+134001 Prepaid Operating Expense,0.6986299336849017,True,True,134001 Prepaid Operating Expense,True,9TatD3pEXJLMg9fS5byg,68aeb8052f8c855eab5f808f,0825-0925 Implementation fee ,5000.0
+132098 IC Clearing account,0.8135381546962429,False,False,132098 IC Clearing account,True,PUFLGwAsGqXRsERkjGXm,6613a951d24a7f8b003fb202,0324 Vonage SMS Cost. - HK,4736.326
+617205 Consultancy Expense,0.9818661360494019,True,False,617205 Consultancy Expense,True,X4F7OugaZZgqMApZMyVe,6650680bbd7445c1cca2d71a,0623 2023 Impairment Assessment,7500.0
+612001 Paid Social,0.7815495401283453,False,False,612001 Paid Social,True,fkPInOrYT7R0kyIdio61,6728379745b782d5629c70bc,1024 dm_lux_always-on-bags_social_meta_demand-all_clicks- rev3,122.26
+611202 Online Subscription/Tool,0.5198148201319582,False,True,132098 IC Clearing account,False,PUFLGwAsGqXRsERkjGXm,677e15e4e26c0a8dc276dba3,1224 Vonage SMS Cost. - PH,50.344
+619518 Courier and postage,0.9480992200243887,True,False,619518 Courier and postage,True,PV8DxsBvaoIB8fSSX6e6,674459fd9c299e686214df24,1124 Import Tax,274.4
+232101 Lease payable,0.8745654635218411,False,False,232101 Lease payable,True,g8FB4j8hTgAV5LPV82YF,690c1779052a1469b3bd9838,1125 JTC Office Rental,34302.5483515
+619209 Others,0.9741370181858289,True,False,619209 Others,True,CZU8x9iibW6yfBz8IAh3,6613932fd24a7f8b003f9f65,0324 Total Meter Charge,293.63
+619201 Equipment Expense,0.7177044646960742,True,False,619201 Equipment Expense,True,QrGdvUINHBQ2s6HmFv4k,692e6deff8482849a0fc31e8,1125 RMA-DTH-SEN Room Alert Digital Temperature & Humidity Sensor 25' (7.62 m),579.6
+611202 Online Subscription/Tool,0.9219187544039484,True,False,611202 Online Subscription/Tool,True,mCZC5opZSxa1FmCCYVEB,6789e1f36c2da83264e49f01,0125 Github,4335.46
+612014 Marketing Promo Costs,0.9569438270649323,True,False,612014 Marketing Promo Costs,True,NCXkhRLX3AmksS0Zt10z,69705f7fc1e9794ae68f96f9,0126 SG Services Merchant promo code,380.0
+614123 Employee On Record,0.966008980374962,True,False,614123 Employee On Record,True,mPL2AaRMpMwx0DildEHU,6757ecda791eaa30a40d7fd5,1224_Glints Estimate Amount Danny Santoso,2108.112
+132098 IC Clearing account,0.7484859913404374,True,False,132098 IC Clearing account,True,8jeKMUuCoSmYfCbaR8Cm,67d8fe558028085e580b7b6b,0125-0625 Darwinbox Subscription Fee (LuxLexicon),147.42
+614304 Insurance expenses,0.9373878641816175,False,False,614304 Insurance expenses,True,vtIzgRob65bnPQOM8eK7,67f63cdb0a4a852ed110c06b,0424 CRS,0.01

@@ -1,0 +1,26 @@
+truth,prediction,count
+132098 IC Clearing account,611202 Online Subscription/Tool,12
+611202 Online Subscription/Tool,134001 Prepaid Operating Expense,10
+132098 IC Clearing account,612001 Paid Social,6
+132098 IC Clearing account,134001 Prepaid Operating Expense,6
+132098 IC Clearing account,511606 Audience Extension,6
+611202 Online Subscription/Tool,132098 IC Clearing account,5
+619207 Utilities,619209 Others,4
+614336 Employee Training,617205 Consultancy Expense,2
+134001 Prepaid Operating Expense,132098 IC Clearing account,2
+134001 Prepaid Operating Expense,611202 Online Subscription/Tool,2
+611202 Online Subscription/Tool,619201 Equipment Expense,2
+511601 Others,617205 Consultancy Expense,2
+132098 IC Clearing account,617205 Consultancy Expense,2
+617202 Legal Expenses,617205 Consultancy Expense,2
+612016 Collateral,612021 Branding,2
+614306 Other Employee Expenses,611202 Online Subscription/Tool,2
+611202 Online Subscription/Tool,619210 Subscription,2
+132098 IC Clearing account,612002 Paid Search,2
+617202 Legal Expenses,151101 Trademarks - Cost,2
+619203 Supplies/Expenses,619512 Meals (staff),2
+131011 Advance to Supplier - Companies,611202 Online Subscription/Tool,1
+132098 IC Clearing account,619201 Equipment Expense,1
+134004 Prepaid Subscription,134001 Prepaid Operating Expense,1
+134001 Prepaid Operating Expense,617207 Support Fee,1
+134002 Prepaid Insurance,614304 Insurance expenses,1
